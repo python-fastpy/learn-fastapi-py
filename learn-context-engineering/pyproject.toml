@@ -1,0 +1,9 @@
+[project]
+name = "learn-context-engineering"
+version = "0.1.0"
+description = "Step-by-step context engineering for code agents, following the Hugging Face Context Course"
+requires-python = ">=3.10"
+dependencies = [
+    "huggingface_hub>=0.30",
+    "mcp>=2,<3",
+]

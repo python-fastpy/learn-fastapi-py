@@ -1,0 +1,13 @@
+[project]
+name = "project-ask-my-docs"
+version = "0.1.0"
+description = "Practice project: ask questions about a folder of documents, get JSON answers with sources"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "huggingface_hub>=1.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "httpx>=0.27"]
