@@ -1,0 +1,1088 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="10981" viewBox="0 0 1640 10981" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>How an LLM works, step by step</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1640" height="10981" fill="#fff"/><text x="820.0" y="76.0" font-size="50" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">How an LLM works, step by step</text>
+<text x="820.0" y="118.0" font-size="20" fill="#566071" text-anchor="middle" xml:space="preserve">One question followed all the way to its answer. Values are real, from SmolLM2-135M-Instruct on Hugging Face, unless marked TOY.</text>
+<rect x="40.0" y="150.0" width="162.0" height="54.0" rx="27" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="121.0" y="185.0" font-size="20" fill="#475569" text-anchor="middle" xml:space="preserve" font-weight="700">1  Template</text>
+<path d="M204,177 H227" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<rect x="235.0" y="150.0" width="162.0" height="54.0" rx="27" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="316.0" y="185.0" font-size="20" fill="#475569" text-anchor="middle" xml:space="preserve" font-weight="700">2  Tokens</text>
+<path d="M399,177 H422" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<rect x="430.0" y="150.0" width="162.0" height="54.0" rx="27" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="511.0" y="185.0" font-size="20" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">3  Embeddings</text>
+<path d="M594,177 H617" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<rect x="625.0" y="150.0" width="162.0" height="54.0" rx="27" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="706.0" y="185.0" font-size="20" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">4  Layers</text>
+<path d="M789,177 H812" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<rect x="820.0" y="150.0" width="162.0" height="54.0" rx="27" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="901.0" y="185.0" font-size="20" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">5  Scores</text>
+<path d="M984,177 H1007" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<rect x="1015.0" y="150.0" width="162.0" height="54.0" rx="27" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1096.0" y="185.0" font-size="20" fill="#047857" text-anchor="middle" xml:space="preserve" font-weight="700">6  Softmax</text>
+<path d="M1179,177 H1202" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<rect x="1210.0" y="150.0" width="162.0" height="54.0" rx="27" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1291.0" y="185.0" font-size="20" fill="#047857" text-anchor="middle" xml:space="preserve" font-weight="700">7  Pick</text>
+<path d="M1374,177 H1397" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<rect x="1405.0" y="150.0" width="162.0" height="54.0" rx="27" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1486.0" y="185.0" font-size="20" fill="#047857" text-anchor="middle" xml:space="preserve" font-weight="700">8  Repeat</text>
+<text x="40.0" y="234.0" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Grey and green = ordinary code.   Orange = the neural network.</text>
+<rect x="40" y="260" width="1480" height="422.5" rx="20" fill="#faf5ff" stroke="#7e22ce" stroke-width="3"/>
+<text x="70.0" y="321.0" font-size="33" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Our example model: SmolLM2-135M-Instruct</text>
+<text x="70.0" y="370.0" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">A small, free chat model made by Hugging Face. We ran it and wrote down what happens inside at every step. Bigger models such as GPT, Claude</text>
+<text x="70.0" y="401.2" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">and Llama are much larger and differ in details, but the main steps are the same.</text>
+<rect x="70.0" y="440.5" width="228.0" height="96.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="184.0" y="484.5" font-size="28" fill="#7e22ce" text-anchor="middle" xml:space="preserve" font-weight="700">134.5 million</text>
+<text x="184.0" y="516.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">parameters</text>
+<rect x="308.4" y="440.5" width="228.0" height="96.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="422.4" y="484.5" font-size="28" fill="#7e22ce" text-anchor="middle" xml:space="preserve" font-weight="700">49,152</text>
+<text x="422.4" y="516.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">tokens it knows</text>
+<rect x="546.8" y="440.5" width="228.0" height="96.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="660.8" y="484.5" font-size="28" fill="#7e22ce" text-anchor="middle" xml:space="preserve" font-weight="700">576</text>
+<text x="660.8" y="516.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">numbers per vector</text>
+<rect x="785.2" y="440.5" width="228.0" height="96.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="899.2" y="484.5" font-size="28" fill="#7e22ce" text-anchor="middle" xml:space="preserve" font-weight="700">30</text>
+<text x="899.2" y="516.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">layers</text>
+<rect x="1023.6" y="440.5" width="228.0" height="96.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="1137.6" y="484.5" font-size="28" fill="#7e22ce" text-anchor="middle" xml:space="preserve" font-weight="700">9</text>
+<text x="1137.6" y="516.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">attention heads per layer</text>
+<rect x="1262.0" y="440.5" width="228.0" height="96.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="1376.0" y="484.5" font-size="28" fill="#7e22ce" text-anchor="middle" xml:space="preserve" font-weight="700">8,192</text>
+<text x="1376.0" y="516.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">tokens it can read at once</text>
+<text x="70.0" y="584.5" font-size="22" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Where are its 134.5 million parameters?</text>
+<rect x="70.0" y="610.5" width="298.9" height="46.0" rx="0" fill="#c4b5fd" stroke="#fff" stroke-width="2" />
+<text x="219.5" y="640.5" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Embedding table 21% (step 3)</text>
+<rect x="368.9" y="610.5" width="280.2" height="46.0" rx="0" fill="#fdba74" stroke="#fff" stroke-width="2" />
+<text x="509.0" y="640.5" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Attention 20% (step 4a)</text>
+<rect x="649.1" y="610.5" width="840.9" height="46.0" rx="0" fill="#fb923c" stroke="#fff" stroke-width="2" />
+<text x="1069.5" y="640.5" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Feed-forward 59% (step 4b)</text>
+<path d="M780.0,684.48 V747.48" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="800.0" y="725.5" font-size="19" fill="#566071" text-anchor="start" xml:space="preserve" font-weight="700">What does this model do?</text>
+<rect x="40" y="756.48" width="1480" height="591.2" rx="20" fill="#eef2ff" stroke="#4338ca" stroke-width="3"/>
+<text x="70.0" y="817.5" font-size="33" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">The big idea</text>
+<text x="70.0" y="866.5" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">An LLM does one thing: for some text, it gives every possible next piece of text a probability. To write an answer, it repeats this again and again.</text>
+<rect x="70.0" y="923.7" width="390.0" height="200.0" rx="12" fill="#fff" stroke="#4338ca" stroke-width="2.5" />
+<rect x="86.0" y="909.7" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="98.0" y="929.7" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<rect x="514.0" y="923.7" width="330.0" height="200.0" rx="12" fill="#fff" stroke="#475569" stroke-width="2.5" />
+<rect x="530.0" y="909.7" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="542.0" y="929.7" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<rect x="898.0" y="923.7" width="592.0" height="200.0" rx="12" fill="#fff" stroke="#047857" stroke-width="2.5" />
+<rect x="914.0" y="909.7" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="926.0" y="929.7" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<path d="M466,1023.72 H506" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<path d="M850,1023.72 H890" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="92.0" y="1017.7" font-size="26" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">The capital of</text>
+<text x="92.0" y="1053.7" font-size="26" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">France is ...</text>
+<text x="536.0" y="989.7" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve">The model compares what it</text>
+<text x="536.0" y="1018.1" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve">learned in training with the text</text>
+<text x="536.0" y="1046.5" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve">so far.</text>
+<text x="1012.0" y="984.7" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">Paris</text>
+<rect x="1026.0" y="964.7" width="253.3" height="26.0" rx="4" fill="#10b981" stroke="none" stroke-width="0" />
+<text x="1289.3" y="984.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">46.9%</text>
+<text x="1012.0" y="1018.7" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">the</text>
+<rect x="1026.0" y="998.7" width="143.6" height="26.0" rx="4" fill="#94a3b8" stroke="none" stroke-width="0" />
+<text x="1179.6" y="1018.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">26.6%</text>
+<text x="1012.0" y="1052.7" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">located</text>
+<rect x="1026.0" y="1032.7" width="44.8" height="26.0" rx="4" fill="#94a3b8" stroke="none" stroke-width="0" />
+<text x="1080.8" y="1052.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">8.3%</text>
+<text x="1012.0" y="1086.7" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">called</text>
+<rect x="1026.0" y="1066.7" width="9.7" height="26.0" rx="4" fill="#94a3b8" stroke="none" stroke-width="0" />
+<text x="1045.7" y="1086.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">1.8%</text>
+<text x="920.0" y="1113.7" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">... and 49,148 more tokens</text>
+<rect x="70.0" y="1157.7" width="1420.0" height="40.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="84.0" y="1184.7" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Word to know</text>
+<text x="354.0" y="1184.7" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Meaning</text>
+<text x="1194.0" y="1184.7" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">In this model</text>
+<rect x="70.0" y="1197.7" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="1224.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Token</text>
+<text x="354.0" y="1224.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">A piece of text: a word, part of a word, or a symbol</text>
+<text x="1194.0" y="1224.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">49,152 possible tokens</text>
+<path d="M70,1237.72 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="1237.7" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="1264.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Vector</text>
+<text x="354.0" y="1264.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">A list of numbers that represents a token</text>
+<text x="1194.0" y="1264.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">576 numbers</text>
+<path d="M70,1277.72 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="1277.7" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="1304.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Parameters (weights)</text>
+<text x="354.0" y="1304.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Numbers learned in training. They do not change while you chat</text>
+<text x="1194.0" y="1304.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">134,515,008</text>
+<path d="M70,1317.72 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<path d="M780.0,1349.72 V1412.72" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="800.0" y="1390.7" font-size="19" fill="#566071" text-anchor="start" xml:space="preserve" font-weight="700">Now follow one question</text>
+<rect x="40" y="1421.72" width="1480" height="550.2" rx="20" fill="#f4f6f9" stroke="#475569" stroke-width="3"/>
+<circle cx="98" cy="1471.72" r="29" fill="#475569"/>
+<text x="98.0" y="1482.7" font-size="31" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">1</text>
+<text x="144.0" y="1482.7" font-size="33" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Chat template</text>
+<text x="70.0" y="1531.7" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">The model does not receive messages. It receives one long text, with markers that show who is speaking.</text>
+<rect x="70.0" y="1589.0" width="350.0" height="262.0" rx="12" fill="#fff" stroke="#4338ca" stroke-width="2.5" />
+<rect x="86.0" y="1575.0" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="98.0" y="1595.0" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<rect x="474.0" y="1589.0" width="330.0" height="262.0" rx="12" fill="#fff" stroke="#475569" stroke-width="2.5" />
+<rect x="490.0" y="1575.0" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="502.0" y="1595.0" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<rect x="858.0" y="1589.0" width="632.0" height="262.0" rx="12" fill="#fff" stroke="#047857" stroke-width="2.5" />
+<rect x="874.0" y="1575.0" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="886.0" y="1595.0" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<path d="M426,1719.96 H466" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<path d="M810,1719.96 H850" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="92.0" y="1649.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">role:    user</text>
+<text x="92.0" y="1679.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">content: What is the</text>
+<text x="92.0" y="1709.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">         capital of</text>
+<text x="92.0" y="1739.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">         France?</text>
+<text x="496.0" y="1649.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">1. Add a system message (this</text>
+<text x="496.0" y="1675.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">model has a default one).</text>
+<text x="496.0" y="1702.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">2. Put markers around each</text>
+<text x="496.0" y="1729.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">message.</text>
+<text x="496.0" y="1756.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">3. End with &quot;assistant&quot;, so the</text>
+<text x="496.0" y="1783.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">model continues with an answer.</text>
+<text x="880.0" y="1641.0" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">&lt;|im_start|&gt;system</text>
+<text x="880.0" y="1672.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">You are a helpful AI assistant named</text>
+<text x="880.0" y="1703.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">SmolLM, trained by Hugging Face&lt;|im_end|&gt;</text>
+<text x="880.0" y="1734.0" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">&lt;|im_start|&gt;user</text>
+<text x="880.0" y="1765.0" font-size="18" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">What is the capital of France?&lt;|im_end|&gt;</text>
+<text x="880.0" y="1796.0" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">&lt;|im_start|&gt;assistant</text>
+<text x="880.0" y="1829.0" font-size="17" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">The model continues from here</text>
+<rect x="70" y="1884.96" width="1420" height="62.98000000000002" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2"/>
+<text x="260.0" y="1919.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">In a longer chat, all earlier messages are sent again every time. That text is the model&#x27;s only memory of the conversation.</text>
+<text x="90.0" y="1919.0" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">WHY IT MATTERS</text>
+<path d="M780.0,1973.94 V2036.94" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="800.0" y="2014.9" font-size="19" fill="#566071" text-anchor="start" xml:space="preserve" font-weight="700">one long text</text>
+<rect x="40" y="2045.94" width="1480" height="843.2" rx="20" fill="#f4f6f9" stroke="#475569" stroke-width="3"/>
+<circle cx="98" cy="2095.94" r="29" fill="#475569"/>
+<text x="98.0" y="2106.9" font-size="31" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">2</text>
+<text x="144.0" y="2106.9" font-size="33" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Tokenizer: text becomes numbers</text>
+<text x="70.0" y="2155.9" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">A neural network works with numbers. The tokenizer cuts text into known pieces and gives each one its ID from a fixed list, the vocabulary.</text>
+<rect x="70.0" y="2213.2" width="300.0" height="186.0" rx="12" fill="#fff" stroke="#4338ca" stroke-width="2.5" />
+<rect x="86.0" y="2199.2" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="98.0" y="2219.2" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<rect x="424.0" y="2213.2" width="760.0" height="186.0" rx="12" fill="#fff" stroke="#475569" stroke-width="2.5" />
+<rect x="440.0" y="2199.2" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="452.0" y="2219.2" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<rect x="1238.0" y="2213.2" width="252.0" height="186.0" rx="12" fill="#fff" stroke="#047857" stroke-width="2.5" />
+<rect x="1254.0" y="2199.2" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="1266.0" y="2219.2" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<path d="M376,2306.18 H416" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<path d="M1190,2306.18 H1230" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="92.0" y="2279.2" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">What is the capital of</text>
+<text x="92.0" y="2310.4" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">France?</text>
+<rect x="446.0" y="2257.2" width="88.0" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="490.0" y="2284.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">What</text>
+<text x="490.0" y="2320.2" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">1780</text>
+<rect x="554.0" y="2257.2" width="66.0" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="587.0" y="2284.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">is</text>
+<text x="587.0" y="2320.2" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">314</text>
+<rect x="640.0" y="2257.2" width="76.0" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="678.0" y="2284.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">the</text>
+<text x="678.0" y="2320.2" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">260</text>
+<rect x="736.0" y="2257.2" width="122.0" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="797.0" y="2284.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">capital</text>
+<text x="797.0" y="2320.2" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">3575</text>
+<rect x="878.0" y="2257.2" width="66.0" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="911.0" y="2284.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">of</text>
+<text x="911.0" y="2320.2" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">282</text>
+<rect x="964.0" y="2257.2" width="106.0" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="1017.0" y="2284.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">France</text>
+<text x="1017.0" y="2320.2" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">4649</text>
+<rect x="1090.0" y="2257.2" width="54.0" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="1117.0" y="2284.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">?</text>
+<text x="1117.0" y="2320.2" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">47</text>
+<text x="446.0" y="2369.2" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Your question: 7 tokens. Markers + system message: 30 more.</text>
+<text x="1260.0" y="2293.2" font-size="24" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">37 token IDs</text>
+<text x="1260.0" y="2329.2" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">1, 9690, 198, ...</text>
+<text x="70.0" y="2465.2" font-size="22" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Not every word is one token</text>
+<text x="70.0" y="2517.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">unbelievable</text>
+<path d="M188.20406250000002,2511.18 H212.20406250000002" fill="none" stroke="#566071" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="224.2" y="2491.2" width="42.9" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="245.7" y="2518.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">un</text>
+<rect x="273.1" y="2491.2" width="74.2" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="310.2" y="2518.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">belie</text>
+<rect x="353.4" y="2491.2" width="74.2" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="390.5" y="2518.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">vable</text>
+<text x="463.6" y="2517.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">strawberry</text>
+<path d="M563.5859375,2511.18 H587.5859375" fill="none" stroke="#566071" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="599.6" y="2491.2" width="42.9" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="621.0" y="2518.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">st</text>
+<rect x="648.5" y="2491.2" width="53.4" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="675.2" y="2518.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">raw</text>
+<rect x="707.8" y="2491.2" width="74.2" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="745.0" y="2518.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">berry</text>
+<text x="818.1" y="2517.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">HELLO</text>
+<path d="M885.36703125,2511.18 H909.36703125" fill="none" stroke="#566071" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="921.4" y="2491.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="937.6" y="2518.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">H</text>
+<rect x="959.8" y="2491.2" width="42.9" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="981.3" y="2518.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">EL</text>
+<rect x="1008.7" y="2491.2" width="42.9" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1030.2" y="2518.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">LO</text>
+<text x="1087.6" y="2517.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">hello</text>
+<path d="M1140.65703125,2511.18 H1164.65703125" fill="none" stroke="#566071" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1176.7" y="2491.2" width="74.2" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1213.8" y="2518.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">hello</text>
+<text x="70.0" y="2585.2" font-size="22" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">How the vocabulary is built</text>
+<text x="369.6" y="2585.2" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">TOY example of Byte-Pair Encoding: join the most common pair, again and again</text>
+<text x="70.0" y="2638.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">start</text>
+<rect x="250.0" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="266.2" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">l</text>
+<rect x="287.4" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="303.7" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">o</text>
+<rect x="324.9" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="341.1" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="490.0" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="506.2" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">l</text>
+<rect x="527.5" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="543.7" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">o</text>
+<rect x="564.9" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="581.1" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="602.4" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="618.6" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="639.8" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="656.0" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">r</text>
+<rect x="810.0" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="826.2" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">l</text>
+<rect x="847.5" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="863.7" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">o</text>
+<rect x="884.9" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="901.1" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="922.4" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="938.6" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="959.8" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="976.0" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">s</text>
+<rect x="997.3" y="2611.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1013.5" y="2638.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">t</text>
+<text x="70.0" y="2688.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">join l + o</text>
+<rect x="250.0" y="2661.2" width="42.9" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="271.4" y="2688.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">lo</text>
+<rect x="297.9" y="2661.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="314.1" y="2688.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="490.0" y="2661.2" width="42.9" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="511.4" y="2688.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">lo</text>
+<rect x="537.9" y="2661.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="554.1" y="2688.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="575.4" y="2661.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="591.6" y="2688.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="612.8" y="2661.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="629.0" y="2688.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">r</text>
+<rect x="810.0" y="2661.2" width="42.9" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="831.5" y="2688.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">lo</text>
+<rect x="857.9" y="2661.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="874.1" y="2688.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="895.4" y="2661.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="911.6" y="2688.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="932.8" y="2661.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="949.0" y="2688.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">s</text>
+<rect x="970.3" y="2661.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="986.5" y="2688.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">t</text>
+<text x="70.0" y="2738.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">join lo + w</text>
+<rect x="250.0" y="2711.2" width="53.4" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="276.7" y="2738.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">low</text>
+<rect x="490.0" y="2711.2" width="53.4" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="516.7" y="2738.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">low</text>
+<rect x="548.4" y="2711.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="564.6" y="2738.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="585.8" y="2711.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="602.0" y="2738.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">r</text>
+<rect x="810.0" y="2711.2" width="53.4" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="836.7" y="2738.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">low</text>
+<rect x="868.4" y="2711.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="884.6" y="2738.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="905.8" y="2711.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="922.0" y="2738.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">s</text>
+<rect x="943.3" y="2711.2" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="959.5" y="2738.2" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">t</text>
+<text x="1140.0" y="2738.2" font-size="19" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">&quot;low&quot; is now one token</text>
+<rect x="70" y="2775.18" width="1420" height="89.96000000000004" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2"/>
+<text x="260.0" y="2809.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Price, speed and length limits are counted in tokens. In English, 1 token is roughly 4 characters. The model sees st + raw + berry, not letters, so</text>
+<text x="260.0" y="2836.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">counting letters is hard for it.</text>
+<text x="90.0" y="2809.2" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">WHY IT MATTERS</text>
+<rect x="16" y="2967.14" width="1528" height="3208.6599999999985" rx="26" fill="#fffdf9" stroke="#c2410c" stroke-width="3" stroke-dasharray="12 9"/>
+<path d="M780.0,2891.14 V2980.14" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="800.0" y="2945.1" font-size="19" fill="#566071" text-anchor="start" xml:space="preserve" font-weight="700">37 token IDs</text>
+<rect x="40" y="2989.14" width="1480" height="744.2" rx="20" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<circle cx="98" cy="3039.14" r="29" fill="#c2410c"/>
+<text x="98.0" y="3050.1" font-size="31" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">3</text>
+<text x="144.0" y="3050.1" font-size="33" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Embeddings: numbers get a meaning</text>
+<text x="70.0" y="3099.1" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">An ID is only a label. The model uses it to look up a vector: a list of 576 numbers, learned in training, that describes how the token is used.</text>
+<rect x="70.0" y="3156.4" width="200.0" height="214.0" rx="12" fill="#fff" stroke="#4338ca" stroke-width="2.5" />
+<rect x="86.0" y="3142.4" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="98.0" y="3162.4" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<rect x="324.0" y="3156.4" width="680.0" height="214.0" rx="12" fill="#fff" stroke="#475569" stroke-width="2.5" />
+<rect x="340.0" y="3142.4" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="352.0" y="3162.4" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<rect x="1058.0" y="3156.4" width="432.0" height="214.0" rx="12" fill="#fff" stroke="#047857" stroke-width="2.5" />
+<rect x="1074.0" y="3142.4" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="1086.0" y="3162.4" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<path d="M276,3263.3799999999997 H316" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<path d="M1010,3263.3799999999997 H1050" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="92.0" y="3234.4" font-size="26" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">France</text>
+<text x="92.0" y="3270.4" font-size="22" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">ID 4649</text>
+<text x="346.0" y="3204.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Take one row from the table (49,152 rows × 576 columns)</text>
+<rect x="340.0" y="3222.4" width="648.0" height="38.0" rx="6" fill="#fff" stroke="#d5dbe3" stroke-width="1" />
+<text x="354.0" y="3248.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">282</text>
+<text x="418.0" y="3248.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">of</text>
+<text x="516.0" y="3248.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">...</text>
+<rect x="340.0" y="3264.4" width="648.0" height="38.0" rx="6" fill="#fff" stroke="#d5dbe3" stroke-width="1" />
+<text x="354.0" y="3290.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">314</text>
+<text x="418.0" y="3290.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">is</text>
+<text x="516.0" y="3290.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">-0.059   0.013  -0.067   0.038  ...</text>
+<rect x="340.0" y="3306.4" width="648.0" height="38.0" rx="6" fill="#fde7cf" stroke="#c2410c" stroke-width="2.5" />
+<text x="354.0" y="3332.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">4649</text>
+<text x="418.0" y="3332.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">France</text>
+<text x="516.0" y="3332.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">-0.129   0.036   0.025   0.005  ...</text>
+<text x="1080.0" y="3222.4" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A vector of 576 numbers</text>
+<text x="1080.0" y="3258.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">[-0.129, 0.036,</text>
+<text x="1080.0" y="3288.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">  0.025, 0.005, ...]</text>
+<text x="1080.0" y="3338.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">One for each of the 37 tokens</text>
+<text x="70.0" y="3436.4" font-size="22" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Tokens used in similar ways have similar vectors</text>
+<text x="583.8" y="3436.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">1 = the same direction</text>
+<text x="240.0" y="3482.4" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">king / queen</text>
+<rect x="256.0" y="3462.4" width="384.4" height="26.0" rx="4" fill="#c2410c" stroke="none" stroke-width="0" />
+<text x="652.4" y="3482.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.62</text>
+<text x="240.0" y="3516.4" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">Paris / London</text>
+<rect x="256.0" y="3496.4" width="378.2" height="26.0" rx="4" fill="#c2410c" stroke="none" stroke-width="0" />
+<text x="646.2" y="3516.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.61</text>
+<text x="240.0" y="3550.4" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">cat / dog</text>
+<rect x="256.0" y="3530.4" width="359.6" height="26.0" rx="4" fill="#c2410c" stroke="none" stroke-width="0" />
+<text x="627.6" y="3550.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.58</text>
+<text x="240.0" y="3584.4" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">Paris / banana</text>
+<rect x="256.0" y="3564.4" width="223.2" height="26.0" rx="4" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="491.2" y="3584.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.36</text>
+<text x="240.0" y="3618.4" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">cat / Tuesday</text>
+<rect x="256.0" y="3598.4" width="130.2" height="26.0" rx="4" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="398.2" y="3618.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.21</text>
+<rect x="870.0" y="3454.4" width="620.0" height="166.0" rx="10" fill="#fff" stroke="#d5dbe3" stroke-width="2" />
+<text x="892.0" y="3486.4" font-size="20" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">What about word order?</text>
+<text x="892.0" y="3516.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">&quot;Dog bites man&quot; and &quot;man bites dog&quot; have the same tokens. So the</text>
+<text x="892.0" y="3541.9" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">model also uses each token&#x27;s position. Here this happens inside</text>
+<text x="892.0" y="3567.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">attention (a method called RoPE).</text>
+<rect x="70" y="3646.3799999999997" width="1420" height="62.98000000000002" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2"/>
+<text x="260.0" y="3680.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">At this point France has the same vector in every sentence. It does not know its neighbours yet. The next step adds the context.</text>
+<text x="90.0" y="3680.4" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">WHY IT MATTERS</text>
+<path d="M780.0,3735.3599999999997 V3798.3599999999997" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="800.0" y="3776.4" font-size="19" fill="#566071" text-anchor="start" xml:space="preserve" font-weight="700">37 vectors of 576 numbers</text>
+<rect x="40" y="3807.3599999999997" width="1480" height="1758.2" rx="20" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<circle cx="98" cy="3857.3599999999997" r="29" fill="#c2410c"/>
+<text x="98.0" y="3868.4" font-size="31" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">4</text>
+<text x="144.0" y="3868.4" font-size="33" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Transformer layers: tokens share information</text>
+<text x="70.0" y="3917.4" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">The main part of the model. The vectors go through 30 layers, one after another. Each layer has two parts: attention, then feed-forward.</text>
+<rect x="70.0" y="3974.6" width="250.0" height="230.0" rx="12" fill="#fff" stroke="#4338ca" stroke-width="2.5" />
+<rect x="86.0" y="3960.6" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="98.0" y="3980.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<rect x="374.0" y="3974.6" width="800.0" height="230.0" rx="12" fill="#fff" stroke="#475569" stroke-width="2.5" />
+<rect x="390.0" y="3960.6" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="402.0" y="3980.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<rect x="1228.0" y="3974.6" width="262.0" height="230.0" rx="12" fill="#fff" stroke="#047857" stroke-width="2.5" />
+<rect x="1244.0" y="3960.6" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="1256.0" y="3980.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<path d="M326,4089.5999999999995 H366" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<path d="M1180,4089.5999999999995 H1220" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="92.0" y="4048.6" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">37 vectors, each</text>
+<text x="92.0" y="4078.4" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">about one token</text>
+<text x="92.0" y="4108.2" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">only</text>
+<path d="M396,4096.599999999999 H448" fill="none" stroke="#1f2937" stroke-width="3" marker-end="url(#a)" />
+<rect x="462.0" y="4066.6" width="214.0" height="62.0" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2" />
+<text x="569.0" y="4094.6" font-size="22" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Attention</text>
+<text x="569.0" y="4116.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">tokens look at others</text>
+<rect x="806.0" y="4066.6" width="214.0" height="62.0" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2" />
+<text x="913.0" y="4094.6" font-size="22" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Feed-forward</text>
+<text x="913.0" y="4116.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">each token alone</text>
+<circle cx="734" cy="4096.599999999999" r="19" fill="#fff" stroke="#c2410c" stroke-width="3"/>
+<text x="734.0" y="4105.6" font-size="27" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">+</text>
+<circle cx="1078" cy="4096.599999999999" r="19" fill="#fff" stroke="#c2410c" stroke-width="3"/>
+<text x="1078.0" y="4105.6" font-size="27" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">+</text>
+<path d="M678,4096.599999999999 H704" fill="none" stroke="#1f2937" stroke-width="3" marker-end="url(#a)" />
+<path d="M755,4096.599999999999 H796" fill="none" stroke="#1f2937" stroke-width="3" marker-end="url(#a)" />
+<path d="M1022,4096.599999999999 H1048" fill="none" stroke="#1f2937" stroke-width="3" marker-end="url(#a)" />
+<path d="M1099,4096.599999999999 H1146" fill="none" stroke="#1f2937" stroke-width="3" marker-end="url(#a)" />
+<path d="M418,4096.599999999999 V4036.5999999999995 H734 V4067.5999999999995" fill="none" stroke="#c2410c" stroke-width="2.5" marker-end="url(#a)" />
+<path d="M772,4096.599999999999 V4036.5999999999995 H1078 V4067.5999999999995" fill="none" stroke="#c2410c" stroke-width="2.5" marker-end="url(#a)" />
+<text x="576.0" y="4028.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">keep the old vector</text>
+<text x="926.0" y="4028.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">keep the old vector</text>
+<text x="396.0" y="4170.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">New information is ADDED to the old vector. Repeated for all 30 layers.</text>
+<text x="1250.0" y="4048.6" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">37 vectors that now</text>
+<text x="1250.0" y="4078.4" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">include context</text>
+<text x="70.0" y="4270.6" font-size="22" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">4a. Attention: every token makes three vectors</text>
+<rect x="70.0" y="4296.6" width="460.0" height="112.0" rx="10" fill="#fff" stroke="#c2410c" stroke-width="2" />
+<text x="90.0" y="4330.6" font-size="22" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Query (Q)</text>
+<text x="90.0" y="4360.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">What am I looking for?</text>
+<text x="90.0" y="4388.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Like your search request in a library</text>
+<rect x="550.0" y="4296.6" width="460.0" height="112.0" rx="10" fill="#fff" stroke="#c2410c" stroke-width="2" />
+<text x="570.0" y="4330.6" font-size="22" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Key (K)</text>
+<text x="570.0" y="4360.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">What do I contain?</text>
+<text x="570.0" y="4388.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Like the label on a book</text>
+<rect x="1030.0" y="4296.6" width="460.0" height="112.0" rx="10" fill="#fff" stroke="#c2410c" stroke-width="2" />
+<text x="1050.0" y="4330.6" font-size="22" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Value (V)</text>
+<text x="1050.0" y="4360.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">What do I give if chosen?</text>
+<text x="1050.0" y="4388.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Like the text inside the book</text>
+<text x="70.0" y="4464.6" font-size="22" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Attention calculated by hand</text>
+<text x="386.3" y="4464.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">TOY numbers. The token &quot;is&quot; has the query Q = [1, 2] and looks at four tokens</text>
+<rect x="70.0" y="4490.6" width="1420.0" height="40.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="84.0" y="4517.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Token</text>
+<text x="234.0" y="4517.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Key</text>
+<text x="364.0" y="4517.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">① Q · K</text>
+<text x="664.0" y="4517.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">② divide by √2</text>
+<text x="854.0" y="4517.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">③ softmax = weight</text>
+<text x="1104.0" y="4517.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Value</text>
+<text x="1274.0" y="4517.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">④ weight × value</text>
+<rect x="70.0" y="4530.6" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="4557.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">capital</text>
+<text x="234.0" y="4557.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">[1, 1]</text>
+<text x="364.0" y="4557.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">1×1 + 2×1 = 3</text>
+<text x="664.0" y="4557.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">2.12</text>
+<text x="854.0" y="4557.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">29.5%</text>
+<text x="1104.0" y="4557.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">[1.0, 0.0]</text>
+<text x="1274.0" y="4557.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">[0.295, 0.000]</text>
+<path d="M70,4570.599999999999 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="4570.6" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="4597.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">of</text>
+<text x="234.0" y="4597.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">[0, 0]</text>
+<text x="364.0" y="4597.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">1×0 + 2×0 = 0</text>
+<text x="664.0" y="4597.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">0.00</text>
+<text x="854.0" y="4597.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">3.5%</text>
+<text x="1104.0" y="4597.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">[0.0, 0.0]</text>
+<text x="1274.0" y="4597.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">[0.000, 0.000]</text>
+<path d="M70,4610.599999999999 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="4610.6" width="1420.0" height="40.0" rx="0" fill="#fde7cf" stroke="none" stroke-width="0" />
+<text x="84.0" y="4637.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">France</text>
+<text x="234.0" y="4637.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">[0, 2]</text>
+<text x="364.0" y="4637.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1×0 + 2×2 = 4</text>
+<text x="664.0" y="4637.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">2.83</text>
+<text x="854.0" y="4637.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">59.8%</text>
+<text x="1104.0" y="4637.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">[0.0, 1.0]</text>
+<text x="1274.0" y="4637.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">[0.000, 0.598]</text>
+<path d="M70,4650.599999999999 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="4650.6" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="4677.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">is</text>
+<text x="234.0" y="4677.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">[1, 0]</text>
+<text x="364.0" y="4677.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">1×1 + 2×0 = 1</text>
+<text x="664.0" y="4677.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">0.71</text>
+<text x="854.0" y="4677.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">7.2%</text>
+<text x="1104.0" y="4677.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">[0.5, 0.5]</text>
+<text x="1274.0" y="4677.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">[0.036, 0.036]</text>
+<path d="M70,4690.599999999999 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="4690.6" width="1420.0" height="46.0" rx="6" fill="#ffedd5" stroke="#c2410c" stroke-width="2" />
+<text x="84.0" y="4720.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">⑤ Add the last column:  [0.331, 0.634].  Mostly France, some capital. This is added to the vector of &quot;is&quot;.</text>
+<rect x="70.0" y="4756.6" width="1420.0" height="54.0" rx="10" fill="#fff" stroke="#d5dbe3" stroke-width="2" />
+<text x="90.0" y="4791.6" font-size="19" fill="#566071" text-anchor="start" xml:space="preserve">As a formula:</text>
+<text x="230.0" y="4791.6" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Attention(Q, K, V) = softmax( Q·Kᵀ / √d ) · V</text>
+<text x="830.0" y="4791.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">(softmax is explained in step 6; d is the vector length)</text>
+<text x="70.0" y="4862.6" font-size="22" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Real attention</text>
+<text x="232.3" y="4862.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">one of 9 heads in layer 24</text>
+<path d="M700,5000.599999999999 C700,4890.599999999999 130,4890.599999999999 130,4997.599999999999" fill="none" stroke="#ea580c" stroke-width="1.5"  stroke-opacity="0.75"/>
+<path d="M700,5000.599999999999 C700,4890.599999999999 270,4890.599999999999 270,4997.599999999999" fill="none" stroke="#ea580c" stroke-width="1.5"  stroke-opacity="0.75"/>
+<path d="M700,5000.599999999999 C700,4890.599999999999 400,4890.599999999999 400,4997.599999999999" fill="none" stroke="#ea580c" stroke-width="1.5"  stroke-opacity="0.75"/>
+<path d="M700,5000.599999999999 C700,4890.599999999999 540,4890.599999999999 540,4997.599999999999" fill="none" stroke="#ea580c" stroke-width="13.357142857142858"  stroke-opacity="0.75"/>
+<rect x="74.0" y="5000.6" width="112.0" height="40.0" rx="8" fill="#fff" stroke="#c2410c" stroke-width="2" />
+<text x="130.0" y="5027.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">The</text>
+<text x="130.0" y="5066.6" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve">3.4%</text>
+<rect x="214.0" y="5000.6" width="112.0" height="40.0" rx="8" fill="#fff" stroke="#c2410c" stroke-width="2" />
+<text x="270.0" y="5027.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">capital</text>
+<text x="270.0" y="5066.6" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve">2.3%</text>
+<rect x="344.0" y="5000.6" width="112.0" height="40.0" rx="8" fill="#fff" stroke="#c2410c" stroke-width="2" />
+<text x="400.0" y="5027.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">of</text>
+<text x="400.0" y="5066.6" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve">0.6%</text>
+<rect x="484.0" y="5000.6" width="112.0" height="40.0" rx="8" fill="#fed7aa" stroke="#c2410c" stroke-width="2" />
+<text x="540.0" y="5027.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">France</text>
+<text x="540.0" y="5066.6" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">93.5%</text>
+<rect x="644.0" y="5000.6" width="112.0" height="40.0" rx="8" fill="#fff" stroke="#c2410c" stroke-width="2" />
+<text x="700.0" y="5027.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">is</text>
+<text x="700.0" y="5066.6" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve">0.3%</text>
+<text x="70.0" y="5102.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">&quot;is&quot; takes most of its information from &quot;France&quot;. This is the clearest head for this word.</text>
+<text x="70.0" y="5128.2" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Most heads are harder to read.</text>
+<text x="860.0" y="4862.6" font-size="22" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Tokens can only look back</text>
+<text x="1078.0" y="4898.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">The</text>
+<text x="1170.0" y="4898.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">capital</text>
+<text x="1262.0" y="4898.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">of</text>
+<text x="1354.0" y="4898.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">France</text>
+<text x="1446.0" y="4898.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">is</text>
+<text x="1018.0" y="4931.6" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">The</text>
+<rect x="1034.0" y="4908.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1078.0" y="4930.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1126.0" y="4908.6" width="88.0" height="32.0" rx="4" fill="#eef1f5" stroke="none" stroke-width="0" />
+<text x="1170.0" y="4930.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="1218.0" y="4908.6" width="88.0" height="32.0" rx="4" fill="#eef1f5" stroke="none" stroke-width="0" />
+<text x="1262.0" y="4930.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="1310.0" y="4908.6" width="88.0" height="32.0" rx="4" fill="#eef1f5" stroke="none" stroke-width="0" />
+<text x="1354.0" y="4930.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="1402.0" y="4908.6" width="88.0" height="32.0" rx="4" fill="#eef1f5" stroke="none" stroke-width="0" />
+<text x="1446.0" y="4930.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">0</text>
+<text x="1018.0" y="4967.6" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">capital</text>
+<rect x="1034.0" y="4944.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1078.0" y="4966.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1126.0" y="4944.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1170.0" y="4966.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1218.0" y="4944.6" width="88.0" height="32.0" rx="4" fill="#eef1f5" stroke="none" stroke-width="0" />
+<text x="1262.0" y="4966.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="1310.0" y="4944.6" width="88.0" height="32.0" rx="4" fill="#eef1f5" stroke="none" stroke-width="0" />
+<text x="1354.0" y="4966.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="1402.0" y="4944.6" width="88.0" height="32.0" rx="4" fill="#eef1f5" stroke="none" stroke-width="0" />
+<text x="1446.0" y="4966.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">0</text>
+<text x="1018.0" y="5003.6" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">of</text>
+<rect x="1034.0" y="4980.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1078.0" y="5002.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1126.0" y="4980.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1170.0" y="5002.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1218.0" y="4980.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1262.0" y="5002.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1310.0" y="4980.6" width="88.0" height="32.0" rx="4" fill="#eef1f5" stroke="none" stroke-width="0" />
+<text x="1354.0" y="5002.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="1402.0" y="4980.6" width="88.0" height="32.0" rx="4" fill="#eef1f5" stroke="none" stroke-width="0" />
+<text x="1446.0" y="5002.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">0</text>
+<text x="1018.0" y="5039.6" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">France</text>
+<rect x="1034.0" y="5016.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1078.0" y="5038.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1126.0" y="5016.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1170.0" y="5038.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1218.0" y="5016.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1262.0" y="5038.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1310.0" y="5016.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1354.0" y="5038.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1402.0" y="5016.6" width="88.0" height="32.0" rx="4" fill="#eef1f5" stroke="none" stroke-width="0" />
+<text x="1446.0" y="5038.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">0</text>
+<text x="1018.0" y="5075.6" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700">is</text>
+<rect x="1034.0" y="5052.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1078.0" y="5074.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1126.0" y="5052.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1170.0" y="5074.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1218.0" y="5052.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1262.0" y="5074.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1310.0" y="5052.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1354.0" y="5074.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="1402.0" y="5052.6" width="88.0" height="32.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1446.0" y="5074.6" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve">yes</text>
+<text x="860.0" y="5122.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Row = the token that looks. Later tokens are always 0.</text>
+<text x="70.0" y="5198.6" font-size="22" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">4b. Feed-forward: each token is processed alone</text>
+<rect x="70.0" y="5224.6" width="210.0" height="52.0" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2" />
+<text x="175.0" y="5257.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">576 numbers</text>
+<path d="M285,5250.599999999999 H322" fill="none" stroke="#1f2937" stroke-width="3" marker-end="url(#a)" />
+<rect x="332.0" y="5224.6" width="420.0" height="52.0" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2" />
+<text x="542.0" y="5257.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">1,536 numbers, non-linear function</text>
+<path d="M757,5250.599999999999 H794" fill="none" stroke="#1f2937" stroke-width="3" marker-end="url(#a)" />
+<rect x="804.0" y="5224.6" width="210.0" height="52.0" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2" />
+<text x="909.0" y="5257.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">576 numbers</text>
+<text x="1044.0" y="5244.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">About 59% of all parameters are here. Many learned</text>
+<text x="1044.0" y="5270.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">facts seem to be stored in them.</text>
+<text x="70.0" y="5340.6" font-size="22" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Watch the answer appear</text>
+<text x="349.3" y="5340.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">best next token after each layer, for: The capital of France is</text>
+<text x="160.0" y="5380.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">after layer 0</text>
+<rect x="70.0" y="5392.6" width="180.0" height="40.0" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="2" />
+<text x="160.0" y="5419.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">is</text>
+<text x="160.0" y="5455.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">100%</text>
+<path d="M256,5412.599999999999 H300" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="400.0" y="5380.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">after layer 10</text>
+<rect x="310.0" y="5392.6" width="180.0" height="40.0" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="2" />
+<text x="400.0" y="5419.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">.</text>
+<text x="400.0" y="5455.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">67%</text>
+<path d="M496,5412.599999999999 H540" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="640.0" y="5380.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">after layer 20</text>
+<rect x="550.0" y="5392.6" width="180.0" height="40.0" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="2" />
+<text x="640.0" y="5419.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">(space)</text>
+<text x="640.0" y="5455.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">94%</text>
+<path d="M736,5412.599999999999 H780" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="880.0" y="5380.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">after layer 28</text>
+<rect x="790.0" y="5392.6" width="180.0" height="40.0" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="2" />
+<text x="880.0" y="5419.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">the</text>
+<text x="880.0" y="5455.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">89%</text>
+<path d="M976,5412.599999999999 H1020" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="1120.0" y="5380.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">after layer 29</text>
+<rect x="1030.0" y="5392.6" width="180.0" height="40.0" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="2" />
+<text x="1120.0" y="5419.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">the</text>
+<text x="1120.0" y="5455.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">37%</text>
+<path d="M1216,5412.599999999999 H1260" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="1360.0" y="5380.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">after layer 30</text>
+<rect x="1270.0" y="5392.6" width="180.0" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="1360.0" y="5419.6" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">Paris</text>
+<text x="1360.0" y="5455.6" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">47%</text>
+<rect x="70" y="5478.599999999999" width="1420" height="62.97999999999956" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2"/>
+<text x="260.0" y="5512.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Attention is how a word gets its meaning from the sentence: &quot;bank&quot; next to &quot;river&quot; becomes different from &quot;bank&quot; next to &quot;account&quot;.</text>
+<text x="90.0" y="5512.6" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">WHY IT MATTERS</text>
+<path d="M780.0,5567.579999999999 V5630.579999999999" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="800.0" y="5608.6" font-size="19" fill="#566071" text-anchor="start" xml:space="preserve" font-weight="700">the last vector (576 numbers)</text>
+<rect x="40" y="5639.579999999999" width="1480" height="514.2" rx="20" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<circle cx="98" cy="5689.579999999999" r="29" fill="#c2410c"/>
+<text x="98.0" y="5700.6" font-size="31" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">5</text>
+<text x="144.0" y="5700.6" font-size="33" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Scores (logits): compare with every token</text>
+<text x="70.0" y="5749.6" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">The last vector is compared with the vector of every token in the vocabulary. A better match gets a higher score.</text>
+<text x="70.0" y="5790.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Steps 5 to 7 use a shorter text, because it has several good next tokens:</text>
+<text x="655.0" y="5790.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">The capital of France is ...</text>
+<rect x="70.0" y="5836.8" width="290.0" height="196.0" rx="12" fill="#fff" stroke="#4338ca" stroke-width="2.5" />
+<rect x="86.0" y="5822.8" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="98.0" y="5842.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<rect x="414.0" y="5836.8" width="520.0" height="196.0" rx="12" fill="#fff" stroke="#475569" stroke-width="2.5" />
+<rect x="430.0" y="5822.8" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="442.0" y="5842.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<rect x="988.0" y="5836.8" width="502.0" height="196.0" rx="12" fill="#fff" stroke="#047857" stroke-width="2.5" />
+<rect x="1004.0" y="5822.8" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="1016.0" y="5842.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<path d="M366,5934.819999999999 H406" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<path d="M940,5934.819999999999 H980" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="92.0" y="5904.8" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">The last vector</text>
+<text x="92.0" y="5940.8" font-size="20" fill="#566071" text-anchor="start" xml:space="preserve">576 numbers</text>
+<rect x="436.0" y="5884.8" width="130.0" height="48.0" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2" />
+<text x="501.0" y="5915.8" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">last vector</text>
+<text x="591.0" y="5917.8" font-size="30" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">×</text>
+<rect x="616.0" y="5870.8" width="290.0" height="76.0" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2" />
+<text x="761.0" y="5902.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">49,152 token vectors</text>
+<text x="761.0" y="5928.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">(the table from step 3)</text>
+<text x="436.0" y="5978.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Multiply matching numbers and add: one score for each</text>
+<text x="436.0" y="6004.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">token.</text>
+<text x="1120.0" y="5888.8" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">Paris</text>
+<text x="1150.0" y="5888.8" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">15.97</text>
+<text x="1120.0" y="5920.8" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">the</text>
+<text x="1150.0" y="5920.8" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">15.40</text>
+<text x="1120.0" y="5952.8" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">located</text>
+<text x="1150.0" y="5952.8" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">14.23</text>
+<text x="1120.0" y="5984.8" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">called</text>
+<text x="1150.0" y="5984.8" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">12.68</text>
+<text x="1260.0" y="5940.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">... and 49,148 more</text>
+<rect x="70" y="6066.819999999999" width="1420" height="62.97999999999956" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2"/>
+<text x="260.0" y="6100.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">A score is not a percentage. It can be any number, and only the differences between scores matter.</text>
+<text x="90.0" y="6100.8" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">WHY IT MATTERS</text>
+<path d="M780.0,6155.799999999998 V6244.799999999998" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="800.0" y="6209.8" font-size="19" fill="#566071" text-anchor="start" xml:space="preserve" font-weight="700">49,152 scores</text>
+<text x="1536.0" y="2957.1" font-size="20" fill="#c2410c" text-anchor="end" xml:space="preserve" font-weight="700">THE NEURAL NETWORK: steps 3 to 5</text>
+<rect x="40" y="6253.799999999998" width="1480" height="800.2" rx="20" fill="#ecfdf5" stroke="#047857" stroke-width="3"/>
+<circle cx="98" cy="6303.799999999998" r="29" fill="#047857"/>
+<text x="98.0" y="6314.8" font-size="31" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">6</text>
+<text x="144.0" y="6314.8" font-size="33" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Softmax: scores become probabilities</text>
+<text x="70.0" y="6363.8" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">Softmax turns any list of scores into positive numbers that add up to 100%.</text>
+<rect x="70.0" y="6421.0" width="260.0" height="236.0" rx="12" fill="#fff" stroke="#4338ca" stroke-width="2.5" />
+<rect x="86.0" y="6407.0" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="98.0" y="6427.0" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<rect x="384.0" y="6421.0" width="440.0" height="236.0" rx="12" fill="#fff" stroke="#475569" stroke-width="2.5" />
+<rect x="400.0" y="6407.0" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="412.0" y="6427.0" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<rect x="878.0" y="6421.0" width="612.0" height="236.0" rx="12" fill="#fff" stroke="#047857" stroke-width="2.5" />
+<rect x="894.0" y="6407.0" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="906.0" y="6427.0" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<path d="M336,6539.039999999998 H376" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<path d="M830,6539.039999999998 H870" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="182.0" y="6485.0" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">Paris</text>
+<text x="204.0" y="6485.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">15.97</text>
+<text x="182.0" y="6519.0" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">the</text>
+<text x="204.0" y="6519.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">15.40</text>
+<text x="182.0" y="6553.0" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">located</text>
+<text x="204.0" y="6553.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">14.23</text>
+<text x="182.0" y="6587.0" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">called</text>
+<text x="204.0" y="6587.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">12.68</text>
+<text x="92.0" y="6631.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">... 49,152 scores</text>
+<text x="402.0" y="6518.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">probability =</text>
+<text x="662.0" y="6499.0" font-size="21" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">e^(its score)</text>
+<path d="M526,6511.039999999998 H800" fill="none" stroke="#1f2937" stroke-width="2"  />
+<text x="663.0" y="6537.0" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve">sum of e^(score) for all tokens</text>
+<text x="406.0" y="6581.0" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">e is about 2.718. One point more in score means</text>
+<text x="406.0" y="6606.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">about 2.7 times more likely.</text>
+<text x="1010.0" y="6479.0" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">Paris</text>
+<rect x="1024.0" y="6459.0" width="309.5" height="26.0" rx="4" fill="#10b981" stroke="none" stroke-width="0" />
+<text x="1343.5" y="6479.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">46.9%</text>
+<text x="1010.0" y="6515.0" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">the</text>
+<rect x="1024.0" y="6495.0" width="175.6" height="26.0" rx="4" fill="#94a3b8" stroke="none" stroke-width="0" />
+<text x="1209.6" y="6515.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">26.6%</text>
+<text x="1010.0" y="6551.0" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">located</text>
+<rect x="1024.0" y="6531.0" width="54.8" height="26.0" rx="4" fill="#94a3b8" stroke="none" stroke-width="0" />
+<text x="1088.8" y="6551.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">8.3%</text>
+<text x="1010.0" y="6587.0" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">called</text>
+<rect x="1024.0" y="6567.0" width="11.9" height="26.0" rx="4" fill="#94a3b8" stroke="none" stroke-width="0" />
+<text x="1045.9" y="6587.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">1.8%</text>
+<text x="1010.0" y="6623.0" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">all others</text>
+<rect x="1024.0" y="6603.0" width="108.2" height="26.0" rx="4" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="1142.2" y="6623.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">16.4%</text>
+<text x="70.0" y="6723.0" font-size="22" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Softmax calculated by hand</text>
+<text x="373.8" y="6723.0" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">TOY example with 3 tokens</text>
+<rect x="70.0" y="6749.0" width="1420.0" height="40.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="84.0" y="6776.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Token</text>
+<text x="284.0" y="6776.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Score</text>
+<text x="484.0" y="6776.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">e^score</text>
+<text x="744.0" y="6776.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Divide by the sum</text>
+<text x="1164.0" y="6776.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Probability</text>
+<rect x="70.0" y="6789.0" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="6816.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A</text>
+<text x="284.0" y="6816.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">2</text>
+<text x="484.0" y="6816.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">7.39</text>
+<text x="744.0" y="6816.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">7.39 ÷ 11.11</text>
+<text x="1164.0" y="6816.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">66.5%</text>
+<path d="M70,6829.039999999998 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="6829.0" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="6856.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">B</text>
+<text x="284.0" y="6856.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">1</text>
+<text x="484.0" y="6856.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">2.72</text>
+<text x="744.0" y="6856.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">2.72 ÷ 11.11</text>
+<text x="1164.0" y="6856.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">24.5%</text>
+<path d="M70,6869.039999999998 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="6869.0" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="6896.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">C</text>
+<text x="284.0" y="6896.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">0</text>
+<text x="484.0" y="6896.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">1.00</text>
+<text x="744.0" y="6896.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">1.00 ÷ 11.11</text>
+<text x="1164.0" y="6896.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">9.0%</text>
+<path d="M70,6909.039999999998 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="6909.0" width="1420.0" height="40.0" rx="0" fill="#fde7cf" stroke="none" stroke-width="0" />
+<text x="84.0" y="6936.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Sum</text>
+<text x="284.0" y="6936.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700"></text>
+<text x="484.0" y="6936.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">11.11</text>
+<text x="744.0" y="6936.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700"></text>
+<text x="1164.0" y="6936.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">100%</text>
+<path d="M70,6949.039999999998 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70" y="6967.039999999998" width="1420" height="62.97999999999956" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2"/>
+<text x="260.0" y="7001.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">&quot;the&quot; is high because &quot;The capital of France is the largest city...&quot; is also good English. The model predicts likely text, not only facts.</text>
+<text x="90.0" y="7001.0" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">WHY IT MATTERS</text>
+<path d="M780.0,7056.019999999998 V7119.019999999998" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="800.0" y="7097.0" font-size="19" fill="#566071" text-anchor="start" xml:space="preserve" font-weight="700">49,152 probabilities</text>
+<rect x="40" y="7128.019999999998" width="1480" height="940.2" rx="20" fill="#ecfdf5" stroke="#047857" stroke-width="3"/>
+<circle cx="98" cy="7178.019999999998" r="29" fill="#047857"/>
+<text x="98.0" y="7189.0" font-size="31" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">7</text>
+<text x="144.0" y="7189.0" font-size="33" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Pick one token</text>
+<text x="70.0" y="7238.0" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">The network is finished. Ordinary code now chooses one token. Your settings (temperature, top_k, top_p) work here.</text>
+<rect x="70.0" y="7295.3" width="300.0" height="150.0" rx="12" fill="#fff" stroke="#4338ca" stroke-width="2.5" />
+<rect x="86.0" y="7281.3" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="98.0" y="7301.3" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<rect x="424.0" y="7295.3" width="740.0" height="150.0" rx="12" fill="#fff" stroke="#475569" stroke-width="2.5" />
+<rect x="440.0" y="7281.3" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="452.0" y="7301.3" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<rect x="1218.0" y="7295.3" width="272.0" height="150.0" rx="12" fill="#fff" stroke="#047857" stroke-width="2.5" />
+<rect x="1234.0" y="7281.3" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="1246.0" y="7301.3" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<path d="M376,7370.2599999999975 H416" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<path d="M1170,7370.2599999999975 H1210" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="92.0" y="7363.3" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">49,152 scores</text>
+<text x="92.0" y="7397.3" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">from step 5</text>
+<rect x="446.0" y="7345.3" width="154.0" height="52.0" rx="10" fill="#d1fae5" stroke="#047857" stroke-width="2" />
+<text x="523.0" y="7377.3" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">÷ temperature</text>
+<path d="M604,7371.2599999999975 H636" fill="none" stroke="#1f2937" stroke-width="3" marker-end="url(#a)" />
+<rect x="646.0" y="7345.3" width="106.0" height="52.0" rx="10" fill="#d1fae5" stroke="#047857" stroke-width="2" />
+<text x="699.0" y="7377.3" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">softmax</text>
+<path d="M756,7371.2599999999975 H788" fill="none" stroke="#1f2937" stroke-width="3" marker-end="url(#a)" />
+<rect x="798.0" y="7345.3" width="150.0" height="52.0" rx="10" fill="#d1fae5" stroke="#047857" stroke-width="2" />
+<text x="873.0" y="7377.3" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">top_k / top_p</text>
+<path d="M952,7371.2599999999975 H984" fill="none" stroke="#1f2937" stroke-width="3" marker-end="url(#a)" />
+<rect x="994.0" y="7345.3" width="136.0" height="52.0" rx="10" fill="#d1fae5" stroke="#047857" stroke-width="2" />
+<text x="1062.0" y="7377.3" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">random pick</text>
+<text x="446.0" y="7425.3" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">top_k / top_p remove unlikely tokens before the pick</text>
+<text x="1240.0" y="7363.3" font-size="24" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1 token</text>
+<text x="1240.0" y="7397.3" font-size="19" fill="#566071" text-anchor="start" xml:space="preserve">for example: Paris</text>
+<text x="70.0" y="7511.3" font-size="22" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Temperature changes the chances</text>
+<text x="114.0" y="7562.3" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700">0</text>
+<rect x="134.0" y="7537.3" width="1020.0" height="36.0" rx="0" fill="#10b981" stroke="#fff" stroke-width="2" />
+<text x="644.0" y="7562.3" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Paris 100%</text>
+<text x="1174.0" y="7562.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">always the top token</text>
+<text x="114.0" y="7606.3" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700">0.2</text>
+<rect x="134.0" y="7581.3" width="963.9" height="36.0" rx="0" fill="#10b981" stroke="#fff" stroke-width="2" />
+<text x="616.0" y="7606.3" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Paris 94.5%</text>
+<rect x="1097.9" y="7581.3" width="56.1" height="36.0" rx="0" fill="#94a3b8" stroke="#fff" stroke-width="2" />
+<text x="1174.0" y="7606.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">nearly always the same</text>
+<text x="114.0" y="7650.3" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700">0.7</text>
+<rect x="134.0" y="7625.3" width="648.7" height="36.0" rx="0" fill="#10b981" stroke="#fff" stroke-width="2" />
+<text x="458.4" y="7650.3" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Paris 63.6%</text>
+<rect x="782.7" y="7625.3" width="287.6" height="36.0" rx="0" fill="#94a3b8" stroke="#fff" stroke-width="2" />
+<text x="926.5" y="7650.3" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">the 28.2%</text>
+<rect x="1070.4" y="7625.3" width="83.6" height="36.0" rx="0" fill="#dde3ea" stroke="#fff" stroke-width="2" />
+<text x="1174.0" y="7650.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">some variety</text>
+<text x="114.0" y="7694.3" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700">1.0</text>
+<rect x="134.0" y="7669.3" width="478.4" height="36.0" rx="0" fill="#10b981" stroke="#fff" stroke-width="2" />
+<text x="373.2" y="7694.3" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Paris 46.9%</text>
+<rect x="612.4" y="7669.3" width="271.3" height="36.0" rx="0" fill="#94a3b8" stroke="#fff" stroke-width="2" />
+<text x="748.0" y="7694.3" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">the 26.6%</text>
+<rect x="883.7" y="7669.3" width="270.3" height="36.0" rx="0" fill="#dde3ea" stroke="#fff" stroke-width="2" />
+<text x="1018.8" y="7694.3" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">others 26.5%</text>
+<text x="1174.0" y="7694.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">the model&#x27;s own chances</text>
+<text x="114.0" y="7738.3" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700">2.0</text>
+<rect x="134.0" y="7713.3" width="42.8" height="36.0" rx="0" fill="#10b981" stroke="#fff" stroke-width="2" />
+<rect x="176.8" y="7713.3" width="31.6" height="36.0" rx="0" fill="#94a3b8" stroke="#fff" stroke-width="2" />
+<rect x="208.5" y="7713.3" width="945.5" height="36.0" rx="0" fill="#dde3ea" stroke="#fff" stroke-width="2" />
+<text x="681.2" y="7738.3" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">others 92.7%</text>
+<text x="1174.0" y="7738.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">close to random</text>
+<rect x="134.0" y="7761.3" width="18.0" height="18.0" rx="3" fill="#10b981" stroke="none" stroke-width="0" />
+<text x="160.0" y="7776.3" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Paris</text>
+<rect x="229.4" y="7761.3" width="18.0" height="18.0" rx="3" fill="#94a3b8" stroke="none" stroke-width="0" />
+<text x="255.4" y="7776.3" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">the</text>
+<rect x="313.7" y="7761.3" width="18.0" height="18.0" rx="3" fill="#dde3ea" stroke="none" stroke-width="0" />
+<text x="339.7" y="7776.3" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">all other tokens</text>
+<rect x="70.0" y="7803.3" width="1420.0" height="40.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="84.0" y="7830.3" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Setting</text>
+<text x="324.0" y="7830.3" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">What it does</text>
+<text x="1154.0" y="7830.3" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Tokens kept here</text>
+<rect x="70.0" y="7843.3" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="7870.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">top_k = 3</text>
+<text x="324.0" y="7870.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Keep the 3 best tokens</text>
+<text x="1154.0" y="7870.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">3 (always)</text>
+<path d="M70,7883.2599999999975 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="7883.3" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="7910.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">top_p = 0.5</text>
+<text x="324.0" y="7910.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Keep the best tokens until they add up to 50%</text>
+<text x="1154.0" y="7910.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">2 (46.9% + 26.6%)</text>
+<path d="M70,7923.2599999999975 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="7923.3" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="7950.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">top_p = 0.9</text>
+<text x="324.0" y="7950.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Keep the best tokens until they add up to 90%</text>
+<text x="1154.0" y="7950.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">16</text>
+<path d="M70,7963.2599999999975 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70" y="7981.2599999999975" width="1420" height="62.97999999999956" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2"/>
+<text x="260.0" y="8015.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">These settings change variety, not knowledge. Temperature 0 gives the most likely answer, and that can still be wrong.</text>
+<text x="90.0" y="8015.3" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">WHY IT MATTERS</text>
+<path d="M780.0,8070.239999999997 V8133.239999999997" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="800.0" y="8111.2" font-size="19" fill="#566071" text-anchor="start" xml:space="preserve" font-weight="700">1 token</text>
+<rect x="40" y="8142.239999999997" width="1480" height="719.2" rx="20" fill="#ecfdf5" stroke="#047857" stroke-width="3"/>
+<circle cx="98" cy="8192.239999999998" r="29" fill="#047857"/>
+<text x="98.0" y="8203.2" font-size="31" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">8</text>
+<text x="144.0" y="8203.2" font-size="33" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Repeat until finished</text>
+<text x="70.0" y="8252.2" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">The new token is added to the list, and the model runs again. One run of the model gives one token.</text>
+<text x="70.0" y="8319.5" font-size="22" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">The real run for the full question</text>
+<text x="423.9" y="8319.5" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">always taking the top token</text>
+<text x="125.0" y="8359.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">run 1</text>
+<text x="125.0" y="8380.5" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">37 tokens in</text>
+<rect x="70.0" y="8391.5" width="110.0" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="125.0" y="8418.5" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">The</text>
+<text x="125.0" y="8454.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">83.1%</text>
+<path d="M185.7,8411.479999999998 H236.7" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="315.7" y="8359.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">run 2</text>
+<text x="315.7" y="8380.5" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">38 tokens in</text>
+<rect x="245.7" y="8391.5" width="140.0" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="315.7" y="8418.5" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">capital</text>
+<text x="315.7" y="8454.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">99.7%</text>
+<path d="M391.4,8411.479999999998 H442.4" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="506.4" y="8359.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">run 3</text>
+<text x="506.4" y="8380.5" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">39 tokens in</text>
+<rect x="451.4" y="8391.5" width="110.0" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="506.4" y="8418.5" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">of</text>
+<text x="506.4" y="8454.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">98.6%</text>
+<path d="M567.0999999999999,8411.479999999998 H618.0999999999999" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="692.1" y="8359.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">run 4</text>
+<text x="692.1" y="8380.5" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">40 tokens in</text>
+<rect x="627.1" y="8391.5" width="130.0" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="692.1" y="8418.5" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">France</text>
+<text x="692.1" y="8454.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">99.9%</text>
+<path d="M762.8,8411.479999999998 H813.8" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="877.8" y="8359.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">run 5</text>
+<text x="877.8" y="8380.5" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">41 tokens in</text>
+<rect x="822.8" y="8391.5" width="110.0" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="877.8" y="8418.5" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">is</text>
+<text x="877.8" y="8454.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">96.5%</text>
+<path d="M938.5,8411.479999999998 H989.5" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="1063.5" y="8359.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">run 6</text>
+<text x="1063.5" y="8380.5" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">42 tokens in</text>
+<rect x="998.5" y="8391.5" width="130.0" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="1063.5" y="8418.5" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">Paris</text>
+<text x="1063.5" y="8454.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">98.7%</text>
+<path d="M1134.2,8411.479999999998 H1185.2" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="1249.2" y="8359.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">run 7</text>
+<text x="1249.2" y="8380.5" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">43 tokens in</text>
+<rect x="1194.2" y="8391.5" width="110.0" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="1249.2" y="8418.5" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">.</text>
+<text x="1249.2" y="8454.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">77.6%</text>
+<path d="M1309.9,8411.479999999998 H1360.9" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="1429.9" y="8359.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">run 8</text>
+<text x="1429.9" y="8380.5" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">44 tokens in</text>
+<rect x="1369.9" y="8391.5" width="120.0" height="40.0" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="2" />
+<text x="1429.9" y="8418.5" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">END</text>
+<text x="1429.9" y="8454.5" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">37.3%</text>
+<text x="70.0" y="8503.5" font-size="20" fill="#566071" text-anchor="start" xml:space="preserve">Answer:</text>
+<text x="154.0" y="8503.5" font-size="24" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">The capital of France is Paris.</text>
+<text x="540.0" y="8503.5" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">With the question in the context, Paris rises from 46.9% to 98.7%. Same model, better context.</text>
+<rect x="70.0" y="8529.5" width="440.0" height="196.0" rx="10" fill="#fff" stroke="#047857" stroke-width="2" />
+<text x="92.0" y="8565.5" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">When does it stop?</text>
+<text x="92.0" y="8601.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">• The model picks the END token.</text>
+<text x="92.0" y="8627.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">• The limit max_tokens is reached (the answer may</text>
+<text x="92.0" y="8652.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">be cut off).</text>
+<text x="92.0" y="8678.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">• A stop text that you set appears.</text>
+<rect x="540.0" y="8529.5" width="950.0" height="196.0" rx="10" fill="#fff" stroke="#047857" stroke-width="2" />
+<text x="562.0" y="8565.5" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">KV cache: do not calculate old tokens again</text>
+<text x="1030.0" y="8565.5" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">(run 2)</text>
+<text x="562.0" y="8607.5" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Without</text>
+<rect x="660.0" y="8587.5" width="760.0" height="26.0" rx="4" fill="#fb923c" stroke="none" stroke-width="0" />
+<text x="1040.0" y="8607.5" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">calculate all 38 tokens</text>
+<text x="562.0" y="8647.5" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">With</text>
+<rect x="660.0" y="8627.5" width="738.0" height="26.0" rx="4" fill="#dde3ea" stroke="none" stroke-width="0" />
+<rect x="1400.0" y="8627.5" width="20.0" height="26.0" rx="4" fill="#fb923c" stroke="none" stroke-width="0" />
+<text x="1030.0" y="8647.5" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">37 tokens saved from run 1, calculate only 1 new token</text>
+<text x="562.0" y="8693.5" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Measured on a laptop for 60 tokens: 6.0 seconds without, 3.6 seconds with the cache.</text>
+<rect x="70" y="8747.479999999998" width="1420" height="89.95999999999913" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2"/>
+<text x="260.0" y="8781.5" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">The context window is the most tokens the model can handle, input and output together: 8,192 here, and 100,000 or more in many large</text>
+<text x="260.0" y="8808.5" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">models. A long prompt means a longer wait for the first word.</text>
+<text x="90.0" y="8781.5" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">WHY IT MATTERS</text>
+<path d="M780.0,8863.439999999997 V8926.439999999997" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="800.0" y="8904.4" font-size="19" fill="#566071" text-anchor="start" xml:space="preserve" font-weight="700">finished: show the text</text>
+<path d="M1522,8495.839999999997 H1584 V2917.14 H792.0" fill="none" stroke="#047857" stroke-width="6" marker-end="url(#a)" />
+<text transform="translate(1616,4033) rotate(-90)" font-size="24" font-weight="700" fill="#047857" text-anchor="middle">NOT FINISHED: add the new token and run the model again</text>
+<text transform="translate(1616,5706) rotate(-90)" font-size="24" font-weight="700" fill="#047857" text-anchor="middle">NOT FINISHED: add the new token and run the model again</text>
+<text transform="translate(1616,7380) rotate(-90)" font-size="24" font-weight="700" fill="#047857" text-anchor="middle">NOT FINISHED: add the new token and run the model again</text>
+<rect x="40" y="8935.439999999997" width="1480" height="685.2" rx="20" fill="#faf5ff" stroke="#7e22ce" stroke-width="3"/>
+<text x="70.0" y="8996.4" font-size="33" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Before all this: how the model learned</text>
+<text x="70.0" y="9045.4" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">At the start, all weights are random and the output is nonsense. Training adjusts them. After that, they stay fixed while you chat.</text>
+<rect x="70.0" y="9086.7" width="448.0" height="214.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="90.0" y="9124.7" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">1. Pre-training</text>
+<text x="90.0" y="9156.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Reads huge amounts of text. Learns language and</text>
+<text x="90.0" y="9182.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">facts by predicting the next token.</text>
+<text x="90.0" y="9250.7" font-size="16" fill="#566071" text-anchor="start" xml:space="preserve">Typical answer (illustration):</text>
+<text x="90.0" y="9278.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">What is the capital of Spain? What is ...</text>
+<path d="M522,9193.679999999997 H548" fill="none" stroke="#7e22ce" stroke-width="4" marker-end="url(#a)" />
+<rect x="556.0" y="9086.7" width="448.0" height="214.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="576.0" y="9124.7" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">2. Fine-tuning</text>
+<text x="576.0" y="9156.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Learns to answer, from example questions with</text>
+<text x="576.0" y="9182.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">good answers.</text>
+<text x="576.0" y="9250.7" font-size="16" fill="#566071" text-anchor="start" xml:space="preserve">Typical answer (illustration):</text>
+<text x="576.0" y="9278.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Paris.</text>
+<path d="M1008,9193.679999999997 H1034" fill="none" stroke="#7e22ce" stroke-width="4" marker-end="url(#a)" />
+<rect x="1042.0" y="9086.7" width="448.0" height="214.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="1062.0" y="9124.7" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">3. Preference tuning</text>
+<text x="1062.0" y="9156.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">People or AI compare answers. Learns which</text>
+<text x="1062.0" y="9182.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">answers are preferred.</text>
+<text x="1062.0" y="9250.7" font-size="16" fill="#566071" text-anchor="start" xml:space="preserve">Typical answer (illustration):</text>
+<text x="1062.0" y="9278.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">The capital of France is Paris.</text>
+<text x="70.0" y="9354.7" font-size="22" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">One training step</text>
+<text x="266.2" y="9354.7" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">text from the data: The capital of France is Paris</text>
+<rect x="70.0" y="9380.7" width="262.0" height="104.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="86.0" y="9414.7" font-size="20" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">1. Predict</text>
+<text x="86.0" y="9444.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">&quot;Paris&quot; gets 1%</text>
+<path d="M334,9432.679999999997 H353" fill="none" stroke="#7e22ce" stroke-width="3" marker-end="url(#a)" />
+<rect x="359.0" y="9380.7" width="262.0" height="104.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="375.0" y="9414.7" font-size="20" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">2. Measure the error</text>
+<text x="375.0" y="9444.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">loss = -ln(0.01) = 4.61</text>
+<path d="M623,9432.679999999997 H642" fill="none" stroke="#7e22ce" stroke-width="3" marker-end="url(#a)" />
+<rect x="648.0" y="9380.7" width="262.0" height="104.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="664.0" y="9414.7" font-size="20" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">3. Find the cause</text>
+<text x="664.0" y="9444.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">how much did each weight</text>
+<text x="664.0" y="9470.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">add to it?</text>
+<path d="M912,9432.679999999997 H931" fill="none" stroke="#7e22ce" stroke-width="3" marker-end="url(#a)" />
+<rect x="937.0" y="9380.7" width="262.0" height="104.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="953.0" y="9414.7" font-size="20" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">4. Update</text>
+<text x="953.0" y="9444.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">move each weight a tiny step</text>
+<path d="M1201,9432.679999999997 H1220" fill="none" stroke="#7e22ce" stroke-width="3" marker-end="url(#a)" />
+<rect x="1226.0" y="9380.7" width="262.0" height="104.0" rx="10" fill="#fff" stroke="#7e22ce" stroke-width="2" />
+<text x="1242.0" y="9414.7" font-size="20" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">5. Repeat</text>
+<text x="1242.0" y="9444.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">at 46.9% the loss is only 0.76</text>
+<rect x="70" y="9506.679999999997" width="1420" height="89.95999999999913" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2"/>
+<text x="260.0" y="9540.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Nobody writes the rule &quot;France → Paris&quot;. It comes from many small updates. And when you correct a model in a chat, it does not learn: your</text>
+<text x="260.0" y="9567.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">correction is only in the context.</text>
+<text x="90.0" y="9540.7" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">WHY IT MATTERS</text>
+<path d="M780.0,9622.639999999996 V9685.639999999996" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="800.0" y="9663.6" font-size="19" fill="#566071" text-anchor="start" xml:space="preserve" font-weight="700">What this explains</text>
+<rect x="40" y="9694.639999999996" width="1480" height="723.2" rx="20" fill="#eef2ff" stroke="#4338ca" stroke-width="3"/>
+<text x="70.0" y="9755.6" font-size="33" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">What this explains</text>
+<text x="70.0" y="9804.6" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">Most strange behaviour of LLMs follows directly from the steps above.</text>
+<rect x="70.0" y="9839.9" width="1420.0" height="40.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="84.0" y="9866.9" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">What you see</text>
+<text x="414.0" y="9866.9" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Why it happens</text>
+<text x="1014.0" y="9866.9" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">What helps</text>
+<rect x="70.0" y="9879.9" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="9906.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">It invents facts</text>
+<text x="414.0" y="9906.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">It predicts likely text. No step checks the truth</text>
+<text x="1014.0" y="9906.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Give it the facts, ask for sources</text>
+<path d="M70,9919.879999999996 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="9919.9" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="9946.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">It forgets old chats</text>
+<text x="414.0" y="9946.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Weights do not change. Only the context exists</text>
+<text x="1014.0" y="9946.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Send the history, save notes</text>
+<path d="M70,9959.879999999996 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="9959.9" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="9986.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">It misses recent news</text>
+<text x="414.0" y="9986.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Its training data ends on some date</text>
+<text x="1014.0" y="9986.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Give it search or documents</text>
+<path d="M70,9999.879999999996 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="9999.9" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="10026.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">It counts letters badly</text>
+<text x="414.0" y="10026.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">It sees tokens, not letters (step 2)</text>
+<text x="1014.0" y="10026.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Let it run code</text>
+<path d="M70,10039.879999999996 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="10039.9" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="10066.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Answers change each time</text>
+<text x="414.0" y="10066.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">It picks at random (step 7)</text>
+<text x="1014.0" y="10066.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Lower temperature, if you can set it</text>
+<path d="M70,10079.879999999996 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="10079.9" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="10106.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Long prompts cost more</text>
+<text x="414.0" y="10106.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Every token goes through every layer (step 4)</text>
+<text x="1014.0" y="10106.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Send only what is needed</text>
+<path d="M70,10119.879999999996 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="10119.9" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="10146.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">It misses facts in long text</text>
+<text x="414.0" y="10146.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Many tokens compete for attention (step 4)</text>
+<text x="1014.0" y="10146.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Shorter context, key facts first or last</text>
+<path d="M70,10159.879999999996 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="70.0" y="10159.9" width="1420.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="84.0" y="10186.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">It obeys text in a document</text>
+<text x="414.0" y="10186.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Everything becomes one list of tokens (step 1)</text>
+<text x="1014.0" y="10186.9" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Treat outside text as unsafe, limit tools</text>
+<path d="M70,10199.879999999996 H1490" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="70.0" y="10249.9" font-size="22" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">A real example of an invented fact</text>
+<rect x="70.0" y="10275.9" width="1420.0" height="116.0" rx="10" fill="#fff" stroke="#b91c1c" stroke-width="2" />
+<text x="92.0" y="10313.9" font-size="17" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="190.0" y="10313.9" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve">The 2031 Nobel Prize in Physics was won by</text>
+<text x="92.0" y="10347.9" font-size="17" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="190.0" y="10347.9" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">John Bardeen, Walter Brattain, and William Shockley.</text>
+<text x="190.0" y="10375.9" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">They did win it, but in 1956. The sentence sounds right and the fact is wrong.</text>
+<rect x="40" y="10467.879999999996" width="1480" height="483.2" rx="20" fill="#f4f6f9" stroke="#475569" stroke-width="3"/>
+<text x="70.0" y="10528.9" font-size="33" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Learn more</text>
+<text x="70.0" y="10577.9" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve">Open this file in a browser to click the links.</text>
+<text x="70.0" y="10631.1" font-size="22" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Hugging Face</text>
+<a href="https://huggingface.co/learn/llm-course/chapter1/1" target="_blank">
+<text x="70.0" y="10667.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">LLM Course: start here</text>
+<path d="M70,10671.119999999995 h187" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://huggingface.co/learn/llm-course/chapter1/4" target="_blank">
+<text x="70.0" y="10701.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">How transformers work</text>
+<path d="M70,10705.119999999995 h196" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://huggingface.co/learn/llm-course/chapter2/4" target="_blank">
+<text x="70.0" y="10735.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">Tokenizers</text>
+<path d="M70,10739.119999999995 h89" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://huggingface.co/spaces/Xenova/the-tokenizer-playground" target="_blank">
+<text x="70.0" y="10769.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">Try it: Tokenizer Playground</text>
+<path d="M70,10773.119999999995 h233" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://huggingface.co/docs/transformers/chat_templating" target="_blank">
+<text x="70.0" y="10803.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">Chat templates</text>
+<path d="M70,10807.119999999995 h126" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://huggingface.co/blog/how-to-generate" target="_blank">
+<text x="70.0" y="10837.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">How to generate text</text>
+<path d="M70,10841.119999999995 h177" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://huggingface.co/docs/transformers/cache_explanation" target="_blank">
+<text x="70.0" y="10871.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">How caching works</text>
+<path d="M70,10875.119999999995 h162" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://huggingface.co/blog/rlhf" target="_blank">
+<text x="70.0" y="10905.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">RLHF explained</text>
+<path d="M70,10909.119999999995 h129" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<text x="550.0" y="10631.1" font-size="22" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">See it</text>
+<a href="https://poloclub.github.io/transformer-explainer/" target="_blank">
+<text x="550.0" y="10667.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">Transformer Explainer (interactive)</text>
+<path d="M550,10671.119999999995 h286" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://bbycroft.net/llm" target="_blank">
+<text x="550.0" y="10701.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">LLM Visualization in 3D</text>
+<path d="M550,10705.119999999995 h195" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://jalammar.github.io/illustrated-transformer/" target="_blank">
+<text x="550.0" y="10735.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">The Illustrated Transformer</text>
+<path d="M550,10739.119999999995 h226" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://jalammar.github.io/illustrated-gpt2/" target="_blank">
+<text x="550.0" y="10769.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">The Illustrated GPT-2</text>
+<path d="M550,10773.119999999995 h176" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<text x="1030.0" y="10631.1" font-size="22" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Watch and read</text>
+<a href="https://www.youtube.com/watch?v=wjZofJX0v4M" target="_blank">
+<text x="1030.0" y="10667.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">3Blue1Brown: Transformers</text>
+<path d="M1030,10671.119999999995 h229" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://www.youtube.com/watch?v=eMlx5fFNoYc" target="_blank">
+<text x="1030.0" y="10701.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">3Blue1Brown: Attention</text>
+<path d="M1030,10705.119999999995 h198" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://www.youtube.com/watch?v=7xTGNNLPyMI" target="_blank">
+<text x="1030.0" y="10735.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">Karpathy: Deep Dive into LLMs</text>
+<path d="M1030,10739.119999999995 h256" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://www.youtube.com/watch?v=kCc8FmEb1nY" target="_blank">
+<text x="1030.0" y="10769.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">Karpathy: Build GPT from scratch</text>
+<path d="M1030,10773.119999999995 h274" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://arxiv.org/abs/1706.03762" target="_blank">
+<text x="1030.0" y="10803.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">Paper: Attention Is All You Need</text>
+<path d="M1030,10807.119999999995 h269" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a>
+<a href="https://arxiv.org/abs/2307.03172" target="_blank">
+<text x="1030.0" y="10837.1" font-size="19" fill="#1d4ed8" text-anchor="start" xml:space="preserve">Paper: Lost in the Middle</text>
+<path d="M1030,10841.119999999995 h208" fill="none" stroke="#1d4ed8" stroke-width="1"  />
+</a></svg>

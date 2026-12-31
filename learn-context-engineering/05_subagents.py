@@ -28,6 +28,7 @@ Avoid them for: tiny tasks, or several agents editing the same file.
 
 This lesson: measure the saving, then run a fan-out and a pipeline.
 
+Picture:  diagrams/05_subagents.svg
 Run:  uv run python 05_subagents.py
 """
 

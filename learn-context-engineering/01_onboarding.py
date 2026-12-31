@@ -22,6 +22,7 @@ The rest of the course is five ways to do that:
 
 This lesson: measure a context, then check your setup.
 
+Picture:  diagrams/01_onboarding.svg
 Run:  uv run python 01_onboarding.py
 """
 

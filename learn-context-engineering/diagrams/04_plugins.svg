@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1026" viewBox="0 0 1400 1026" font-family="Segoe UI,Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1026" fill="#fff"/><rect width="1400" height="10" fill="#7e22ce"/><circle cx="82" cy="62" r="32" fill="#7e22ce"/>
+<text x="82.0" y="72.0" font-size="27" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">4</text>
+<text x="134.0" y="75.0" font-size="38" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Plugins: bundle everything for a team</text>
+<text x="50.0" y="132.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">Skills, tools and commands are separate pieces. A plugin puts them in one folder, so one install gives the whole workflow.</text>
+<rect x="50.0" y="167.8" width="439.5" height="166.4" rx="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="2.5" />
+<text x="68.0" y="205.8" font-size="21" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">The folder: release-helper/</text>
+<text x="68.0" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">.claude-plugin/plugin.json</text>
+<text x="68.0" y="259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">skills/changelog/SKILL.md</text>
+<text x="68.0" y="284.9" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">.mcp.json</text>
+<text x="68.0" y="310.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">commands/release-notes.md</text>
+<path d="M494.5,251.01999999999998 H546.5" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="553.5" y="167.8" width="293.0" height="166.4" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="571.5" y="205.8" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Install</text>
+<text x="571.5" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The agent reads the manifest</text>
+<text x="571.5" y="259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">and looks in the standard</text>
+<text x="571.5" y="284.9" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">folders.</text>
+<path d="M851.5,251.01999999999998 H903.5" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="910.5" y="167.8" width="439.5" height="166.4" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="928.5" y="205.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">The agent now has</text>
+<text x="928.5" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Skill: changelog</text>
+<text x="928.5" y="259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">MCP server: github</text>
+<text x="928.5" y="284.9" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Command: /release-helper:release-notes</text>
+<text x="50.0" y="390.2" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">What each part is for</text>
+<rect x="50.0" y="412.2" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="438.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Part</text>
+<text x="478.9" y="438.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Job</text>
+<text x="1142.7" y="438.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Learned in</text>
+<rect x="50.0" y="450.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="476.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">plugin.json</text>
+<text x="478.9" y="476.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The name and version of the plugin</text>
+<text x="1142.7" y="476.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">this lesson</text>
+<path d="M50,490.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="490.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="516.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">skills/</text>
+<text x="478.9" y="516.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Knowledge</text>
+<text x="1142.7" y="516.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">lesson 02</text>
+<path d="M50,530.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="530.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="556.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">.mcp.json</text>
+<text x="478.9" y="556.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Which MCP servers to connect</text>
+<text x="1142.7" y="556.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">lesson 03</text>
+<path d="M50,570.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="570.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="596.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">commands/</text>
+<text x="478.9" y="596.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Saved prompts that you start with /</text>
+<text x="1142.7" y="596.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">this lesson</text>
+<path d="M50,610.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="610.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="636.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">agents/ (optional)</text>
+<text x="478.9" y="636.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Sub-agents</text>
+<text x="1142.7" y="636.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">lesson 05</text>
+<path d="M50,650.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="650.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="676.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">hooks/ (optional)</text>
+<text x="478.9" y="676.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Code that runs automatically</text>
+<text x="1142.7" y="676.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">lesson 06</text>
+<path d="M50,690.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="744.2" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">A slash command is a prompt with a gap</text>
+<rect x="50.0" y="766.2" width="396.0" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="804.2" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">You type</text>
+<text x="68.0" y="832.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">/release-helper:release-notes 2.4.0</text>
+<path d="M451.0,823.82 H495.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="502.0" y="766.2" width="396.0" height="115.2" rx="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="2.5" />
+<text x="520.0" y="804.2" font-size="21" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">The saved prompt</text>
+<text x="520.0" y="832.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Write release notes for version</text>
+<text x="520.0" y="857.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">$ARGUMENTS. Max 10 bullets.</text>
+<path d="M903.0,823.82 H947.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="954.0" y="766.2" width="396.0" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="972.0" y="804.2" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Sent to the model</text>
+<text x="972.0" y="832.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Write release notes for version 2.4.0. Max 10</text>
+<text x="972.0" y="857.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">bullets.</text>
+<rect x="50.0" y="909.4" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="942.4" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="942.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Keep the plugin in git, so every teammate gets the same context. A marketplace is a list of plugins that people can install.</text>
+<text x="50.0" y="1002.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Run it:  uv run python 04_plugins.py</text></svg>

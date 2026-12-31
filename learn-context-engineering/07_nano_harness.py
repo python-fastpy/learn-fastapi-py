@@ -19,6 +19,7 @@ Where each earlier unit plugs in:
 
 A step limit stops the loop from running forever.
 
+Picture:  diagrams/07_nano_harness.svg
 Run:  uv run python 07_nano_harness.py
 """
 

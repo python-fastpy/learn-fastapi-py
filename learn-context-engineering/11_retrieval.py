@@ -14,6 +14,7 @@ Two ways to score:
 Many real systems use both, then a RERANKER model re-sorts the best results.
 This lesson uses keywords, because you can see exactly how the score is made.
 
+Picture:  diagrams/11_retrieval.svg
 Run:  uv run python 11_retrieval.py
 """
 

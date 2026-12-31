@@ -15,6 +15,7 @@ Text that fits in the window can still hurt. Four common problems:
 
 This lesson: clean a messy context, then ask the same question with both.
 
+Picture:  diagrams/14_context_failures.svg
 Run:  uv run python 14_context_failures.py
 """
 

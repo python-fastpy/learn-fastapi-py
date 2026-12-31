@@ -12,6 +12,7 @@ it guesses. Good tools have:
 
 This lesson: ask the same questions with vague tools and with clear tools.
 
+Picture:  diagrams/13_tool_design.svg
 Run:  uv run python 13_tool_design.py
 """
 

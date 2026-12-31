@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1028" viewBox="0 0 1400 1028" font-family="Segoe UI,Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1028" fill="#fff"/><rect width="1400" height="10" fill="#b91c1c"/><circle cx="82" cy="62" r="32" fill="#b91c1c"/>
+<text x="82.0" y="72.0" font-size="27" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">14</text>
+<text x="134.0" y="75.0" font-size="38" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Context failures: when more is worse</text>
+<text x="50.0" y="132.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">Text can fit in the window and still hurt the answer. Cleaning the context often helps more than adding to it.</text>
+<text x="50.0" y="201.8" font-size="23" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Four common problems</text>
+<rect x="50.0" y="223.8" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="249.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Problem</text>
+<text x="267.1" y="249.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">What it looks like</text>
+<text x="876.5" y="249.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Fix</text>
+<rect x="50.0" y="261.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="287.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Buried</text>
+<text x="267.1" y="287.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The key fact is in the middle of a lot of text</text>
+<text x="876.5" y="287.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Remove what is not needed</text>
+<path d="M50,301.82 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="301.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="327.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Distracting</text>
+<text x="267.1" y="327.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Unrelated text pulls the answer off topic</text>
+<text x="876.5" y="327.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Remove what is not needed</text>
+<path d="M50,341.82 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="341.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="367.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Conflicting</text>
+<text x="267.1" y="367.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">An old and a new version of the same fact</text>
+<text x="876.5" y="367.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Keep only the newest</text>
+<path d="M50,381.82 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="381.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="407.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Poisoned</text>
+<text x="267.1" y="407.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">An early mistake is repeated again and again</text>
+<text x="876.5" y="407.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Correct it, or start a new session</text>
+<path d="M50,421.82 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="475.8" font-size="23" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Example: What is the API limit?</text>
+<rect x="50.0" y="497.8" width="560.0" height="250.0" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="68.0" y="533.8" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Messy context: 22 notes</text>
+<rect x="72.0" y="551.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="113.0" y="576.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="160.0" y="551.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="201.0" y="576.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="248.0" y="551.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="289.0" y="576.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="336.0" y="551.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="377.0" y="576.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="424.0" y="551.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="465.0" y="576.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="512.0" y="551.8" width="82.0" height="38.0" rx="6" fill="#fca5a5" stroke="#fff" stroke-width="1" />
+<text x="553.0" y="576.8" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">100/min</text>
+<rect x="72.0" y="597.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="113.0" y="622.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="160.0" y="597.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="201.0" y="622.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="248.0" y="597.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="289.0" y="622.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="336.0" y="597.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="377.0" y="622.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="424.0" y="597.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="465.0" y="622.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="512.0" y="597.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="553.0" y="622.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="72.0" y="643.8" width="82.0" height="38.0" rx="6" fill="#6ee7b7" stroke="#fff" stroke-width="1" />
+<text x="113.0" y="668.8" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">500/min</text>
+<rect x="160.0" y="643.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="201.0" y="668.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="248.0" y="643.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="289.0" y="668.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="336.0" y="643.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="377.0" y="668.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="424.0" y="643.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="465.0" y="668.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="512.0" y="643.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="553.0" y="668.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="72.0" y="689.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="113.0" y="714.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="160.0" y="689.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="201.0" y="714.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="248.0" y="689.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="289.0" y="714.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<rect x="336.0" y="689.8" width="82.0" height="38.0" rx="6" fill="#e2e8f0" stroke="#fff" stroke-width="1" />
+<text x="377.0" y="714.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">plants</text>
+<text x="440.0" y="729.8" font-size="16" fill="#566071" text-anchor="start" xml:space="preserve">no dates</text>
+<path d="M618,622.8199999999999 H782" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<text x="700.0" y="576.8" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">keep the topic,</text>
+<text x="700.0" y="600.8" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">keep the newest</text>
+<rect x="792.0" y="497.8" width="558.0" height="250.0" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="810.0" y="533.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Clean context: 1 note</text>
+<rect x="812.0" y="559.8" width="518.0" height="54.0" rx="6" fill="#6ee7b7" stroke="#fff" stroke-width="1" />
+<text x="1071.0" y="593.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">The API limit is 500 requests per minute.</text>
+<text x="812.0" y="653.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">One fact. Nothing to guess.</text>
+<text x="156.0" y="796.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">messy</text>
+<rect x="170.0" y="769.8" width="960.0" height="38.0" rx="5" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1144.0" y="796.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">900 tokens</text>
+<text x="156.0" y="846.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">clean</text>
+<rect x="170.0" y="819.8" width="10.7" height="38.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="194.7" y="846.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">10 tokens</text>
+<rect x="50.0" y="883.8" width="1300.0" height="80.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="916.8" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="916.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Bad answer? Print the exact messages the model received, and ask: could a person answer correctly from only this? If not, fix the</text>
+<text x="215.0" y="943.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">context first.</text>
+<text x="50.0" y="1003.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Run it:  uv run python 14_context_failures.py</text></svg>

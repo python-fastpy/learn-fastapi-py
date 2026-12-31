@@ -12,6 +12,7 @@ note is loaded only when it matches.
 
 This lesson: save three notes, start a "new session", load only what fits.
 
+Picture:  diagrams/09_memory.svg
 Run:  uv run python 09_memory.py
 """
 

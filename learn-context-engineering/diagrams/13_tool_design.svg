@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1122" viewBox="0 0 1400 1122" font-family="Segoe UI,Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1122" fill="#fff"/><rect width="1400" height="10" fill="#c2410c"/><circle cx="82" cy="62" r="32" fill="#c2410c"/>
+<text x="82.0" y="72.0" font-size="27" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">13</text>
+<text x="134.0" y="75.0" font-size="38" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Tool design: help the model choose</text>
+<text x="50.0" y="132.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">The model sees only a tool&#x27;s name, description and inputs. If these are vague, it has to guess.</text>
+<text x="50.0" y="201.8" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">The same two tools, described badly and well</text>
+<rect x="50.0" y="223.8" width="630.0" height="118.0" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="68.0" y="261.8" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Vague</text>
+<text x="68.0" y="289.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">get_info: &quot;Gets info&quot;</text>
+<text x="68.0" y="315.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">get_data: &quot;Gets data&quot;</text>
+<rect x="720.0" y="223.8" width="630.0" height="118.0" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="738.0" y="261.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Clear</text>
+<text x="738.0" y="289.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">search_help_articles: &quot;Use for how to questions.&quot;</text>
+<text x="738.0" y="315.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">get_order_status: &quot;Use when the user asks where an order is.&quot;</text>
+<text x="50.0" y="395.8" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Which tool was chosen?</text>
+<text x="323.4" y="395.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real output, with simple word matching in place of a model</text>
+<rect x="50.0" y="417.8" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="443.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Question</text>
+<text x="483.4" y="443.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Vague tools</text>
+<text x="860.8" y="443.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Clear tools</text>
+<rect x="50.0" y="455.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="481.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">How to reset my password?</text>
+<text x="483.4" y="481.8" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">RIGHT get_info (lucky)</text>
+<text x="860.8" y="481.8" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">RIGHT search_help_articles</text>
+<path d="M50,495.82 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="495.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="521.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Where is order 1234?</text>
+<text x="483.4" y="521.8" font-size="18" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">WRONG get_info</text>
+<text x="860.8" y="521.8" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">RIGHT get_order_status</text>
+<path d="M50,535.8199999999999 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="589.8" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Give back short results</text>
+<rect x="50.0" y="611.8" width="630.0" height="86.0" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="68.0" y="649.8" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Everything</text>
+<text x="68.0" y="677.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">status, date and a huge warehouse log</text>
+<rect x="720.0" y="611.8" width="630.0" height="86.0" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="738.0" y="649.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Only what is needed</text>
+<text x="738.0" y="677.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">shipped, arrives Friday</text>
+<text x="50.0" y="749.8" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Write helpful errors</text>
+<rect x="50.0" y="771.8" width="630.0" height="89.6" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="68.0" y="809.8" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Bad error</text>
+<text x="68.0" y="837.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Error 400</text>
+<rect x="720.0" y="771.8" width="630.0" height="89.6" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="738.0" y="809.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Good error</text>
+<text x="738.0" y="837.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">No order &#x27;#12&#x27;. Order ids are 4 digits, like 1234. Ask the user to check it.</text>
+<text x="50.0" y="913.4" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Checklist</text>
+<rect x="50.0" y="935.4" width="162.1" height="46.0" rx="23" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<path d="M68,959.42 l7,7 l12,-15" fill="none" stroke="#047857" stroke-width="3.5"  />
+<text x="96.0" y="965.4" font-size="19" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Clear name</text>
+<rect x="230.1" y="935.4" width="243.4" height="46.0" rx="23" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<path d="M248.13,959.42 l7,7 l12,-15" fill="none" stroke="#047857" stroke-width="3.5"  />
+<text x="276.1" y="965.4" font-size="19" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Says WHEN to use it</text>
+<rect x="491.6" y="935.4" width="146.9" height="46.0" rx="23" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<path d="M509.58,959.42 l7,7 l12,-15" fill="none" stroke="#047857" stroke-width="3.5"  />
+<text x="537.6" y="965.4" font-size="19" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Few tools</text>
+<rect x="656.5" y="935.4" width="174.9" height="46.0" rx="23" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<path d="M674.51,959.42 l7,7 l12,-15" fill="none" stroke="#047857" stroke-width="3.5"  />
+<text x="702.5" y="965.4" font-size="19" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Short results</text>
+<rect x="849.4" y="935.4" width="186.4" height="46.0" rx="23" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<path d="M867.37890625,959.42 l7,7 l12,-15" fill="none" stroke="#047857" stroke-width="3.5"  />
+<text x="895.4" y="965.4" font-size="19" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Helpful errors</text>
+<rect x="50.0" y="1005.4" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1038.4" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1038.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">If a new teammate could not choose the right tool from the descriptions, the model cannot either.</text>
+<text x="50.0" y="1098.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Run it:  uv run python 13_tool_design.py</text></svg>

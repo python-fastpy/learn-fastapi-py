@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1085" viewBox="0 0 1400 1085" font-family="Segoe UI,Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1085" fill="#fff"/><rect width="1400" height="10" fill="#7e22ce"/><circle cx="82" cy="62" r="32" fill="#7e22ce"/>
+<text x="82.0" y="72.0" font-size="27" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">2</text>
+<text x="134.0" y="75.0" font-size="38" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Agent skills: load knowledge only when needed</text>
+<text x="50.0" y="132.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">A skill is a folder with instructions. The agent always sees a short description, and opens the long text only when a task needs it.</text>
+<rect x="50.0" y="167.8" width="286.0" height="166.4" rx="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="2.5" />
+<text x="68.0" y="205.8" font-size="21" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">1. Always in context</text>
+<text x="68.0" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">write-commit-message</text>
+<text x="68.0" y="259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">review-python</text>
+<text x="68.0" y="284.9" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">write-sql</text>
+<text x="68.0" y="310.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">(name + one line each)</text>
+<path d="M341.0,251.01999999999998 H381.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="388.0" y="167.8" width="286.0" height="166.4" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="406.0" y="205.8" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">2. A task arrives</text>
+<text x="406.0" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">&quot;Please write a commit</text>
+<text x="406.0" y="259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">message for my bug fix&quot;</text>
+<path d="M679.0,251.01999999999998 H719.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="726.0" y="167.8" width="286.0" height="166.4" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="744.0" y="205.8" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">3. Choose</text>
+<text x="744.0" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The model compares the task</text>
+<text x="744.0" y="259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">with the descriptions.</text>
+<path d="M1017.0,251.01999999999998 H1057.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="1064.0" y="167.8" width="286.0" height="166.4" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1082.0" y="205.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">4. Load one skill</text>
+<text x="1082.0" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The full text of</text>
+<text x="1082.0" y="259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">write-commit-message</text>
+<text x="50.0" y="390.2" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Tokens used</text>
+<text x="200.3" y="390.2" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real output of the lesson</text>
+<text x="316.0" y="439.2" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">load only what is needed</text>
+<rect x="330.0" y="412.2" width="244.5" height="38.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="588.5" y="439.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">339 tokens</text>
+<text x="316.0" y="489.2" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">load every skill</text>
+<rect x="330.0" y="462.2" width="800.0" height="38.0" rx="5" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1144.0" y="489.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1,109 tokens</text>
+<text x="50.0" y="554.2" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">What is inside a skill folder</text>
+<rect x="50.0" y="576.2" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="602.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">File</text>
+<text x="584.0" y="602.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">When it is read</text>
+<rect x="50.0" y="614.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="640.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">SKILL.md: name + description</text>
+<text x="584.0" y="640.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Always</text>
+<path d="M50,654.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="654.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="680.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">SKILL.md: instructions</text>
+<text x="584.0" y="680.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">When the task matches</text>
+<path d="M50,694.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="694.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="720.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">references/style-guide.md</text>
+<text x="584.0" y="720.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Only if the instructions point to it</text>
+<path d="M50,734.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="734.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="760.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">scripts/check.py</text>
+<text x="584.0" y="760.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">It is run. Only its output enters the context</text>
+<path d="M50,774.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="828.2" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Skill not working?</text>
+<rect x="50.0" y="850.2" width="416.0" height="89.6" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="68.0" y="888.2" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Never chosen</text>
+<text x="68.0" y="916.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Say WHAT it does and WHEN to use it.</text>
+<rect x="492.0" y="850.2" width="416.0" height="89.6" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="510.0" y="888.2" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Chosen too often</text>
+<text x="510.0" y="916.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The description is too broad. Narrow it.</text>
+<rect x="934.0" y="850.2" width="416.0" height="89.6" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="952.0" y="888.2" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Not found</text>
+<text x="952.0" y="916.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Check the path and the --- header.</text>
+<rect x="50.0" y="967.8" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1000.8" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1000.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">The description is the most important line: it is all the model sees when it chooses.</text>
+<text x="50.0" y="1060.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Run it:  uv run python 02_agent_skills.py</text></svg>

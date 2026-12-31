@@ -15,6 +15,7 @@ changing text last.
 This lesson: measure how much of the prompt could be reused with two layouts.
 It simulates the matching; it does not call a model.
 
+Picture:  diagrams/12_prompt_caching.svg
 Run:  uv run python 12_prompt_caching.py
 """
 

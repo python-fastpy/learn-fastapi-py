@@ -19,6 +19,7 @@ Here client and server share one process, so there is nothing to start.
 
 Older tutorials say `FastMCP`; version 2 of the SDK renamed it `MCPServer`.
 
+Picture:  diagrams/03b_mcp_real.svg
 Run:  uv run python 03b_mcp_real.py
 """
 

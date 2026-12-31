@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="934" viewBox="0 0 1400 934" font-family="Segoe UI,Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="934" fill="#fff"/><rect width="1400" height="10" fill="#4338ca"/><circle cx="82" cy="62" r="32" fill="#4338ca"/>
+<text x="82.0" y="72.0" font-size="27" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">8</text>
+<text x="134.0" y="75.0" font-size="38" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Compaction: when the window gets full</text>
+<text x="50.0" y="132.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">The loop only adds messages. Before they stop fitting, make the conversation smaller.</text>
+<text x="50.0" y="201.8" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">The same conversation after each fix</text>
+<text x="462.5" y="201.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real token counts; the summary was written by hand</text>
+<text x="316.0" y="250.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">start</text>
+<rect x="330.0" y="223.8" width="800.0" height="38.0" rx="5" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1144.0" y="250.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1,206 tokens</text>
+<text x="316.0" y="300.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">1. clear old tool results</text>
+<rect x="330.0" y="273.8" width="395.4" height="38.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="739.4" y="300.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">596 tokens</text>
+<text x="316.0" y="350.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">2. summarize old turns</text>
+<rect x="330.0" y="323.8" width="35.8" height="38.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="379.8" y="350.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">54 tokens</text>
+<text x="50.0" y="415.8" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">What changes</text>
+<text x="50.0" y="469.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Start</text>
+<rect x="160.0" y="437.8" width="90.0" height="50.0" rx="6" fill="#cbd5e1" stroke="#fff" stroke-width="2" />
+<text x="205.0" y="469.8" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">rules</text>
+<rect x="254.0" y="437.8" width="110.0" height="50.0" rx="6" fill="#a5b4fc" stroke="#fff" stroke-width="2" />
+<text x="309.0" y="469.8" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">question</text>
+<rect x="368.0" y="437.8" width="420.0" height="50.0" rx="6" fill="#fdba74" stroke="#fff" stroke-width="2" />
+<text x="578.0" y="469.8" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">tool result (long log)</text>
+<rect x="792.0" y="437.8" width="350.0" height="50.0" rx="6" fill="#d8b4fe" stroke="#fff" stroke-width="2" />
+<text x="967.0" y="469.8" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">old answers</text>
+<rect x="1146.0" y="437.8" width="110.0" height="50.0" rx="6" fill="#6ee7b7" stroke="#fff" stroke-width="2" />
+<text x="1201.0" y="469.8" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">recent</text>
+<text x="50.0" y="531.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Fix 1</text>
+<rect x="160.0" y="499.8" width="90.0" height="50.0" rx="6" fill="#cbd5e1" stroke="#fff" stroke-width="2" />
+<text x="205.0" y="531.8" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">rules</text>
+<rect x="254.0" y="499.8" width="110.0" height="50.0" rx="6" fill="#a5b4fc" stroke="#fff" stroke-width="2" />
+<text x="309.0" y="531.8" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">question</text>
+<rect x="368.0" y="499.8" width="90.0" height="50.0" rx="6" fill="#fed7aa" stroke="#fff" stroke-width="2" />
+<text x="413.0" y="531.8" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">cleared</text>
+<rect x="462.0" y="499.8" width="350.0" height="50.0" rx="6" fill="#d8b4fe" stroke="#fff" stroke-width="2" />
+<text x="637.0" y="531.8" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">old answers</text>
+<rect x="816.0" y="499.8" width="110.0" height="50.0" rx="6" fill="#6ee7b7" stroke="#fff" stroke-width="2" />
+<text x="871.0" y="531.8" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">recent</text>
+<text x="50.0" y="593.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Fix 2</text>
+<rect x="160.0" y="561.8" width="190.0" height="50.0" rx="6" fill="#fde68a" stroke="#fff" stroke-width="2" />
+<text x="255.0" y="593.8" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">rules + summary</text>
+<rect x="354.0" y="561.8" width="110.0" height="50.0" rx="6" fill="#6ee7b7" stroke="#fff" stroke-width="2" />
+<text x="409.0" y="593.8" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">recent</text>
+<text x="50.0" y="657.8" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">The summary keeps what matters</text>
+<rect x="50.0" y="679.8" width="800.0" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="68.0" y="717.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Keep: facts, decisions and rules</text>
+<text x="68.0" y="745.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">PostgreSQL. Login was slow; fixed with idx_users_email. User rule: do not touch the sessions</text>
+<text x="68.0" y="771.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">table.</text>
+<rect x="880.0" y="679.8" width="470.0" height="115.2" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="898.0" y="717.8" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Drop</text>
+<text x="898.0" y="745.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Long logs, long explanations, small talk</text>
+<rect x="50.0" y="817.0" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="850.0" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="850.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">A summary loses detail. Save anything important to a file first (lesson 09). Never separate a tool request from its result.</text>
+<text x="50.0" y="910.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Run it:  uv run python 08_compaction.py</text></svg>

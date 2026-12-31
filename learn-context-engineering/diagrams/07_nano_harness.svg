@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1052" viewBox="0 0 1400 1052" font-family="Segoe UI,Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1052" fill="#fff"/><rect width="1400" height="10" fill="#047857"/><circle cx="82" cy="62" r="32" fill="#047857"/>
+<text x="82.0" y="72.0" font-size="27" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">7</text>
+<text x="134.0" y="75.0" font-size="38" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">The whole agent in one loop</text>
+<text x="50.0" y="132.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">Claude Code and similar agents are built around this loop: ask the model, run the tool it wants, show it the result, ask again.</text>
+<rect x="50.0" y="181.8" width="270.0" height="106.0" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="219.8" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">1. Messages</text>
+<text x="68.0" y="247.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">rules + your task + results so</text>
+<text x="68.0" y="273.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">far</text>
+<rect x="450.0" y="181.8" width="270.0" height="106.0" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="468.0" y="219.8" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">2. Model</text>
+<text x="468.0" y="247.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">reads everything and replies</text>
+<rect x="850.0" y="181.8" width="280.0" height="106.0" rx="12" fill="#fffbea" stroke="#d9a400" stroke-width="2.5" />
+<text x="990.0" y="227.8" font-size="21" fill="#8a5a00" text-anchor="middle" xml:space="preserve" font-weight="700">3. Does it ask</text>
+<text x="990.0" y="255.8" font-size="21" fill="#8a5a00" text-anchor="middle" xml:space="preserve" font-weight="700">for a tool?</text>
+<path d="M326,234.82 H442" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<path d="M726,234.82 H842" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<text x="784.0" y="221.8" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">reply</text>
+<path d="M1136,234.82 H1200" fill="none" stroke="#047857" stroke-width="4" marker-end="url(#a)" />
+<text x="1166.0" y="219.8" font-size="19" fill="#047857" text-anchor="middle" xml:space="preserve" font-weight="700">NO</text>
+<rect x="1208.0" y="196.8" width="142.0" height="76.0" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1279.0" y="229.8" font-size="20" fill="#047857" text-anchor="middle" xml:space="preserve" font-weight="700">Final</text>
+<text x="1279.0" y="255.8" font-size="20" fill="#047857" text-anchor="middle" xml:space="preserve" font-weight="700">answer</text>
+<path d="M990,291.82 V362.82" fill="none" stroke="#c2410c" stroke-width="4" marker-end="url(#a)" />
+<text x="1006.0" y="337.8" font-size="19" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">YES</text>
+<rect x="850.0" y="371.8" width="280.0" height="96.0" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="868.0" y="409.8" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">4. Hook</text>
+<text x="868.0" y="437.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Is this tool call allowed?</text>
+<rect x="450.0" y="371.8" width="270.0" height="96.0" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="468.0" y="409.8" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">5. Run the tool</text>
+<text x="468.0" y="437.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">for example read_file</text>
+<rect x="50.0" y="371.8" width="270.0" height="96.0" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="409.8" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">6. Add the result</text>
+<text x="68.0" y="437.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">to the messages</text>
+<path d="M844,419.82 H730" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<path d="M444,419.82 H330" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<path d="M185,367.82 V297.82" fill="none" stroke="#047857" stroke-width="5" marker-end="url(#a)" />
+<text x="202.0" y="337.8" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">go again (at most 5 times)</text>
+<text x="50.0" y="521.8" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">One real run</text>
+<text x="200.6" y="521.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">placeholder answer, because no token was set</text>
+<rect x="50.0" y="543.8" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="569.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Step</text>
+<text x="257.6" y="569.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">What happens</text>
+<rect x="50.0" y="581.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="607.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Task</text>
+<text x="257.6" y="607.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Read notes.txt and tell me what it says.</text>
+<path d="M50,621.8199999999999 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="621.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="647.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Model asks</text>
+<text x="257.6" y="647.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">read_file(notes.txt)</text>
+<path d="M50,661.8199999999999 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="661.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="687.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Tool returns</text>
+<text x="257.6" y="687.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Context engineering = right information at the right time.</text>
+<path d="M50,701.8199999999999 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="701.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="727.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Model answers</text>
+<text x="257.6" y="727.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">It repeats what the tool said. No tool was asked for, so the loop ends.</text>
+<path d="M50,741.8199999999999 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="795.8" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Where the other lessons fit</text>
+<rect x="50.0" y="817.8" width="308.5" height="89.6" rx="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="2.5" />
+<text x="68.0" y="855.8" font-size="21" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Skills (02)</text>
+<text x="68.0" y="883.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">go into the rules</text>
+<rect x="380.5" y="817.8" width="308.5" height="89.6" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="398.5" y="855.8" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">MCP (03)</text>
+<text x="398.5" y="883.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">adds tools</text>
+<rect x="711.0" y="817.8" width="308.5" height="89.6" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="729.0" y="855.8" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Sub-agents (05)</text>
+<text x="729.0" y="883.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">a tool that starts this loop again</text>
+<rect x="1041.5" y="817.8" width="308.5" height="89.6" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="1059.5" y="855.8" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Hooks (06)</text>
+<text x="1059.5" y="883.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">check before a tool runs</text>
+<rect x="50.0" y="935.4" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="968.4" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="968.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">A step limit is important. Without it, a confused model could continue forever.</text>
+<text x="50.0" y="1028.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Run it:  uv run python 07_nano_harness.py</text></svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1025" viewBox="0 0 1400 1025" font-family="Segoe UI,Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1025" fill="#fff"/><rect width="1400" height="10" fill="#047857"/><circle cx="82" cy="62" r="32" fill="#047857"/>
+<text x="82.0" y="72.0" font-size="27" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">10</text>
+<text x="134.0" y="75.0" font-size="38" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Evals: did my change really help?</text>
+<text x="50.0" y="132.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">Trying one question is a guess. An eval is a fixed list of questions with known answers, scored the same way every time.</text>
+<rect x="50.0" y="167.8" width="396.0" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="205.8" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Test questions</text>
+<text x="68.0" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">with known answers</text>
+<path d="M451.0,225.42 H495.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="502.0" y="167.8" width="396.0" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="520.0" y="205.8" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Ask them with each context</text>
+<text x="520.0" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">A: short, 20 tokens</text>
+<text x="520.0" y="259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">B: complete, 39 tokens</text>
+<path d="M903.0,225.42 H947.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="954.0" y="167.8" width="396.0" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="972.0" y="205.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Compare scores</text>
+<text x="972.0" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">keep the better one</text>
+<text x="50.0" y="339.0" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">The result</text>
+<text x="173.4" y="339.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real output, with simple word matching in place of a model</text>
+<rect x="50.0" y="361.0" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="387.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Question</text>
+<text x="733.7" y="387.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Must contain</text>
+<text x="970.1" y="387.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">A (short)</text>
+<text x="1167.0" y="387.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">B (complete)</text>
+<rect x="50.0" y="399.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="425.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">How many days do customers have for a refund?</text>
+<text x="733.7" y="425.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">30</text>
+<text x="970.1" y="425.0" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">PASS</text>
+<text x="1167.0" y="425.0" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">PASS</text>
+<path d="M50,439.02 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="439.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="465.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Which email address handles support?</text>
+<text x="733.7" y="465.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">help@shop.test</text>
+<text x="970.1" y="465.0" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">PASS</text>
+<text x="1167.0" y="465.0" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">PASS</text>
+<path d="M50,479.02 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="479.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="505.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">What does express shipping cost?</text>
+<text x="733.7" y="505.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">12</text>
+<text x="970.1" y="505.0" font-size="18" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">FAIL</text>
+<text x="1167.0" y="505.0" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">PASS</text>
+<path d="M50,519.02 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="519.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="545.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Which country is not served?</text>
+<text x="733.7" y="545.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Norway</text>
+<text x="970.1" y="545.0" font-size="18" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">FAIL</text>
+<text x="1167.0" y="545.0" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">PASS</text>
+<path d="M50,559.02 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="236.0" y="606.0" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">score A</text>
+<rect x="250.0" y="579.0" width="430.0" height="38.0" rx="5" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="694.0" y="606.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">2 of 4</text>
+<text x="236.0" y="656.0" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">score B</text>
+<rect x="250.0" y="629.0" width="860.0" height="38.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1124.0" y="656.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">4 of 4</text>
+<text x="50.0" y="721.0" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Work like this</text>
+<rect x="50.0" y="743.0" width="287.5" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="781.0" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">1. Measure</text>
+<text x="68.0" y="809.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">get the score today</text>
+<path d="M342.5,800.62 H380.5" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="387.5" y="743.0" width="287.5" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="405.5" y="781.0" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">2. Change ONE thing</text>
+<text x="405.5" y="809.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">or you will not know what</text>
+<text x="405.5" y="834.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">helped</text>
+<path d="M680.0,800.62 H718.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="725.0" y="743.0" width="287.5" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="743.0" y="781.0" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">3. Measure again</text>
+<text x="743.0" y="809.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">with the same questions</text>
+<path d="M1017.5,800.62 H1055.5" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="1062.5" y="743.0" width="287.5" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1080.5" y="781.0" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">4. Keep or undo</text>
+<text x="1080.5" y="809.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">then start again</text>
+<path d="M1206.25,861.22 V884.22 H193.75 V868.22" fill="none" stroke="#047857" stroke-width="4" marker-end="url(#a)" />
+<rect x="50.0" y="908.2" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="941.2" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="941.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Start with 10 to 20 real questions. Every mistake you find becomes a new question. Models vary, so run each one several times.</text>
+<text x="50.0" y="1001.2" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Run it:  uv run python 10_evals.py</text></svg>

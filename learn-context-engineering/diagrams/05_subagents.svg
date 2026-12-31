@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1056" viewBox="0 0 1400 1056" font-family="Segoe UI,Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1056" fill="#fff"/><rect width="1400" height="10" fill="#4338ca"/><circle cx="82" cy="62" r="32" fill="#4338ca"/>
+<text x="82.0" y="72.0" font-size="27" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">5</text>
+<text x="134.0" y="75.0" font-size="38" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Sub-agents: keep the main context clean</text>
+<text x="50.0" y="132.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">A sub-agent does the messy reading in its own context, and gives back only a short summary.</text>
+<rect x="50.0" y="175.8" width="366.7" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="213.8" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Main agent</text>
+<text x="68.0" y="241.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Which module has a bug?</text>
+<path d="M421.6666666666667,233.42 H509.66666666666674" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<text x="466.7" y="219.4" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">task</text>
+<rect x="516.7" y="175.8" width="366.7" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="534.7" y="213.8" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Sub-agent (own context)</text>
+<text x="534.7" y="241.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Reads 12 files. This context is thrown</text>
+<text x="534.7" y="267.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">away afterwards.</text>
+<path d="M888.3333333333335,233.42 H976.3333333333335" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<text x="933.3" y="219.4" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">summary</text>
+<rect x="983.3" y="175.8" width="366.7" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1001.3" y="213.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Main agent</text>
+<text x="1001.3" y="241.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">&quot;module_7.py never closes its</text>
+<text x="1001.3" y="267.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">connection.&quot;</text>
+<text x="50.0" y="347.0" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Tokens in the main agent&#x27;s context</text>
+<text x="445.9" y="347.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real count; the summary was written by hand</text>
+<text x="316.0" y="396.0" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">reads all files itself</text>
+<rect x="330.0" y="369.0" width="820.0" height="38.0" rx="5" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1164.0" y="396.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">3,290 tokens</text>
+<text x="316.0" y="446.0" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">gets a summary</text>
+<rect x="330.0" y="419.0" width="3.7" height="38.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="347.7" y="446.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">15 tokens</text>
+<text x="50.0" y="511.0" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Four ways to organize them</text>
+<rect x="50.0" y="533.0" width="310.0" height="276.0" rx="12" fill="#fff" stroke="#d5dbe3" stroke-width="2" />
+<text x="68.0" y="567.0" font-size="20" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Fan-out / fan-in</text>
+<text x="68.0" y="759.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">All work at once, then the answers</text>
+<text x="68.0" y="783.2" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">are merged</text>
+<rect x="168.0" y="586.0" width="74.0" height="34.0" rx="8" fill="#eef2ff" stroke="#4338ca" stroke-width="2" />
+<text x="205.0" y="609.0" font-size="16" fill="#4338ca" text-anchor="middle" xml:space="preserve" font-weight="700">task</text>
+<rect x="72.0" y="644.0" width="74.0" height="34.0" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2" />
+<text x="109.0" y="667.0" font-size="16" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">agent</text>
+<path d="M176.2,621.02 L114.76,640.02" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#a)" />
+<path d="M109.0,680.02 L176.2,701.02" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#a)" />
+<rect x="168.0" y="644.0" width="74.0" height="34.0" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2" />
+<text x="205.0" y="667.0" font-size="16" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">agent</text>
+<path d="M205.0,621.02 L205.0,640.02" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#a)" />
+<path d="M205.0,680.02 L205.0,701.02" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#a)" />
+<rect x="264.0" y="644.0" width="74.0" height="34.0" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2" />
+<text x="301.0" y="667.0" font-size="16" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">agent</text>
+<path d="M233.8,621.02 L295.24,640.02" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#a)" />
+<path d="M301.0,680.02 L233.8,701.02" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#a)" />
+<rect x="168.0" y="704.0" width="74.0" height="34.0" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="2" />
+<text x="205.0" y="727.0" font-size="16" fill="#047857" text-anchor="middle" xml:space="preserve" font-weight="700">merge</text>
+<rect x="380.0" y="533.0" width="310.0" height="276.0" rx="12" fill="#fff" stroke="#d5dbe3" stroke-width="2" />
+<text x="398.0" y="567.0" font-size="20" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Pipeline</text>
+<text x="398.0" y="759.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Each one gets the last one&#x27;s output</text>
+<rect x="480.0" y="590.0" width="110.0" height="34.0" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2" />
+<text x="535.0" y="613.0" font-size="16" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">research</text>
+<path d="M535.0,625.02 V641.02" fill="none" stroke="#1f2937" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="480.0" y="644.0" width="110.0" height="34.0" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2" />
+<text x="535.0" y="667.0" font-size="16" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">write</text>
+<path d="M535.0,679.02 V695.02" fill="none" stroke="#1f2937" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="480.0" y="698.0" width="110.0" height="34.0" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="2" />
+<text x="535.0" y="721.0" font-size="16" fill="#047857" text-anchor="middle" xml:space="preserve" font-weight="700">review</text>
+<rect x="710.0" y="533.0" width="310.0" height="276.0" rx="12" fill="#fff" stroke="#d5dbe3" stroke-width="2" />
+<text x="728.0" y="567.0" font-size="20" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Supervisor</text>
+<text x="728.0" y="759.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">A lead gives out work and checks it</text>
+<rect x="820.0" y="596.0" width="90.0" height="34.0" rx="8" fill="#eef2ff" stroke="#4338ca" stroke-width="2" />
+<text x="865.0" y="619.0" font-size="16" fill="#4338ca" text-anchor="middle" xml:space="preserve" font-weight="700">lead</text>
+<rect x="732.0" y="681.0" width="74.0" height="34.0" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2" />
+<text x="769.0" y="704.0" font-size="16" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">agent</text>
+<path d="M831.4,632.02 L778.6,677.02" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#a)" />
+<path d="M790.6,679.02 L843.4,634.02" fill="none" stroke="#047857" stroke-width="2" marker-end="url(#a)" />
+<rect x="828.0" y="681.0" width="74.0" height="34.0" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2" />
+<text x="865.0" y="704.0" font-size="16" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">agent</text>
+<path d="M865.0,632.02 L865.0,677.02" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#a)" />
+<path d="M877.0,679.02 L877.0,634.02" fill="none" stroke="#047857" stroke-width="2" marker-end="url(#a)" />
+<rect x="924.0" y="681.0" width="74.0" height="34.0" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2" />
+<text x="961.0" y="704.0" font-size="16" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">agent</text>
+<path d="M898.6,632.02 L951.4,677.02" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#a)" />
+<path d="M963.4,679.02 L910.6,634.02" fill="none" stroke="#047857" stroke-width="2" marker-end="url(#a)" />
+<rect x="1040.0" y="533.0" width="310.0" height="276.0" rx="12" fill="#fff" stroke="#d5dbe3" stroke-width="2" />
+<text x="1058.0" y="567.0" font-size="20" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Swarm</text>
+<text x="1058.0" y="759.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">They pass work to each other, no</text>
+<text x="1058.0" y="783.2" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">lead</text>
+<rect x="1158.0" y="592.0" width="74.0" height="34.0" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2" />
+<text x="1195.0" y="615.0" font-size="16" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">agent</text>
+<rect x="1242.0" y="681.0" width="74.0" height="34.0" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2" />
+<text x="1279.0" y="704.0" font-size="16" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">agent</text>
+<rect x="1074.0" y="681.0" width="74.0" height="34.0" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2" />
+<text x="1111.0" y="704.0" font-size="16" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">agent</text>
+<path d="M1217.0,629.02 L1267.0,677.02" fill="none" stroke="#1f2937" stroke-width="2.5" marker-end="url(#a)" />
+<path d="M1239.0,698.02 H1153.0" fill="none" stroke="#1f2937" stroke-width="2.5" marker-end="url(#a)" />
+<path d="M1123.0,679.02 L1173.0,631.02" fill="none" stroke="#1f2937" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="50.0" y="829.0" width="630.0" height="86.0" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="68.0" y="867.0" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Good for</text>
+<text x="68.0" y="895.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">many files, independent tasks, a second opinion</text>
+<rect x="720.0" y="829.0" width="630.0" height="86.0" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="738.0" y="867.0" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Not good for</text>
+<text x="738.0" y="895.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">tiny tasks, or many agents editing one file</text>
+<rect x="50.0" y="939.0" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="972.0" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="972.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Ask the sub-agent for file names and line numbers, so that the summary can be checked.</text>
+<text x="50.0" y="1032.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Run it:  uv run python 05_subagents.py</text></svg>

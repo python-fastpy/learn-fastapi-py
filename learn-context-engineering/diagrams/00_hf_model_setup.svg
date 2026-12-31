@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1277" viewBox="0 0 1400 1277" font-family="Segoe UI,Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1277" fill="#fff"/><rect width="1400" height="10" fill="#4338ca"/><circle cx="82" cy="62" r="32" fill="#4338ca"/>
+<text x="82.0" y="72.0" font-size="27" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">0</text>
+<text x="134.0" y="75.0" font-size="38" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Call a model on Hugging Face</text>
+<text x="50.0" y="132.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">You never download the model. Your code sends messages, Hugging Face runs the model, and a reply comes back.</text>
+<rect x="50.0" y="175.8" width="360.0" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="213.8" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Your code</text>
+<text x="68.0" y="241.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">messages + your token</text>
+<path d="M415.0,233.42 H513.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<text x="465.0" y="219.4" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">request</text>
+<rect x="520.0" y="175.8" width="360.0" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="538.0" y="213.8" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Hugging Face</text>
+<text x="538.0" y="241.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">checks the token and finds a server that</text>
+<text x="538.0" y="267.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">runs the model</text>
+<path d="M885.0,233.42 H983.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<text x="935.0" y="219.4" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">messages</text>
+<rect x="990.0" y="175.8" width="360.0" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="1008.0" y="213.8" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">The model</text>
+<text x="1008.0" y="241.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">reads the messages and writes a reply</text>
+<path d="M1170.0,293.02 V325.02 H230.0 V301.02" fill="none" stroke="#047857" stroke-width="4" marker-end="url(#a)" />
+<text x="700.0" y="351.0" font-size="18" fill="#047857" text-anchor="middle" xml:space="preserve" font-weight="700">the reply (text, finish_reason, tokens used)</text>
+<text x="50.0" y="401.0" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">A message has a role</text>
+<rect x="50.0" y="423.0" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="449.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Role</text>
+<text x="280.7" y="449.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Who writes it</text>
+<text x="714.0" y="449.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Example</text>
+<rect x="50.0" y="461.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="487.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">system</text>
+<text x="280.7" y="487.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">You, the developer: the rules</text>
+<text x="714.0" y="487.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Answer in one short sentence.</text>
+<path d="M50,501.02 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="501.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="527.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">user</text>
+<text x="280.7" y="527.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The person</text>
+<text x="714.0" y="527.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">My name is Sam.</text>
+<path d="M50,541.02 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="541.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="567.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">assistant</text>
+<text x="280.7" y="567.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The model, earlier</text>
+<text x="714.0" y="567.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Nice to meet you, Sam.</text>
+<path d="M50,581.02 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="635.0" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">The model remembers nothing: you send the history again</text>
+<rect x="50.0" y="657.0" width="861.2" height="89.6" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="68.0" y="695.0" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Send the whole history</text>
+<text x="68.0" y="723.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">My name is Sam. / Nice to meet you, Sam. / What is my name?</text>
+<path d="M916.1764705882354,701.8199999999999 H984.1764705882354" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="991.2" y="657.0" width="358.8" height="89.6" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1009.2" y="695.0" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">It can answer</text>
+<text x="1009.2" y="723.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">&quot;Your name is Sam.&quot;</text>
+<rect x="50.0" y="768.6" width="861.2" height="89.6" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="68.0" y="806.6" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Send only the last question</text>
+<text x="68.0" y="834.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">What is my name?</text>
+<path d="M916.1764705882354,813.42 H984.1764705882354" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="991.2" y="768.6" width="358.8" height="89.6" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="1009.2" y="806.6" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">It cannot know</text>
+<text x="1009.2" y="834.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The name is not in the context.</text>
+<text x="50.0" y="914.2" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Errors you may see</text>
+<rect x="50.0" y="936.2" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="962.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Code</text>
+<text x="226.5" y="962.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Meaning</text>
+<text x="714.0" y="962.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Fix</text>
+<rect x="50.0" y="974.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1000.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">401</text>
+<text x="226.5" y="1000.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Wrong or missing token</text>
+<text x="714.0" y="1000.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Create a new token</text>
+<path d="M50,1014.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1014.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1040.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">403</text>
+<text x="226.5" y="1040.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The token has no permission</text>
+<text x="714.0" y="1040.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Allow &quot;Inference Providers&quot;</text>
+<path d="M50,1054.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1054.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1080.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">404</text>
+<text x="226.5" y="1080.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The model name is wrong</text>
+<text x="714.0" y="1080.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Copy the exact name from the model page</text>
+<path d="M50,1094.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1094.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1120.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">429</text>
+<text x="226.5" y="1120.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Too many requests</text>
+<text x="714.0" y="1120.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Wait, or use a smaller model</text>
+<path d="M50,1134.22 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1160.2" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1193.2" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1193.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">The list of messages you send IS the context. Every other lesson is about what to put in that list.</text>
+<text x="50.0" y="1253.2" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Run it:  uv run python 00_hf_model_setup.py</text></svg>

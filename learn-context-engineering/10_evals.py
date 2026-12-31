@@ -9,6 +9,7 @@ list of questions with known answers, scored the same way every time.
 
 This lesson: compare two contexts on the same four questions.
 
+Picture:  diagrams/10_evals.svg
 Run:  uv run python 10_evals.py
 """
 

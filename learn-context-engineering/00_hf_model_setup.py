@@ -23,6 +23,7 @@ SETUP (do once)
                                  $env:HF_TOKEN = "hf_xxxxxxxx"
        Never write the token inside your code or commit it to git.
 
+Picture:  diagrams/00_hf_model_setup.svg
 Run:  uv run python 00_hf_model_setup.py
 """
 

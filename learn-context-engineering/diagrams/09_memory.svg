@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1023" viewBox="0 0 1400 1023" font-family="Segoe UI,Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1023" fill="#fff"/><rect width="1400" height="10" fill="#7e22ce"/><circle cx="82" cy="62" r="32" fill="#7e22ce"/>
+<text x="82.0" y="72.0" font-size="27" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">9</text>
+<text x="134.0" y="75.0" font-size="38" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Memory: remember between sessions</text>
+<text x="50.0" y="132.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">When a session ends, its messages are gone. Memory means: save notes to files, and load only the useful ones next time.</text>
+<rect x="50.0" y="175.8" width="366.7" height="140.8" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="213.8" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Session 1</text>
+<text x="68.0" y="241.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The agent learns: &quot;The project uses</text>
+<text x="68.0" y="267.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">PostgreSQL 16.&quot;</text>
+<path d="M421.6666666666667,246.22 H509.66666666666674" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<text x="466.7" y="232.2" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">save</text>
+<rect x="516.7" y="175.8" width="366.7" height="140.8" rx="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="2.5" />
+<text x="534.7" y="213.8" font-size="21" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Files on disk</text>
+<text x="534.7" y="241.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">database.md</text>
+<text x="534.7" y="267.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">deploy.md</text>
+<text x="534.7" y="292.9" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">style.md</text>
+<path d="M888.3333333333335,246.22 H976.3333333333335" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<text x="933.3" y="232.2" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">recall</text>
+<rect x="983.3" y="175.8" width="366.7" height="140.8" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="1001.3" y="213.8" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Session 2</text>
+<text x="1001.3" y="241.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">New question: &quot;Which database do we</text>
+<text x="1001.3" y="267.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">use?&quot;</text>
+<text x="50.0" y="372.6" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Only the matching note is loaded</text>
+<text x="425.7" y="372.6" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real output</text>
+<rect x="50.0" y="394.6" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="420.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Note</text>
+<text x="255.2" y="420.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Description</text>
+<text x="637.5" y="420.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Shares a word with the question?</text>
+<text x="1058.1" y="420.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Loaded?</text>
+<rect x="50.0" y="432.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="458.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">database.md</text>
+<text x="255.2" y="458.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">database tables sql</text>
+<text x="637.5" y="458.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Yes: &quot;database&quot;</text>
+<text x="1058.1" y="458.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">loaded: PostgreSQL 16</text>
+<path d="M50,472.62 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="472.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="498.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">deploy.md</text>
+<text x="255.2" y="498.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">deploy release</text>
+<text x="637.5" y="498.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">No</text>
+<text x="1058.1" y="498.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">no</text>
+<path d="M50,512.62 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="512.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="538.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">style.md</text>
+<text x="255.2" y="538.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">code style formatting</text>
+<text x="637.5" y="538.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">No</text>
+<text x="1058.1" y="538.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">no</text>
+<path d="M50,552.62 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="606.6" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">When a fact changes, update the note</text>
+<rect x="50.0" y="628.6" width="396.0" height="89.6" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="68.0" y="666.6" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">First note</text>
+<text x="68.0" y="694.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The project uses MySQL.</text>
+<path d="M451.0,673.42 H495.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="502.0" y="628.6" width="396.0" height="89.6" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="520.0" y="666.6" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Saved again with the same name</text>
+<text x="520.0" y="694.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The old text is replaced.</text>
+<path d="M903.0,673.42 H947.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="954.0" y="628.6" width="396.0" height="89.6" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="972.0" y="666.6" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">The note now</text>
+<text x="972.0" y="694.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The project uses PostgreSQL 16.</text>
+<text x="50.0" y="774.2" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">What should you save?</text>
+<rect x="50.0" y="796.2" width="630.0" height="86.0" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="68.0" y="834.2" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Yes</text>
+<text x="68.0" y="862.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">preferences, decisions and reasons, corrections</text>
+<rect x="720.0" y="796.2" width="630.0" height="86.0" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="738.0" y="834.2" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">No</text>
+<text x="738.0" y="862.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">secrets, or anything the code already says</text>
+<rect x="50.0" y="906.2" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="939.2" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="939.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Notes get old. Check a note before you rely on it, and delete wrong ones.</text>
+<text x="50.0" y="999.2" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Run it:  uv run python 09_memory.py</text></svg>

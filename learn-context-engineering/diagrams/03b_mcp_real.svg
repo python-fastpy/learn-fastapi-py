@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1128" viewBox="0 0 1400 1128" font-family="Segoe UI,Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1128" fill="#fff"/><rect width="1400" height="10" fill="#c2410c"/><circle cx="82" cy="62" r="32" fill="#c2410c"/>
+<text x="82.0" y="72.0" font-size="27" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">3b</text>
+<text x="134.0" y="75.0" font-size="38" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">A real MCP server</text>
+<text x="50.0" y="132.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">The official SDK builds the server from normal Python functions. It uses the name, the docstring and the type hints.</text>
+<rect x="50.0" y="167.8" width="780.0" height="150.0" rx="14" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="70.0" y="203.8" font-size="20" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">HOST: the app, for example Claude Code</text>
+<rect x="80.0" y="223.8" width="320.0" height="80.0" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="98.0" y="261.8" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">The model</text>
+<text x="98.0" y="289.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">decides what it needs</text>
+<rect x="480.0" y="223.8" width="320.0" height="80.0" rx="12" fill="#fff" stroke="#4338ca" stroke-width="2.5" />
+<text x="498.0" y="261.8" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">CLIENT</text>
+<text x="498.0" y="289.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">speaks MCP</text>
+<path d="M406,263.82 H472" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="1010.0" y="197.8" width="340.0" height="96.0" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1028.0" y="235.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">SERVER</text>
+<text x="1028.0" y="263.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">your Python functions</text>
+<path d="M836,245.82 H1002" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<text x="919.0" y="229.8" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">stdio or http</text>
+<text x="50.0" y="373.8" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">A server can offer three things</text>
+<text x="395.1" y="373.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real output of the lesson</text>
+<rect x="50.0" y="395.8" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="421.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Offer</text>
+<text x="194.0" y="421.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">What it is</text>
+<text x="470.2" y="421.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Who decides to use it</text>
+<text x="697.8" y="421.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Example</text>
+<text x="974.0" y="421.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Result</text>
+<rect x="50.0" y="433.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="459.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Tool</text>
+<text x="194.0" y="459.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">An action</text>
+<text x="470.2" y="459.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The MODEL</text>
+<text x="697.8" y="459.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">get_weather(Paris)</text>
+<text x="974.0" y="459.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Paris: 18C, light rain</text>
+<path d="M50,473.82 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="473.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="499.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Resource</text>
+<text x="194.0" y="499.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Data to read</text>
+<text x="470.2" y="499.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The APP</text>
+<text x="697.8" y="499.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">weather://cities</text>
+<text x="974.0" y="499.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Paris, London, Tokyo</text>
+<path d="M50,513.8199999999999 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="513.8" width="1300.0" height="65.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="539.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Prompt</text>
+<text x="194.0" y="539.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">A saved prompt</text>
+<text x="470.2" y="539.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The USER</text>
+<text x="697.8" y="539.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">packing_list(Paris)</text>
+<text x="974.0" y="539.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Check the weather in Paris, then list what I</text>
+<text x="974.0" y="564.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">should pack.</text>
+<path d="M50,578.8199999999999 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="632.8" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">From function to tool</text>
+<rect x="50.0" y="654.8" width="505.5" height="140.8" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="68.0" y="692.8" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">You write</text>
+<text x="68.0" y="720.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">def get_weather(city: str) -&gt; str:</text>
+<text x="68.0" y="746.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">&quot;Get the current weather for a city.&quot;</text>
+<path d="M560.531914893617,725.2199999999999 H604.531914893617" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="611.5" y="654.8" width="404.4" height="140.8" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="629.5" y="692.8" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">The SDK makes</text>
+<text x="629.5" y="720.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">name: get_weather</text>
+<text x="629.5" y="746.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">description: Get the current weather...</text>
+<text x="629.5" y="771.9" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">input: city (text)</text>
+<path d="M1020.9574468085107,725.2199999999999 H1064.9574468085107" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="1072.0" y="654.8" width="278.0" height="140.8" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1090.0" y="692.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">The model sees</text>
+<text x="1090.0" y="720.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">A clear tool that it can ask for</text>
+<text x="50.0" y="851.6" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Two ways to connect</text>
+<rect x="50.0" y="873.6" width="630.0" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="68.0" y="911.6" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">stdio</text>
+<text x="68.0" y="939.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The app starts the server on your own computer. Good for local tools.</text>
+<rect x="720.0" y="873.6" width="630.0" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="738.0" y="911.6" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">http</text>
+<text x="738.0" y="939.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The server runs somewhere else and many people can share it. It needs a</text>
+<text x="738.0" y="965.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">login.</text>
+<rect x="50.0" y="1010.8" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1043.8" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1043.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Older tutorials say FastMCP. Version 2 of the SDK calls it MCPServer.</text>
+<text x="50.0" y="1103.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Run it:  uv run python 03b_mcp_real.py</text></svg>

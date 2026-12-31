@@ -23,6 +23,7 @@ whatever you type after the command.
 
 This lesson: write a plugin to disk, install it, run its command.
 
+Picture:  diagrams/04_plugins.svg
 Run:  uv run python 04_plugins.py
 """
 

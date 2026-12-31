@@ -23,6 +23,7 @@ A skill folder can also hold extra files, opened only if SKILL.md points to them
 
 This lesson: build 3 skills, pick one for a task, compare token cost.
 
+Picture:  diagrams/02_agent_skills.svg
 Run:  uv run python 02_agent_skills.py
 """
 

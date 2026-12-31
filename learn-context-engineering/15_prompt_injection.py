@@ -17,6 +17,7 @@ Take away any one and the attack has far less to gain.
 
 This lesson: assume the model WAS fooled, and let code stop the damage.
 
+Picture:  diagrams/15_prompt_injection.svg
 Run:  uv run python 15_prompt_injection.py
 """
 

@@ -31,6 +31,7 @@ A hook is a plain function. It returns nothing to allow, or a dict:
 
 This lesson: hooks before and after a tool, and a tiny runner that respects them.
 
+Picture:  diagrams/06_hooks.svg
 Run:  uv run python 06_hooks.py
 """
 

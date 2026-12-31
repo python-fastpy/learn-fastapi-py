@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="998" viewBox="0 0 1400 998" font-family="Segoe UI,Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="998" fill="#fff"/><rect width="1400" height="10" fill="#c2410c"/><circle cx="82" cy="62" r="32" fill="#c2410c"/>
+<text x="82.0" y="72.0" font-size="27" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">11</text>
+<text x="134.0" y="75.0" font-size="38" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Retrieval (RAG): find the right pieces</text>
+<text x="50.0" y="132.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">You cannot put 10,000 documents in the context. Search first, then send only the best pieces to the model.</text>
+<rect x="50.0" y="167.8" width="224.8" height="140.8" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="68.0" y="205.8" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">1. Documents</text>
+<text x="68.0" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">refunds.md</text>
+<text x="68.0" y="259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">shipping.md</text>
+<text x="68.0" y="284.9" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">account.md</text>
+<path d="M279.8,238.22 H311.8" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="318.8" y="167.8" width="224.8" height="140.8" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="336.8" y="205.8" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">2. Chunks</text>
+<text x="336.8" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">split into 6 paragraphs</text>
+<path d="M548.6,238.22 H580.6" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="587.6" y="167.8" width="224.8" height="140.8" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="605.6" y="205.8" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">3. Score</text>
+<text x="605.6" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">compare each one with</text>
+<text x="605.6" y="259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">the question</text>
+<path d="M817.4000000000001,238.22 H849.4000000000001" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="856.4" y="167.8" width="224.8" height="140.8" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="874.4" y="205.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">4. Best 2</text>
+<text x="874.4" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">27 of 64 tokens</text>
+<path d="M1086.2,238.22 H1118.2" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="1125.2" y="167.8" width="224.8" height="140.8" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1143.2" y="205.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">5. Model</text>
+<text x="1143.2" y="233.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">answers and names the</text>
+<text x="1143.2" y="259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">source</text>
+<text x="50.0" y="364.6" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Question: How much does express shipping cost?</text>
+<text x="598.4" y="364.6" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real scores</text>
+<text x="216.0" y="413.6" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">shipping.md</text>
+<rect x="230.0" y="386.6" width="480.0" height="38.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="724.0" y="413.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">2.89</text>
+<text x="216.0" y="463.6" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">shipping.md</text>
+<rect x="230.0" y="436.6" width="182.7" height="38.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="426.7" y="463.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1.10</text>
+<text x="830.0" y="413.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Express shipping takes 1 day and costs 12 euros.</text>
+<text x="830.0" y="463.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Standard shipping takes 5 days.</text>
+<text x="50.0" y="502.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">&quot;express&quot; is rare, so it counts more. &quot;shipping&quot; is in both chunks, so it counts less.</text>
+<text x="50.0" y="554.6" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Two ways to search</text>
+<rect x="50.0" y="576.6" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="602.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Method</text>
+<text x="249.7" y="602.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Finds</text>
+<text x="621.1" y="602.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Good for</text>
+<text x="992.6" y="602.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Misses</text>
+<rect x="50.0" y="614.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="640.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Keywords</text>
+<text x="249.7" y="640.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The same words</text>
+<text x="621.1" y="640.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Names, codes, error messages</text>
+<text x="992.6" y="640.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">&quot;money back&quot; does not find &quot;refund&quot;</text>
+<path d="M50,654.62 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="654.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="680.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Embeddings</text>
+<text x="249.7" y="680.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The same meaning</text>
+<text x="621.1" y="680.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Questions in your own words</text>
+<text x="992.6" y="680.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Sometimes exact codes and names</text>
+<path d="M50,694.62 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="748.6" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Wrong answer? Look at the chunks first</text>
+<rect x="50.0" y="770.6" width="630.0" height="86.0" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="68.0" y="808.6" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">The right chunk is missing</text>
+<text x="68.0" y="836.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Fix the search.</text>
+<rect x="720.0" y="770.6" width="630.0" height="86.0" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="738.0" y="808.6" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">The right chunk is there</text>
+<text x="738.0" y="836.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Fix the prompt or the model.</text>
+<rect x="50.0" y="880.6" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="913.6" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="913.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Many real systems use both methods together. Always let the model say &quot;I do not know&quot;.</text>
+<text x="50.0" y="973.6" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Run it:  uv run python 11_retrieval.py</text></svg>

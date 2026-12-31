@@ -12,6 +12,7 @@ Two fixes, cheapest first:
 
 This lesson: apply both to a long conversation and measure each step.
 
+Picture:  diagrams/08_compaction.svg
 Run:  uv run python 08_compaction.py
 """
 

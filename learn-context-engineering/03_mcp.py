@@ -27,6 +27,7 @@ With MCP each side is written once: 5 clients + 10 servers = 15.
 This lesson: a tiny fake MCP server in plain Python, then the full loop.
 Part 2 (03b_mcp_real.py) does the same with the official `mcp` package.
 
+Picture:  diagrams/03_mcp.svg
 Run:  uv run python 03_mcp.py
 """
 
