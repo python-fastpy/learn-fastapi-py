@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1542" viewBox="0 0 1400 1542" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>What is an LLM?</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1542" fill="#fff"/><rect width="1400" height="10" fill="#4338ca"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#4338ca" stroke="#4338ca" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#4338ca" stroke="#4338ca" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#4338ca" stroke="#4338ca" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#4338ca" stroke="#4338ca" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#4338ca" stroke="#4338ca" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#4338ca" stroke="#4338ca" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#4338ca" stroke="#4338ca" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#4338ca" stroke="#4338ca" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#4338ca" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">1</text>
+<text x="138.0" y="135.0" font-size="39" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">What is an LLM?</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">LLM means Large Language Model. It is a program that predicts the next piece of text. It learned to do this from huge amounts of text.</text>
+<rect x="50.0" y="243.8" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="229.8" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">The capital of France is</text>
+<path d="M386.00000000000006,295.21999999999997 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="243.8" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="229.8" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Give every possible next piece of text a</text>
+<text x="456.0" y="318.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">probability</text>
+<path d="M904.0,295.21999999999997 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="243.8" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="229.8" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Paris 46.9%, the 26.6%, located 8.3%,</text>
+<text x="974.0" y="318.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">...</text>
+<text x="50.0" y="396.6" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Think of your phone keyboard</text>
+<text x="50.0" y="430.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Your phone suggests the next word. An LLM does the same job, but it looks at all the text so far and has learned far more. When it repeats this prediction</text>
+<text x="50.0" y="457.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">again and again, whole answers appear.</text>
+<text x="50.0" y="522.6" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">What is a model, physically?</text>
+<rect x="50.0" y="544.6" width="396.0" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="68.0" y="582.6" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">A file with numbers</text>
+<text x="68.0" y="610.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The parameters (weights). Our small example</text>
+<text x="68.0" y="636.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">has 134.5 million. Large models have billions.</text>
+<path d="M451.0,602.1800000000001 H495.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="502.0" y="544.6" width="396.0" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="520.0" y="582.6" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">A program</text>
+<text x="520.0" y="610.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">It does multiplications and additions with</text>
+<text x="520.0" y="636.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">your text and these numbers.</text>
+<path d="M903.0,602.1800000000001 H947.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="954.0" y="544.6" width="396.0" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="972.0" y="582.6" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">The result</text>
+<text x="972.0" y="610.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">A probability for each possible next token.</text>
+<text x="50.0" y="715.8" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">The complete path of one answer</text>
+<text x="428.0" y="715.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">each step has its own picture</text>
+<rect x="50.0" y="737.8" width="186.7" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="775.8" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Text</text>
+<text x="68.0" y="803.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">your message</text>
+<path d="M241.66666666666666,795.38 H265.66666666666663" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="272.7" y="737.8" width="186.7" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="290.7" y="775.8" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Tokens</text>
+<text x="290.7" y="803.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">pieces with</text>
+<text x="290.7" y="829.3" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">numbers</text>
+<path d="M464.33333333333326,795.38 H488.33333333333326" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="495.3" y="737.8" width="186.7" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="513.3" y="775.8" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Vectors</text>
+<text x="513.3" y="803.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">lists of numbers</text>
+<path d="M686.9999999999999,795.38 H710.9999999999999" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="718.0" y="737.8" width="186.7" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="736.0" y="775.8" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Layers</text>
+<text x="736.0" y="803.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">add context</text>
+<path d="M909.6666666666665,795.38 H933.6666666666665" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="940.7" y="737.8" width="186.7" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="958.7" y="775.8" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Scores</text>
+<text x="958.7" y="803.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">one per token</text>
+<path d="M1132.3333333333333,795.38 H1156.3333333333333" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="1163.3" y="737.8" width="186.7" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1181.3" y="775.8" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Pick</text>
+<text x="1181.3" y="803.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">choose one, then</text>
+<text x="1181.3" y="829.3" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">repeat</text>
+<text x="50.0" y="909.0" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Where does an LLM belong?</text>
+<rect x="50.0" y="931.0" width="1300.0" height="236.0" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="963.0" font-size="19" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Artificial intelligence (AI): machines doing tasks that need intelligence</text>
+<rect x="100.0" y="981.0" width="1200.0" height="174.0" rx="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="2.5" />
+<text x="118.0" y="1013.0" font-size="19" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Machine learning: learning from examples, not from written rules</text>
+<rect x="150.0" y="1031.0" width="1100.0" height="112.0" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="168.0" y="1063.0" font-size="19" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Deep learning: learning with large neural networks</text>
+<rect x="200.0" y="1081.0" width="1000.0" height="50.0" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="218.0" y="1113.0" font-size="19" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">LLMs: neural networks trained on text</text>
+<text x="50.0" y="1219.0" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">What it is not</text>
+<rect x="50.0" y="1241.0" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="1267.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">People think</text>
+<text x="576.1" y="1267.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">What is true</text>
+<rect x="50.0" y="1279.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1305.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">It looks up answers in a database</text>
+<text x="576.1" y="1305.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">It predicts likely text. It has no list of facts to look in</text>
+<path d="M50,1318.98 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1319.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1345.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">It remembers me</text>
+<text x="576.1" y="1345.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">It only sees the text that is sent now</text>
+<path d="M50,1358.98 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1359.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1385.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">It learns while we chat</text>
+<text x="576.1" y="1385.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Its numbers stay fixed. Only training changes them</text>
+<path d="M50,1398.98 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1425.0" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1458.0" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1458.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">An LLM predicts the next token. Chat, code and translations are all made by repeating this one step.</text>
+<text x="1350.0" y="1518.0" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  02_input_messages_to_text.svg</text></svg>

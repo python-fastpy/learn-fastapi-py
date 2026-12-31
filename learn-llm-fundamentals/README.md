@@ -1,6 +1,6 @@
 # Learn LLM Fundamentals: How LLMs Work, Context Engineering, and the Path to AI Engineer
 
-> **New here? Start with [How an LLM works, step by step](HOW_LLMS_WORK.md)** (or [as one detailed picture](llm_steps_in_detail.svg)): the theory,
+> **New here? Start with [How an LLM works, step by step](HOW_LLMS_WORK.md)** (or [25 pictures, one per concept](diagrams/README.md), or [one detailed picture](llm_steps_in_detail.svg)): the theory,
 > with one example followed through every step. This README is the longer reference.
 
 What an LLM really is, how every setting (temperature, top_p, top_k,

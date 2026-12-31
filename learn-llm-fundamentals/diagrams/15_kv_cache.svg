@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1620" viewBox="0 0 1400 1620" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>KV cache: do not repeat the work</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1620" fill="#fff"/><rect width="1400" height="10" fill="#047857"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#047857" stroke="#047857" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#047857" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">15</text>
+<text x="138.0" y="135.0" font-size="39" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">KV cache: do not repeat the work</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">In every run, most of the text is the same as before. The KV cache saves the results for old tokens, so only the new token needs to be</text>
+<text x="50.0" y="223.8" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">calculated.</text>
+<rect x="50.0" y="273.6" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="259.6" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Old tokens + 1 new token</text>
+<path d="M386.00000000000006,325.03999999999996 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="273.6" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="259.6" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Load saved keys and values, calculate only</text>
+<text x="456.0" y="348.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">the new token</text>
+<path d="M904.0,325.03999999999996 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="273.6" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="259.6" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">The next token, much faster</text>
+<text x="50.0" y="426.4" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Run 1, 2 and 3 of our example</text>
+<text x="392.8" y="426.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">orange = calculated, grey = loaded from the cache</text>
+<text x="50.0" y="468.4" font-size="20" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Without a cache</text>
+<text x="50.0" y="505.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">run 1</text>
+<rect x="130.0" y="480.4" width="962.0" height="36.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="611.0" y="505.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">37 calculated</text>
+<text x="50.0" y="547.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">run 2</text>
+<rect x="130.0" y="522.4" width="988.0" height="36.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="624.0" y="547.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">38 calculated</text>
+<text x="50.0" y="589.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">run 3</text>
+<rect x="130.0" y="564.4" width="1014.0" height="36.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="637.0" y="589.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">39 calculated</text>
+<text x="50.0" y="634.4" font-size="20" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">With a cache</text>
+<text x="50.0" y="671.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">run 1</text>
+<rect x="130.0" y="646.4" width="962.0" height="36.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="611.0" y="671.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">37 calculated</text>
+<text x="50.0" y="713.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">run 2</text>
+<rect x="130.0" y="688.4" width="962.0" height="36.0" rx="4" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="611.0" y="713.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve">37 loaded</text>
+<rect x="1094.0" y="688.4" width="26.0" height="36.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1107.0" y="713.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">1</text>
+<text x="50.0" y="755.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">run 3</text>
+<rect x="130.0" y="730.4" width="988.0" height="36.0" rx="4" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="624.0" y="755.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve">38 loaded</text>
+<rect x="1120.0" y="730.4" width="26.0" height="36.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="1133.0" y="755.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">1</text>
+<text x="50.0" y="814.4" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">What is saved?</text>
+<rect x="50.0" y="836.4" width="417.3" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="68.0" y="874.4" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Key (K) and Value (V)</text>
+<text x="68.0" y="902.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">of every old token, in every layer</text>
+<rect x="491.3" y="836.4" width="417.3" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="509.3" y="874.4" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Why they never change</text>
+<text x="509.3" y="902.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Tokens only look back. A new token cannot</text>
+<text x="509.3" y="928.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">change the ones before it.</text>
+<rect x="932.7" y="836.4" width="417.3" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="950.7" y="874.4" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">What is new</text>
+<text x="950.7" y="902.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Only the new token makes a new query, key</text>
+<text x="950.7" y="928.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">and value.</text>
+<text x="50.0" y="1007.6" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">How much faster?</text>
+<text x="261.0" y="1007.6" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">measured with the example model on a laptop: time for one more token</text>
+<text x="280.0" y="1045.6" font-size="18" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">without cache</text>
+<text x="1010.0" y="1045.6" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">with cache</text>
+<text x="260.0" y="1083.6" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">after 50 tokens</text>
+<rect x="280.0" y="1057.6" width="56.4" height="36.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="348.4" y="1083.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">131 ms</text>
+<rect x="1010.0" y="1057.6" width="31.4" height="36.0" rx="4" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1053.4" y="1083.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">73 ms</text>
+<text x="260.0" y="1127.6" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">after 200 tokens</text>
+<rect x="280.0" y="1101.6" width="133.1" height="36.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="425.1" y="1127.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">309 ms</text>
+<rect x="1010.0" y="1101.6" width="34.0" height="36.0" rx="4" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1056.0" y="1127.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">79 ms</text>
+<text x="260.0" y="1171.6" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">after 800 tokens</text>
+<rect x="280.0" y="1145.6" width="560.0" height="36.0" rx="4" fill="#fdba74" stroke="none" stroke-width="0" />
+<text x="852.0" y="1171.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1,300 ms</text>
+<rect x="1010.0" y="1145.6" width="35.3" height="36.0" rx="4" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1057.3" y="1171.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">82 ms</text>
+<text x="50.0" y="1207.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Without the cache, longer texts get slower and slower. With it, the time per token stayed nearly the same in this test.</text>
+<text x="50.0" y="1272.6" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">The price: memory</text>
+<rect x="50.0" y="1294.6" width="635.0" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="68.0" y="1332.6" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Per token</text>
+<text x="68.0" y="1360.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">30 layers × 3 key/value sets × 64 numbers × 2 (K and V)</text>
+<text x="68.0" y="1386.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">= 11,520 numbers, about 23 KB</text>
+<rect x="715.0" y="1294.6" width="635.0" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="733.0" y="1332.6" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">For a full window of 8,192 tokens</text>
+<text x="733.0" y="1360.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">About 189 MB, for one conversation.</text>
+<text x="733.0" y="1386.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Large models with long texts need many gigabytes.</text>
+<text x="50.0" y="1441.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Stored with 2 bytes per number. The 9 heads of this model share 3 sets of keys and values to save memory.</text>
+<rect x="50.0" y="1476.0" width="1300.0" height="80.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1509.0" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1509.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">This is why the first word takes longest: the whole prompt must be read once. Prompt caching at API providers uses the same idea</text>
+<text x="215.0" y="1536.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">between separate requests.</text>
+<text x="50.0" y="1596.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  14_generation_loop.svg</text>
+<text x="1350.0" y="1596.0" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  16_context_window.svg</text></svg>

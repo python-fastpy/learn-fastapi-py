@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1569" viewBox="0 0 1400 1569" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Why LLMs make mistakes</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1569" fill="#fff"/><rect width="1400" height="10" fill="#b91c1c"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#b91c1c" stroke="#b91c1c" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#b91c1c" stroke="#b91c1c" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#b91c1c" stroke="#b91c1c" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#b91c1c" stroke="#b91c1c" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#b91c1c" stroke="#b91c1c" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#b91c1c" stroke="#b91c1c" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#b91c1c" stroke="#b91c1c" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#b91c1c" stroke="#b91c1c" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#b91c1c" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">20</text>
+<text x="138.0" y="135.0" font-size="39" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Why LLMs make mistakes</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">Strange mistakes are often not random. Many of them come directly from how the model works. If you know the reason, you also know</text>
+<text x="50.0" y="223.8" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">what helps.</text>
+<rect x="50.0" y="273.6" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="259.6" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A question the model cannot</text>
+<text x="70.0" y="348.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">answer</text>
+<path d="M386.00000000000006,325.03999999999996 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="273.6" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="259.6" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">It still predicts the most likely text</text>
+<path d="M904.0,325.03999999999996 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="273.6" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="259.6" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A sentence that sounds right but is</text>
+<text x="974.0" y="348.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">wrong</text>
+<text x="50.0" y="426.4" font-size="23" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Two real examples</text>
+<text x="267.2" y="426.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">SmolLM2-135M-Instruct</text>
+<rect x="50.0" y="448.4" width="635.0" height="166.4" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="68.0" y="486.4" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Asked about the future</text>
+<text x="68.0" y="514.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Text: The 2031 Nobel Prize in Physics was won by</text>
+<text x="68.0" y="540.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Model: John Bardeen, Walter Brattain, and William Shockley.</text>
+<text x="68.0" y="565.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="68.0" y="591.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">They did win it, but in 1956.</text>
+<rect x="715.0" y="448.4" width="635.0" height="166.4" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="733.0" y="486.4" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Asked for something it was never told</text>
+<text x="733.0" y="514.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Question: What is my name?</text>
+<text x="733.0" y="540.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Model: My name is Emily Wilson.</text>
+<text x="733.0" y="565.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="733.0" y="591.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The name was not in the context, so it invented one.</text>
+<text x="50.0" y="668.8" font-size="23" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Why does it not say &quot;I do not know&quot;?</text>
+<rect x="50.0" y="690.8" width="417.3" height="89.6" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="68.0" y="728.8" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">It always gives a next token</text>
+<text x="68.0" y="756.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">There is no empty output.</text>
+<rect x="491.3" y="690.8" width="417.3" height="89.6" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="509.3" y="728.8" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">It predicts likely text</text>
+<text x="509.3" y="756.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">After &quot;was won by&quot;, names are likely.</text>
+<rect x="932.7" y="690.8" width="417.3" height="89.6" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="950.7" y="728.8" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Nothing checks the truth</text>
+<text x="950.7" y="756.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">No step compares the answer with reality.</text>
+<text x="50.0" y="814.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Modern assistants are trained to say &quot;I do not know&quot; more often. This helps, but it does not remove the problem.</text>
+<text x="50.0" y="878.0" font-size="23" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Mistake, reason, help</text>
+<text x="295.8" y="878.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">the numbers are the pictures that explain it</text>
+<rect x="50.0" y="900.0" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="926.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">What you see</text>
+<text x="400.2" y="926.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Why (picture)</text>
+<text x="915.7" y="926.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">What helps</text>
+<rect x="50.0" y="938.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="964.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Invents facts</text>
+<text x="400.2" y="964.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Likely is not the same as true (12)</text>
+<text x="915.7" y="964.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Give it the facts, ask for sources</text>
+<path d="M50,978.0 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="978.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1004.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Counts letters badly</text>
+<text x="400.2" y="1004.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">It sees tokens, not letters (3)</text>
+<text x="915.7" y="1004.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Let it run code</text>
+<path d="M50,1018.0 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1018.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1044.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Wrong in long calculations</text>
+<text x="400.2" y="1044.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">It predicts digits, one after another (3, 14)</text>
+<text x="915.7" y="1044.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Let it use a calculator or code</text>
+<path d="M50,1058.0 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1058.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1084.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Forgets the last chat</text>
+<text x="400.2" y="1084.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Only the context exists (2, 16)</text>
+<text x="915.7" y="1084.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Send the history, save notes</text>
+<path d="M50,1098.0 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1098.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1124.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Does not know the news</text>
+<text x="400.2" y="1124.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Weights are fixed after training (17)</text>
+<text x="915.7" y="1124.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Give it search or documents</text>
+<path d="M50,1138.0 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1138.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1164.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Different answers each time</text>
+<text x="400.2" y="1164.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">A token is picked at random (13)</text>
+<text x="915.7" y="1164.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Lower the temperature, if possible</text>
+<path d="M50,1178.0 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1178.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1204.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Misses facts in long text</text>
+<text x="400.2" y="1204.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Many tokens compete for attention (7, 16)</text>
+<text x="915.7" y="1204.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Send less, key facts first or last</text>
+<path d="M50,1218.0 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1218.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1244.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Obeys text inside a document</text>
+<text x="400.2" y="1244.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Everything is one text (2)</text>
+<text x="915.7" y="1244.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Treat outside text as unsafe</text>
+<path d="M50,1258.0 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="1312.0" font-size="23" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Three good habits</text>
+<rect x="50.0" y="1334.0" width="417.3" height="89.6" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="68.0" y="1372.0" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Give context</text>
+<text x="68.0" y="1400.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Put the facts in the prompt.</text>
+<rect x="491.3" y="1334.0" width="417.3" height="89.6" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="509.3" y="1372.0" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Check</text>
+<text x="509.3" y="1400.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Test important answers.</text>
+<rect x="932.7" y="1334.0" width="417.3" height="89.6" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="950.7" y="1372.0" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Use tools</text>
+<text x="950.7" y="1400.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Search, code and calculators.</text>
+<rect x="50.0" y="1451.6" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1484.6" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1484.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Confident language is not proof. The model uses the same fluent style when it is right and when it is wrong.</text>
+<text x="50.0" y="1544.6" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  19_model_size.svg</text>
+<text x="1350.0" y="1544.6" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  21_reasoning_models.svg</text></svg>

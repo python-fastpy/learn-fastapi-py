@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1326" viewBox="0 0 1400 1326" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Layers: understanding grows step by step</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1326" fill="#fff"/><rect width="1400" height="10" fill="#c2410c"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#c2410c" stroke="#c2410c" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#c2410c" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">10</text>
+<text x="138.0" y="135.0" font-size="39" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Layers: understanding grows step by step</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">Attention plus feed-forward make one layer. A model has many layers, one after another. Each layer adds a little more understanding.</text>
+<rect x="50.0" y="243.8" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="229.8" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">37 vectors, one per token</text>
+<path d="M386.00000000000006,295.21999999999997 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="243.8" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="229.8" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">30 layers, each with its own weights</text>
+<path d="M904.0,295.21999999999997 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="243.8" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="229.8" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">37 vectors that now include the</text>
+<text x="974.0" y="318.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">context</text>
+<text x="50.0" y="396.6" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">One layer</text>
+<text x="50.0" y="499.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">vectors</text>
+<path d="M122,493.62 H172" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="182.0" y="462.6" width="250.0" height="62.0" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2" />
+<text x="307.0" y="501.6" font-size="22" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Attention</text>
+<rect x="682.0" y="462.6" width="250.0" height="62.0" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2" />
+<text x="807.0" y="501.6" font-size="22" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Feed-forward</text>
+<circle cx="520.0" cy="493.6" r="21" fill="#fff" stroke="#c2410c" stroke-width="3"/>
+<text x="520.0" y="503.6" font-size="29" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">+</text>
+<circle cx="1020.0" cy="493.6" r="21" fill="#fff" stroke="#c2410c" stroke-width="3"/>
+<text x="1020.0" y="503.6" font-size="29" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">+</text>
+<path d="M436,493.62 H490" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<path d="M544,493.62 H672" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<path d="M936,493.62 H990" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<path d="M1044,493.62 H1110" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<text x="1122.0" y="499.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">next layer (30 times)</text>
+<path d="M146,493.62 V432.62 H520 V465.62" fill="none" stroke="#c2410c" stroke-width="2.5" marker-end="url(#a)" />
+<path d="M590,493.62 V432.62 H1020 V465.62" fill="none" stroke="#c2410c" stroke-width="2.5" marker-end="url(#a)" />
+<text x="333.0" y="424.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">shortcut: keep the old vector</text>
+<text x="805.0" y="424.6" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">shortcut: keep the old vector</text>
+<rect x="50.0" y="548.6" width="638.0" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="68.0" y="586.6" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Shortcuts (residual connections)</text>
+<text x="68.0" y="614.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The new information is ADDED to the old vector, not put in its place. This</text>
+<text x="68.0" y="640.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">also makes it possible to train models with many layers.</text>
+<rect x="712.0" y="548.6" width="638.0" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="730.0" y="586.6" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Normalization</text>
+<text x="730.0" y="614.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Before each part, the numbers are scaled to a stable size. This is not shown</text>
+<text x="730.0" y="640.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">in the picture above.</text>
+<text x="50.0" y="719.8" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">The same word gets a different meaning</text>
+<text x="504.6" y="719.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real values from SmolLM2-135M-Instruct: how alike are two &quot;bank&quot; vectors?</text>
+<text x="310.0" y="757.8" font-size="18" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">river bank / money in the bank</text>
+<text x="860.0" y="757.8" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">money in the bank / loan from the bank</text>
+<text x="290.0" y="796.8" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">after layer 0 (start)</text>
+<rect x="310.0" y="771.8" width="420.0" height="34.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="740.0" y="796.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1.00</text>
+<rect x="860.0" y="771.8" width="420.0" height="34.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1290.0" y="796.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1.00</text>
+<text x="290.0" y="838.8" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">after layer 5</text>
+<rect x="310.0" y="813.8" width="333.9" height="34.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="653.9" y="838.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.80</text>
+<rect x="860.0" y="813.8" width="405.7" height="34.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1275.7" y="838.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.97</text>
+<text x="290.0" y="880.8" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">after layer 10</text>
+<rect x="310.0" y="855.8" width="316.7" height="34.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="636.7" y="880.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.75</text>
+<rect x="860.0" y="855.8" width="406.6" height="34.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1276.6" y="880.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.97</text>
+<text x="290.0" y="922.8" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">after layer 20</text>
+<rect x="310.0" y="897.8" width="363.7" height="34.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="683.7" y="922.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.87</text>
+<rect x="860.0" y="897.8" width="401.1" height="34.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1271.1" y="922.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.95</text>
+<text x="290.0" y="964.8" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">after layer 29</text>
+<rect x="310.0" y="939.8" width="308.3" height="34.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="628.3" y="964.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.73</text>
+<rect x="860.0" y="939.8" width="380.9" height="34.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1250.9" y="964.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.91</text>
+<text x="50.0" y="999.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">At the start, all are equal (1.00). Later, the river bank becomes less like the money bank, while the two money banks stay similar.</text>
+<text x="50.0" y="1064.8" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Watch the answer appear</text>
+<text x="341.3" y="1064.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">best next token after each layer for:  The capital of France is</text>
+<text x="138.0" y="1100.8" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">after layer 0</text>
+<rect x="50.0" y="1112.8" width="176.0" height="44.0" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="2" />
+<text x="138.0" y="1141.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">is</text>
+<text x="138.0" y="1181.8" font-size="18" fill="#566071" text-anchor="middle" xml:space="preserve">100%</text>
+<path d="M231,1134.8 H264" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="360.0" y="1100.8" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">after layer 10</text>
+<rect x="272.0" y="1112.8" width="176.0" height="44.0" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="2" />
+<text x="360.0" y="1141.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">.</text>
+<text x="360.0" y="1181.8" font-size="18" fill="#566071" text-anchor="middle" xml:space="preserve">67%</text>
+<path d="M453,1134.8 H486" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="582.0" y="1100.8" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">after layer 20</text>
+<rect x="494.0" y="1112.8" width="176.0" height="44.0" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="2" />
+<text x="582.0" y="1141.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">(space)</text>
+<text x="582.0" y="1181.8" font-size="18" fill="#566071" text-anchor="middle" xml:space="preserve">94%</text>
+<path d="M675,1134.8 H708" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="804.0" y="1100.8" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">after layer 28</text>
+<rect x="716.0" y="1112.8" width="176.0" height="44.0" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="2" />
+<text x="804.0" y="1141.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">the</text>
+<text x="804.0" y="1181.8" font-size="18" fill="#566071" text-anchor="middle" xml:space="preserve">89%</text>
+<path d="M897,1134.8 H930" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="1026.0" y="1100.8" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">after layer 29</text>
+<rect x="938.0" y="1112.8" width="176.0" height="44.0" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="2" />
+<text x="1026.0" y="1141.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">the</text>
+<text x="1026.0" y="1181.8" font-size="18" fill="#566071" text-anchor="middle" xml:space="preserve">37%</text>
+<path d="M1119,1134.8 H1152" fill="none" stroke="#566071" stroke-width="3" marker-end="url(#a)" />
+<text x="1248.0" y="1100.8" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">after layer 30</text>
+<rect x="1160.0" y="1112.8" width="176.0" height="44.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="1248.0" y="1141.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">Paris</text>
+<text x="1248.0" y="1181.8" font-size="18" fill="#566071" text-anchor="middle" xml:space="preserve">47%</text>
+<rect x="50.0" y="1208.8" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1241.8" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1241.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">All layers have the same structure but different weights. More layers often mean better understanding, but also slower answers.</text>
+<text x="50.0" y="1301.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  09_feed_forward.svg</text>
+<text x="1350.0" y="1301.8" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  11_scores_logits.svg</text></svg>

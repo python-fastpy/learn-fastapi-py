@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1549" viewBox="0 0 1400 1549" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>How the tokenizer learned its tokens</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1549" fill="#fff"/><rect width="1400" height="10" fill="#475569"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#475569" stroke="#475569" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#475569" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">4</text>
+<text x="138.0" y="135.0" font-size="39" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">How the tokenizer learned its tokens</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">Nobody wrote the list of tokens by hand. A simple method called Byte-Pair Encoding (BPE) builds it from a large amount of text, before the</text>
+<text x="50.0" y="223.8" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">model itself is trained.</text>
+<rect x="50.0" y="273.6" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="259.6" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A large amount of text</text>
+<path d="M386.00000000000006,325.03999999999996 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="273.6" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="259.6" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Join the most common pair of neighbours.</text>
+<text x="456.0" y="348.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Repeat many thousand times</text>
+<path d="M904.0,325.03999999999996 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="273.6" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="259.6" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A list of joining rules and a</text>
+<text x="974.0" y="348.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">vocabulary</text>
+<text x="50.0" y="426.4" font-size="23" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">A small example you can do by hand</text>
+<text x="463.0" y="426.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">TOY text with four words</text>
+<rect x="50.0" y="448.4" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="474.4" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Word</text>
+<text x="389.0" y="474.4" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">How often</text>
+<text x="714.0" y="474.4" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Start with single letters</text>
+<rect x="50.0" y="486.4" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="512.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">low</text>
+<text x="389.0" y="512.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">5 times</text>
+<text x="714.0" y="512.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">l  o  w</text>
+<path d="M50,526.44 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="526.4" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="552.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">lower</text>
+<text x="389.0" y="552.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">2 times</text>
+<text x="714.0" y="552.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">l  o  w  e  r</text>
+<path d="M50,566.44 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="566.4" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="592.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">newest</text>
+<text x="389.0" y="592.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">6 times</text>
+<text x="714.0" y="592.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">n  e  w  e  s  t</text>
+<path d="M50,606.44 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="606.4" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="632.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">widest</text>
+<text x="389.0" y="632.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">3 times</text>
+<text x="714.0" y="632.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">w  i  d  e  s  t</text>
+<path d="M50,646.44 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="700.4" font-size="23" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Count the pairs, join the best one, repeat</text>
+<text x="50.0" y="742.4" font-size="20" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">1. e + s</text>
+<text x="50.0" y="766.4" font-size="16" fill="#566071" text-anchor="start" xml:space="preserve">9 times (6 newest + 3 widest)</text>
+<rect x="340.0" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="356.2" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">l</text>
+<rect x="377.4" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="393.7" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">o</text>
+<rect x="414.9" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="431.1" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="530.0" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="546.2" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">l</text>
+<rect x="567.5" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="583.7" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">o</text>
+<rect x="604.9" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="621.1" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="642.4" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="658.6" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="679.8" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="696.0" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">r</text>
+<rect x="810.0" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="826.2" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">n</text>
+<rect x="847.5" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="863.7" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="884.9" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="901.1" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="922.4" y="725.4" width="42.9" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="943.8" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">es</text>
+<rect x="970.3" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="986.5" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">t</text>
+<rect x="1080.0" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1096.2" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="1117.5" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1133.7" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">i</text>
+<rect x="1154.9" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1171.1" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">d</text>
+<rect x="1192.4" y="725.4" width="42.9" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="1213.8" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">es</text>
+<rect x="1240.3" y="725.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1256.5" y="752.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">t</text>
+<text x="50.0" y="806.4" font-size="20" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">2. es + t</text>
+<text x="50.0" y="830.4" font-size="16" fill="#566071" text-anchor="start" xml:space="preserve">9 times</text>
+<rect x="340.0" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="356.2" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">l</text>
+<rect x="377.4" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="393.7" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">o</text>
+<rect x="414.9" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="431.1" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="530.0" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="546.2" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">l</text>
+<rect x="567.5" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="583.7" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">o</text>
+<rect x="604.9" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="621.1" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="642.4" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="658.6" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="679.8" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="696.0" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">r</text>
+<rect x="810.0" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="826.2" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">n</text>
+<rect x="847.5" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="863.7" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="884.9" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="901.1" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="922.4" y="789.4" width="53.4" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="949.0" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">est</text>
+<rect x="1080.0" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1096.2" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="1117.5" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1133.7" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">i</text>
+<rect x="1154.9" y="789.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1171.1" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">d</text>
+<rect x="1192.4" y="789.4" width="53.4" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="1219.0" y="816.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">est</text>
+<text x="50.0" y="870.4" font-size="20" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">3. l + o</text>
+<text x="50.0" y="894.4" font-size="16" fill="#566071" text-anchor="start" xml:space="preserve">7 times (5 low + 2 lower)</text>
+<rect x="340.0" y="853.4" width="42.9" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="361.4" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">lo</text>
+<rect x="387.9" y="853.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="404.1" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="530.0" y="853.4" width="42.9" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="551.5" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">lo</text>
+<rect x="577.9" y="853.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="594.1" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="615.4" y="853.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="631.6" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="652.8" y="853.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="669.0" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">r</text>
+<rect x="810.0" y="853.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="826.2" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">n</text>
+<rect x="847.5" y="853.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="863.7" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="884.9" y="853.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="901.1" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="922.4" y="853.4" width="53.4" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="949.0" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">est</text>
+<rect x="1080.0" y="853.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1096.2" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="1117.5" y="853.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1133.7" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">i</text>
+<rect x="1154.9" y="853.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1171.1" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">d</text>
+<rect x="1192.4" y="853.4" width="53.4" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1219.0" y="880.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">est</text>
+<text x="50.0" y="934.4" font-size="20" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">4. lo + w</text>
+<text x="50.0" y="958.4" font-size="16" fill="#566071" text-anchor="start" xml:space="preserve">7 times</text>
+<rect x="340.0" y="917.4" width="53.4" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="366.7" y="944.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">low</text>
+<rect x="530.0" y="917.4" width="53.4" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="556.7" y="944.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">low</text>
+<rect x="588.4" y="917.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="604.6" y="944.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="625.8" y="917.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="642.0" y="944.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">r</text>
+<rect x="810.0" y="917.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="826.2" y="944.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">n</text>
+<rect x="847.5" y="917.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="863.7" y="944.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">e</text>
+<rect x="884.9" y="917.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="901.1" y="944.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="922.4" y="917.4" width="53.4" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="949.0" y="944.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">est</text>
+<rect x="1080.0" y="917.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1096.2" y="944.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">w</text>
+<rect x="1117.5" y="917.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1133.7" y="944.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">i</text>
+<rect x="1154.9" y="917.4" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1171.1" y="944.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">d</text>
+<rect x="1192.4" y="917.4" width="53.4" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1219.0" y="944.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">est</text>
+<text x="50.0" y="996.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">When two pairs are equally common, the first one is used here. After 4 steps, &quot;low&quot; and &quot;est&quot; are tokens. The tokenizer can now also write a new word:</text>
+<text x="50.0" y="1023.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">lowest = low + est.</text>
+<text x="50.0" y="1088.4" font-size="23" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">The first real rules of the example model</text>
+<text x="505.1" y="1088.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">learned from its training text</text>
+<rect x="50.0" y="1110.4" width="42.9" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="71.5" y="1137.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·t</text>
+<rect x="97.9" y="1110.4" width="42.9" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="119.4" y="1137.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·a</text>
+<rect x="145.8" y="1110.4" width="42.9" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="167.2" y="1137.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">in</text>
+<rect x="193.7" y="1110.4" width="42.9" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="215.2" y="1137.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">he</text>
+<rect x="241.6" y="1110.4" width="42.9" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="263.1" y="1137.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">··</text>
+<rect x="289.5" y="1110.4" width="42.9" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="310.9" y="1137.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">re</text>
+<rect x="337.4" y="1110.4" width="42.9" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="358.8" y="1137.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">on</text>
+<rect x="385.3" y="1110.4" width="42.9" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="406.7" y="1137.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">er</text>
+<rect x="433.2" y="1110.4" width="63.8" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="465.1" y="1137.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·the</text>
+<rect x="502.0" y="1110.4" width="42.9" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="523.4" y="1137.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">at</text>
+<text x="50.0" y="1178.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Number 9 is already the word &quot;the&quot;, because it is so common in English. In total there are 48,900 rules and 49,152 tokens.</text>
+<text x="50.0" y="1242.0" font-size="23" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">How big should the vocabulary be?</text>
+<rect x="50.0" y="1264.0" width="635.0" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="68.0" y="1302.0" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Small vocabulary</text>
+<text x="68.0" y="1330.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Fewer things to learn, but each text becomes more tokens. Slower and</text>
+<text x="68.0" y="1355.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">more expensive.</text>
+<rect x="715.0" y="1264.0" width="635.0" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="733.0" y="1302.0" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Large vocabulary</text>
+<text x="733.0" y="1330.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Shorter token lists, but a bigger table to store and learn. Rare tokens are</text>
+<text x="733.0" y="1355.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">seen too little.</text>
+<rect x="50.0" y="1405.2" width="1300.0" height="80.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1438.2" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1438.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">BPE only counts pairs. It does not understand words or grammar. Text that was rare in training, such as some languages, gets cut</text>
+<text x="215.0" y="1465.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">into more tokens.</text>
+<text x="50.0" y="1525.2" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  03_tokenizer.svg</text>
+<text x="1350.0" y="1525.2" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  05_embeddings.svg</text></svg>

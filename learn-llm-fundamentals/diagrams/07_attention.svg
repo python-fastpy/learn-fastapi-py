@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1542" viewBox="0 0 1400 1542" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Attention: tokens share information</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1542" fill="#fff"/><rect width="1400" height="10" fill="#c2410c"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#c2410c" stroke="#c2410c" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#c2410c" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">7</text>
+<text x="138.0" y="135.0" font-size="39" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Attention: tokens share information</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">A word gets its meaning from the words around it. Attention lets each token look at the earlier tokens and collect what it needs from them.</text>
+<rect x="50.0" y="243.8" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="229.8" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">One vector per token, without</text>
+<text x="70.0" y="318.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">context</text>
+<path d="M386.00000000000006,295.21999999999997 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="243.8" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="229.8" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Each token asks: which tokens matter to me?</text>
+<path d="M904.0,295.21999999999997 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="243.8" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="229.8" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">One vector per token, now with</text>
+<text x="974.0" y="318.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">information from the others</text>
+<text x="50.0" y="396.6" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Every token makes three small vectors</text>
+<rect x="50.0" y="418.6" width="417.3" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="456.6" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Query (Q)</text>
+<text x="68.0" y="484.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">What am I looking for?</text>
+<text x="68.0" y="510.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Like a search request in a library</text>
+<rect x="491.3" y="418.6" width="417.3" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="509.3" y="456.6" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Key (K)</text>
+<text x="509.3" y="484.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">What do I contain?</text>
+<text x="509.3" y="510.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Like the label on a book</text>
+<rect x="932.7" y="418.6" width="417.3" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="950.7" y="456.6" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Value (V)</text>
+<text x="950.7" y="484.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">What do I give if I am chosen?</text>
+<text x="950.7" y="510.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Like the text inside the book</text>
+<text x="50.0" y="589.8" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Calculate it by hand</text>
+<text x="280.4" y="589.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">TOY numbers: the token &quot;is&quot; looks at 4 tokens. Its query is [1, 2]</text>
+<circle cx="68.0" cy="627.8" r="17" fill="#c2410c" stroke="none" stroke-width="0"/>
+<text x="68.0" y="634.8" font-size="19" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">1</text>
+<text x="98.0" y="634.8" font-size="19" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Compare</text>
+<text x="280.0" y="634.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Multiply the query with each key, number by number, and add.   France:  1×0 + 2×2 = 4</text>
+<circle cx="68.0" cy="669.8" r="17" fill="#c2410c" stroke="none" stroke-width="0"/>
+<text x="68.0" y="676.8" font-size="19" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">2</text>
+<text x="98.0" y="676.8" font-size="19" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Make smaller</text>
+<text x="280.0" y="676.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Divide by the square root of the vector length (here √2 = 1.41), so the numbers do not get too big.</text>
+<circle cx="68.0" cy="711.8" r="17" fill="#c2410c" stroke="none" stroke-width="0"/>
+<text x="68.0" y="718.8" font-size="19" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">3</text>
+<text x="98.0" y="718.8" font-size="19" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Make percentages</text>
+<text x="280.0" y="718.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Softmax turns the scores into weights that add up to 100% (see picture 12).</text>
+<circle cx="68.0" cy="753.8" r="17" fill="#c2410c" stroke="none" stroke-width="0"/>
+<text x="68.0" y="760.8" font-size="19" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">4</text>
+<text x="98.0" y="760.8" font-size="19" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Collect</text>
+<text x="280.0" y="760.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Multiply each value by its weight, and add everything together.</text>
+<rect x="50.0" y="787.8" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="813.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Token</text>
+<text x="224.3" y="813.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Key</text>
+<text x="366.7" y="813.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">1. Q × K</text>
+<text x="633.9" y="813.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">2. ÷ 1.41</text>
+<text x="794.1" y="813.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">3. Weight</text>
+<text x="954.4" y="813.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Value</text>
+<text x="1132.5" y="813.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">4. Weight × value</text>
+<rect x="50.0" y="825.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="851.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">capital</text>
+<text x="224.3" y="851.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">[1, 1]</text>
+<text x="366.7" y="851.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">1×1 + 2×1 = 3</text>
+<text x="633.9" y="851.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">2.12</text>
+<text x="794.1" y="851.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">29.5%</text>
+<text x="954.4" y="851.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">[1.0, 0.0]</text>
+<text x="1132.5" y="851.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">[0.295, 0.000]</text>
+<path d="M50,865.8199999999999 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="865.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="891.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">of</text>
+<text x="224.3" y="891.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">[0, 0]</text>
+<text x="366.7" y="891.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">1×0 + 2×0 = 0</text>
+<text x="633.9" y="891.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">0.00</text>
+<text x="794.1" y="891.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">3.5%</text>
+<text x="954.4" y="891.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">[0.0, 0.0]</text>
+<text x="1132.5" y="891.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">[0.000, 0.000]</text>
+<path d="M50,905.8199999999999 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="905.8" width="1300.0" height="40.0" rx="0" fill="#fde7cf" stroke="none" stroke-width="0" />
+<text x="64.0" y="931.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">France</text>
+<text x="224.3" y="931.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">[0, 2]</text>
+<text x="366.7" y="931.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1×0 + 2×2 = 4</text>
+<text x="633.9" y="931.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">2.83</text>
+<text x="794.1" y="931.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">59.8%</text>
+<text x="954.4" y="931.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">[0.0, 1.0]</text>
+<text x="1132.5" y="931.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">[0.000, 0.598]</text>
+<path d="M50,945.8199999999999 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="945.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="971.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">is</text>
+<text x="224.3" y="971.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">[1, 0]</text>
+<text x="366.7" y="971.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">1×1 + 2×0 = 1</text>
+<text x="633.9" y="971.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">0.71</text>
+<text x="794.1" y="971.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">7.2%</text>
+<text x="954.4" y="971.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">[0.5, 0.5]</text>
+<text x="1132.5" y="971.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">[0.036, 0.036]</text>
+<path d="M50,985.8199999999999 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="985.8" width="1300.0" height="48.0" rx="6" fill="#ffedd5" stroke="#c2410c" stroke-width="2" />
+<text x="64.0" y="1016.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Result: [0.331, 0.634]. Mostly from France, some from capital. It is added to the vector of &quot;is&quot;.</text>
+<text x="50.0" y="1085.8" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">The same in a real model</text>
+<text x="335.8" y="1085.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real values from SmolLM2-135M-Instruct, layer 24, head 5</text>
+<path d="M1200,1227.82 C1200,1102.82 160,1102.82 160,1223.82" fill="none" stroke="#ea580c" stroke-width="1.5"  stroke-opacity="0.75"/>
+<path d="M1200,1227.82 C1200,1102.82 420,1102.82 420,1223.82" fill="none" stroke="#ea580c" stroke-width="1.5"  stroke-opacity="0.75"/>
+<path d="M1200,1227.82 C1200,1102.82 660,1102.82 660,1223.82" fill="none" stroke="#ea580c" stroke-width="1.5"  stroke-opacity="0.75"/>
+<path d="M1200,1227.82 C1200,1102.82 920,1102.82 920,1223.82" fill="none" stroke="#ea580c" stroke-width="15.583333333333334"  stroke-opacity="0.75"/>
+<rect x="90.0" y="1227.8" width="140.0" height="44.0" rx="8" fill="#fff" stroke="#c2410c" stroke-width="2" />
+<text x="160.0" y="1256.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">The</text>
+<text x="160.0" y="1297.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve">3.4%</text>
+<rect x="350.0" y="1227.8" width="140.0" height="44.0" rx="8" fill="#fff" stroke="#c2410c" stroke-width="2" />
+<text x="420.0" y="1256.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">capital</text>
+<text x="420.0" y="1297.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve">2.3%</text>
+<rect x="590.0" y="1227.8" width="140.0" height="44.0" rx="8" fill="#fff" stroke="#c2410c" stroke-width="2" />
+<text x="660.0" y="1256.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">of</text>
+<text x="660.0" y="1297.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve">0.6%</text>
+<rect x="850.0" y="1227.8" width="140.0" height="44.0" rx="8" fill="#fed7aa" stroke="#c2410c" stroke-width="2" />
+<text x="920.0" y="1256.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">France</text>
+<text x="920.0" y="1297.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">93.5%</text>
+<rect x="1130.0" y="1227.8" width="140.0" height="44.0" rx="8" fill="#fff" stroke="#c2410c" stroke-width="2" />
+<text x="1200.0" y="1256.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">is</text>
+<text x="1200.0" y="1297.8" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve">0.3%</text>
+<rect x="50.0" y="1321.8" width="1300.0" height="54.0" rx="10" fill="#f4f6f9" stroke="#d5dbe3" stroke-width="2" />
+<text x="70.0" y="1356.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">As one formula:</text>
+<text x="230.0" y="1356.8" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Attention(Q, K, V) = softmax( Q·Kᵀ / √d ) · V</text>
+<rect x="50.0" y="1397.8" width="1300.0" height="80.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1430.8" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1430.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Q, K and V are made with learned weights. So the model learned in training what to look for. Nobody programmed &quot;look at the</text>
+<text x="215.0" y="1457.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">country&quot;.</text>
+<text x="50.0" y="1517.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  06_position.svg</text>
+<text x="1350.0" y="1517.8" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  08_attention_heads.svg</text></svg>

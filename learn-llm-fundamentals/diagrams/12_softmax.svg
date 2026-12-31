@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1625" viewBox="0 0 1400 1625" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Softmax: scores become probabilities</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1625" fill="#fff"/><rect width="1400" height="10" fill="#047857"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#047857" stroke="#047857" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#047857" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">12</text>
+<text x="138.0" y="135.0" font-size="39" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Softmax: scores become probabilities</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">Scores are hard to use directly. Softmax turns them into probabilities: positive numbers that together make 100%.</text>
+<rect x="50.0" y="243.8" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="229.8" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Scores: 15.97, 15.40, 14.23, ...</text>
+<path d="M386.00000000000006,295.21999999999997 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="243.8" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="229.8" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Raise e to each score, then divide by the</text>
+<text x="456.0" y="318.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">total</text>
+<path d="M904.0,295.21999999999997 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="243.8" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="229.8" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Probabilities: 46.9%, 26.6%, 8.3%, ...</text>
+<text x="50.0" y="396.6" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Calculate it by hand</text>
+<text x="280.4" y="396.6" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">TOY example with 3 tokens</text>
+<rect x="50.0" y="418.6" width="287.5" height="168.8" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="68.0" y="456.6" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">1. Scores</text>
+<text x="68.0" y="484.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">A = 2</text>
+<text x="68.0" y="510.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">B = 1</text>
+<text x="68.0" y="535.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">C = 0</text>
+<path d="M342.5,503.02 H380.5" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="387.5" y="418.6" width="287.5" height="168.8" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="405.5" y="456.6" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">2. e to the power of the</text>
+<text x="405.5" y="484.6" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">score</text>
+<text x="405.5" y="512.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">e² = 7.39</text>
+<text x="405.5" y="538.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">e¹ = 2.72</text>
+<text x="405.5" y="563.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">e⁰ = 1.00</text>
+<path d="M680.0,503.02 H718.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="725.0" y="418.6" width="287.5" height="168.8" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="743.0" y="456.6" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">3. Add them</text>
+<text x="743.0" y="484.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">7.39 + 2.72 + 1.00</text>
+<text x="743.0" y="510.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">= 11.11</text>
+<path d="M1017.5,503.02 H1055.5" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="1062.5" y="418.6" width="287.5" height="168.8" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1080.5" y="456.6" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">4. Divide by the sum</text>
+<text x="1080.5" y="484.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">7.39 ÷ 11.11 = 66.5%</text>
+<text x="1080.5" y="510.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">2.72 ÷ 11.11 = 24.5%</text>
+<text x="1080.5" y="535.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">1.00 ÷ 11.11 = 9.0%</text>
+<text x="50.0" y="621.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">The number e is about 2.718.</text>
+<rect x="50.0" y="649.6" width="1300.0" height="56.0" rx="10" fill="#f4f6f9" stroke="#d5dbe3" stroke-width="2" />
+<text x="70.0" y="685.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">As a formula:</text>
+<text x="210.0" y="685.6" font-size="22" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">probability of a token = e^(its score) ÷ sum of e^(score) for all tokens</text>
+<text x="50.0" y="757.6" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Why not just divide the scores?</text>
+<rect x="50.0" y="779.6" width="417.3" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="817.6" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Scores can be negative</text>
+<text x="68.0" y="845.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">A percentage cannot. e to any power is always</text>
+<text x="68.0" y="871.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">positive.</text>
+<rect x="491.3" y="779.6" width="417.3" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="509.3" y="817.6" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">The best should stand out</text>
+<text x="509.3" y="845.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">One point more means about 2.7 times more</text>
+<text x="509.3" y="871.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">likely.</text>
+<rect x="932.7" y="779.6" width="417.3" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="950.7" y="817.6" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Always 100%</text>
+<text x="950.7" y="845.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Dividing by the sum makes the total exactly</text>
+<text x="950.7" y="871.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">100%.</text>
+<text x="50.0" y="950.8" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">A difference in score becomes a factor</text>
+<text x="256.0" y="997.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">0 points ahead</text>
+<rect x="270.0" y="972.8" width="42.8" height="34.0" rx="5" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="326.8" y="997.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">the same chance</text>
+<text x="256.0" y="1043.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">1 point ahead</text>
+<rect x="270.0" y="1018.8" width="116.4" height="34.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="400.4" y="1043.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">2.7 times</text>
+<text x="256.0" y="1089.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">2 points ahead</text>
+<rect x="270.0" y="1064.8" width="316.3" height="34.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="600.3" y="1089.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">7.4 times</text>
+<text x="256.0" y="1135.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">3 points ahead</text>
+<rect x="270.0" y="1110.8" width="860.0" height="34.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1144.0" y="1135.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">20 times</text>
+<text x="50.0" y="1198.8" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">The real result</text>
+<text x="220.3" y="1198.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real values from SmolLM2-135M-Instruct, for:  The capital of France is</text>
+<text x="196.0" y="1245.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">Paris</text>
+<rect x="210.0" y="1220.8" width="960.0" height="34.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1184.0" y="1245.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">46.9%</text>
+<text x="196.0" y="1291.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">the</text>
+<rect x="210.0" y="1266.8" width="544.5" height="34.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="768.5" y="1291.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">26.6%</text>
+<text x="196.0" y="1337.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">located</text>
+<rect x="210.0" y="1312.8" width="169.9" height="34.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="393.9" y="1337.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">8.3%</text>
+<text x="196.0" y="1383.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">called</text>
+<rect x="210.0" y="1358.8" width="36.8" height="34.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="260.8" y="1383.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1.8%</text>
+<text x="196.0" y="1429.8" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">all others</text>
+<rect x="210.0" y="1404.8" width="335.7" height="34.0" rx="5" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="559.7" y="1429.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">16.4%</text>
+<text x="50.0" y="1470.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">&quot;the&quot; is high because &quot;The capital of France is the largest city...&quot; is also good English.</text>
+<rect x="50.0" y="1507.7" width="1300.0" height="53.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1540.7" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1540.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">A probability says how likely the TEXT is, not how true it is. Softmax is also used inside attention, to turn scores into weights.</text>
+<text x="50.0" y="1600.7" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  11_scores_logits.svg</text>
+<text x="1350.0" y="1600.7" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  13_picking_a_token.svg</text></svg>

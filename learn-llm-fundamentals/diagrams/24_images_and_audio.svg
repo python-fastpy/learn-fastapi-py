@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1727" viewBox="0 0 1400 1727" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Images and audio: more than text</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1727" fill="#fff"/><rect width="1400" height="10" fill="#4338ca"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#4338ca" stroke="#4338ca" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#4338ca" stroke="#4338ca" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#4338ca" stroke="#4338ca" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#4338ca" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">24</text>
+<text x="138.0" y="135.0" font-size="39" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Images and audio: more than text</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">The layers of a transformer only work with vectors. So if a picture or a sound can be changed into vectors, the same kind of model can read</text>
+<text x="50.0" y="223.8" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">it.</text>
+<rect x="50.0" y="273.6" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="259.6" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A picture + a question</text>
+<path d="M386.00000000000006,325.03999999999996 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="273.6" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="259.6" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Cut the picture into squares and turn them</text>
+<text x="456.0" y="348.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">into vectors</text>
+<path d="M904.0,325.03999999999996 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="273.6" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="259.6" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Text that describes or explains the</text>
+<text x="974.0" y="348.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">picture</text>
+<text x="50.0" y="426.4" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">From picture to image tokens</text>
+<text x="386.6" y="426.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real sizes from SmolVLM-256M, a small Hugging Face model</text>
+<rect x="50.0" y="448.4" width="256.0" height="256.0" rx="0" fill="#bfdbfe" stroke="none" stroke-width="0" />
+<rect x="50.0" y="618.4" width="256.0" height="86.0" rx="0" fill="#86efac" stroke="none" stroke-width="0" />
+<circle cx="250.0" cy="498.4" r="26" fill="#fde047" stroke="none" stroke-width="0"/>
+<rect x="110.0" y="558.4" width="100.0" height="90.0" rx="0" fill="#fca5a5" stroke="none" stroke-width="0" />
+<path d="M98,560.44 L160,510.44 L222,560.44 Z" fill="none" stroke="#b91c1c" stroke-width="2"  style="fill:#b91c1c"/>
+<rect x="148.0" y="598.4" width="26.0" height="50.0" rx="0" fill="#7c2d12" stroke="none" stroke-width="0" />
+<path d="M50,448.44 V704.44" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M50,448.44 H306" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M82,448.44 V704.44" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M50,480.44 H306" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M114,448.44 V704.44" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M50,512.44 H306" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M146,448.44 V704.44" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M50,544.44 H306" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M178,448.44 V704.44" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M50,576.44 H306" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M210,448.44 V704.44" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M50,608.44 H306" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M242,448.44 V704.44" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M50,640.44 H306" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M274,448.44 V704.44" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M50,672.44 H306" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M306,448.44 V704.44" fill="none" stroke="#ffffff" stroke-width="2"  />
+<path d="M50,704.44 H306" fill="none" stroke="#ffffff" stroke-width="2"  />
+<text x="178.0" y="732.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">1. picture: 512 × 512 points</text>
+<path d="M316,576.44 H368" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="384.0" y="462.4" width="50.0" height="50.0" rx="4" fill="#bfdbfe" stroke="none" stroke-width="0" />
+<rect x="442.0" y="462.4" width="50.0" height="50.0" rx="4" fill="#bfdbfe" stroke="none" stroke-width="0" />
+<rect x="500.0" y="462.4" width="50.0" height="50.0" rx="4" fill="#fde047" stroke="none" stroke-width="0" />
+<rect x="558.0" y="462.4" width="50.0" height="50.0" rx="4" fill="#bfdbfe" stroke="none" stroke-width="0" />
+<rect x="384.0" y="520.4" width="50.0" height="50.0" rx="4" fill="#bfdbfe" stroke="none" stroke-width="0" />
+<rect x="442.0" y="520.4" width="50.0" height="50.0" rx="4" fill="#b91c1c" stroke="none" stroke-width="0" />
+<rect x="500.0" y="520.4" width="50.0" height="50.0" rx="4" fill="#b91c1c" stroke="none" stroke-width="0" />
+<rect x="558.0" y="520.4" width="50.0" height="50.0" rx="4" fill="#bfdbfe" stroke="none" stroke-width="0" />
+<rect x="384.0" y="578.4" width="50.0" height="50.0" rx="4" fill="#fca5a5" stroke="none" stroke-width="0" />
+<rect x="442.0" y="578.4" width="50.0" height="50.0" rx="4" fill="#fca5a5" stroke="none" stroke-width="0" />
+<rect x="500.0" y="578.4" width="50.0" height="50.0" rx="4" fill="#fca5a5" stroke="none" stroke-width="0" />
+<rect x="558.0" y="578.4" width="50.0" height="50.0" rx="4" fill="#bfdbfe" stroke="none" stroke-width="0" />
+<rect x="384.0" y="636.4" width="50.0" height="50.0" rx="4" fill="#86efac" stroke="none" stroke-width="0" />
+<rect x="442.0" y="636.4" width="50.0" height="50.0" rx="4" fill="#7c2d12" stroke="none" stroke-width="0" />
+<rect x="500.0" y="636.4" width="50.0" height="50.0" rx="4" fill="#86efac" stroke="none" stroke-width="0" />
+<rect x="558.0" y="636.4" width="50.0" height="50.0" rx="4" fill="#86efac" stroke="none" stroke-width="0" />
+<text x="498.0" y="732.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">2. 1,024 small squares</text>
+<path d="M626,576.44 H678" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="694.0" y="498.4" width="230.0" height="156.0" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="809.0" y="540.4" font-size="21" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">Vision model</text>
+<text x="809.0" y="572.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve">looks at all squares</text>
+<text x="809.0" y="596.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve">and joins each</text>
+<text x="809.0" y="620.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve">group of 4 × 4</text>
+<text x="809.0" y="732.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">3. understand</text>
+<path d="M934,576.44 H986" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="1002.0" y="454.4" width="330.0" height="25.0" rx="4" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<rect x="1002.0" y="485.4" width="330.0" height="25.0" rx="4" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<rect x="1002.0" y="516.4" width="330.0" height="25.0" rx="4" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<rect x="1002.0" y="547.4" width="330.0" height="25.0" rx="4" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<rect x="1002.0" y="578.4" width="330.0" height="25.0" rx="4" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<rect x="1002.0" y="609.4" width="330.0" height="25.0" rx="4" fill="#fff" stroke="none" stroke-width="0" />
+<text x="1167.0" y="625.4" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">...</text>
+<rect x="1002.0" y="640.4" width="330.0" height="25.0" rx="4" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<rect x="1002.0" y="671.4" width="330.0" height="25.0" rx="4" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1167.0" y="732.4" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">4. 64 image tokens of 576 numbers</text>
+<text x="50.0" y="766.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">512 ÷ 16 = 32 squares in each direction, and 32 × 32 = 1,024. Joining groups of 16 gives 1,024 ÷ 16 = 64 image tokens. (The picture above shows fewer and larger squares.)</text>
+<text x="50.0" y="828.6" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Picture and text become one list</text>
+<rect x="50.0" y="850.6" width="108.0" height="44.0" rx="8" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="104.0" y="879.6" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">image</text>
+<rect x="165.0" y="850.6" width="108.0" height="44.0" rx="8" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="219.0" y="879.6" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">image</text>
+<rect x="280.0" y="850.6" width="108.0" height="44.0" rx="8" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="334.0" y="879.6" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">image</text>
+<rect x="395.0" y="850.6" width="108.0" height="44.0" rx="8" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="449.0" y="879.6" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">image</text>
+<rect x="510.0" y="850.6" width="108.0" height="44.0" rx="8" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="564.0" y="879.6" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">image</text>
+<rect x="625.0" y="850.6" width="60.0" height="44.0" rx="8" fill="#fff" stroke="none" stroke-width="0" />
+<text x="655.0" y="879.6" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">...</text>
+<rect x="692.0" y="850.6" width="108.0" height="44.0" rx="8" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="746.0" y="879.6" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">What</text>
+<rect x="807.0" y="850.6" width="108.0" height="44.0" rx="8" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="861.0" y="879.6" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">is</text>
+<rect x="922.0" y="850.6" width="108.0" height="44.0" rx="8" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="976.0" y="879.6" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">in</text>
+<rect x="1037.0" y="850.6" width="108.0" height="44.0" rx="8" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="1091.0" y="879.6" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">this</text>
+<rect x="1152.0" y="850.6" width="108.0" height="44.0" rx="8" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="1206.0" y="879.6" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">picture</text>
+<rect x="1267.0" y="850.6" width="56.0" height="44.0" rx="8" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="1295.0" y="879.6" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">?</text>
+<text x="50.0" y="924.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">From here, everything is as before: layers, scores, one token at a time. The text part of this model has the same shape as our example model: 30 layers and</text>
+<text x="50.0" y="951.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">vectors of 576 numbers.</text>
+<text x="50.0" y="1016.5" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">How does it learn to connect them?</text>
+<rect x="50.0" y="1038.5" width="396.0" height="89.6" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="68.0" y="1076.5" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Data</text>
+<text x="68.0" y="1104.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">many pictures with matching texts</text>
+<path d="M451.0,1083.34 H495.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="502.0" y="1038.5" width="396.0" height="89.6" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="520.0" y="1076.5" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Task</text>
+<text x="520.0" y="1104.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">predict the text from the picture</text>
+<path d="M903.0,1083.34 H947.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="954.0" y="1038.5" width="396.0" height="89.6" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="972.0" y="1076.5" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Result</text>
+<text x="972.0" y="1104.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">picture vectors that the text model can use</text>
+<text x="50.0" y="1184.1" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">And sound?</text>
+<rect x="50.0" y="1206.1" width="292.0" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="68.0" y="1244.1" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Sound</text>
+<text x="68.0" y="1272.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">a wave</text>
+<path d="M347.0,1263.7399999999998 H379.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="386.0" y="1206.1" width="292.0" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="404.0" y="1244.1" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Short slices</text>
+<text x="404.0" y="1272.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">which tones are in each small</text>
+<text x="404.0" y="1297.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">moment?</text>
+<path d="M683.0,1263.7399999999998 H715.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="722.0" y="1206.1" width="292.0" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="740.0" y="1244.1" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Audio model</text>
+<text x="740.0" y="1272.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">slices become vectors</text>
+<path d="M1019.0,1263.7399999999998 H1051.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="1058.0" y="1206.1" width="292.0" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1076.0" y="1244.1" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Transformer</text>
+<text x="1076.0" y="1272.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">for example: writes the spoken</text>
+<text x="1076.0" y="1297.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">words</text>
+<text x="50.0" y="1377.3" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">What to expect</text>
+<rect x="50.0" y="1399.3" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="1425.3" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">You notice</text>
+<text x="584.0" y="1425.3" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Reason</text>
+<rect x="50.0" y="1437.3" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1463.3" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Small text in a picture is read wrongly</text>
+<text x="584.0" y="1463.3" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Its details are lost when the picture is made smaller</text>
+<path d="M50,1477.34 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1477.3" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1503.3" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Counting many objects is hard</text>
+<text x="584.0" y="1503.3" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The model gets a summary of squares, not a list of objects</text>
+<path d="M50,1517.34 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1517.3" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1543.3" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Large pictures cost more</text>
+<text x="584.0" y="1543.3" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">They are often cut into several parts, and each part adds tokens</text>
+<path d="M50,1557.34 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1583.3" width="1300.0" height="80.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1616.3" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1616.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Reading pictures and making pictures are different jobs. Many image generators use another method, called diffusion, although</text>
+<text x="215.0" y="1643.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">some newer models can do both.</text>
+<text x="50.0" y="1703.3" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  23_rag_embedding_search.svg</text>
+<text x="1350.0" y="1703.3" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  25_mixture_of_experts.svg</text></svg>

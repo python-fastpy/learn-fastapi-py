@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1672" viewBox="0 0 1400 1672" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>The tokenizer: text becomes numbers</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1672" fill="#fff"/><rect width="1400" height="10" fill="#475569"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#475569" stroke="#475569" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#475569" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">3</text>
+<text x="138.0" y="135.0" font-size="39" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">The tokenizer: text becomes numbers</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">A neural network can only calculate with numbers. The tokenizer cuts text into known pieces, called tokens, and replaces each with its</text>
+<text x="50.0" y="223.8" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">number (ID).</text>
+<rect x="50.0" y="273.6" width="312.6" height="131.2" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="259.6" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">What is 25+7?</text>
+<path d="M368.63157894736844,339.24 H410.63157894736844" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="418.6" y="273.6" width="468.9" height="131.2" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="434.6" y="259.6" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="446.6" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="438.6" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1. Split into words</text>
+<text x="438.6" y="348.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">2. Join known letters</text>
+<text x="438.6" y="376.4" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">3. Look up the numbers</text>
+<path d="M893.578947368421,339.24 H935.578947368421" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="943.6" y="273.6" width="406.4" height="131.2" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="959.6" y="259.6" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="971.6" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="963.6" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1780, 314, 216, 34, 37, 27, 39, 47</text>
+<text x="50.0" y="454.8" font-size="23" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Step 1: split the text into words, numbers and symbols</text>
+<text x="656.6" y="454.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">the dot · means a space</text>
+<rect x="50.0" y="476.8" width="63.8" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="81.9" y="503.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">What</text>
+<rect x="118.8" y="476.8" width="53.4" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="145.5" y="503.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·is</text>
+<rect x="177.2" y="476.8" width="53.4" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="203.8" y="503.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·25</text>
+<rect x="235.5" y="476.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="251.7" y="503.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">+</text>
+<rect x="272.9" y="476.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="289.2" y="503.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">7</text>
+<rect x="310.4" y="476.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="326.6" y="503.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">?</text>
+<text x="530.0" y="503.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">A space stays together with the word after it.</text>
+<text x="50.0" y="568.8" font-size="23" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Step 2: build each word from its letters</text>
+<text x="487.4" y="568.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real steps for &quot;·capital&quot;</text>
+<text x="50.0" y="617.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">start</text>
+<rect x="170.0" y="590.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="186.2" y="617.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·</text>
+<rect x="207.4" y="590.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="223.7" y="617.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">c</text>
+<rect x="244.9" y="590.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="261.1" y="617.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">a</text>
+<rect x="282.3" y="590.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="298.6" y="617.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">p</text>
+<rect x="319.8" y="590.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="336.0" y="617.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">i</text>
+<rect x="357.2" y="590.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="373.5" y="617.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">t</text>
+<rect x="394.7" y="590.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="410.9" y="617.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">a</text>
+<rect x="432.1" y="590.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="448.4" y="617.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">l</text>
+<text x="50.0" y="663.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">rule 14</text>
+<rect x="170.0" y="636.8" width="42.9" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="191.4" y="663.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·c</text>
+<rect x="217.9" y="636.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="234.1" y="663.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">a</text>
+<rect x="255.4" y="636.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="271.6" y="663.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">p</text>
+<rect x="292.8" y="636.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="309.0" y="663.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">i</text>
+<rect x="330.2" y="636.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="346.5" y="663.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">t</text>
+<rect x="367.7" y="636.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="383.9" y="663.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">a</text>
+<rect x="405.1" y="636.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="421.4" y="663.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">l</text>
+<text x="50.0" y="709.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">rule 18</text>
+<rect x="170.0" y="682.8" width="42.9" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="191.4" y="709.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·c</text>
+<rect x="217.9" y="682.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="234.1" y="709.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">a</text>
+<rect x="255.4" y="682.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="271.6" y="709.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">p</text>
+<rect x="292.8" y="682.8" width="42.9" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="314.2" y="709.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">it</text>
+<rect x="340.7" y="682.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="356.9" y="709.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">a</text>
+<rect x="378.1" y="682.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="394.4" y="709.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">l</text>
+<text x="50.0" y="755.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">rule 21</text>
+<rect x="170.0" y="728.8" width="42.9" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="191.4" y="755.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·c</text>
+<rect x="217.9" y="728.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="234.1" y="755.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">a</text>
+<rect x="255.4" y="728.8" width="32.5" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="271.6" y="755.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">p</text>
+<rect x="292.8" y="728.8" width="42.9" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="314.2" y="755.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">it</text>
+<rect x="340.7" y="728.8" width="42.9" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="362.1" y="755.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">al</text>
+<text x="50.0" y="801.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">rule 261</text>
+<rect x="170.0" y="774.8" width="42.9" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="191.4" y="801.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·c</text>
+<rect x="217.9" y="774.8" width="42.9" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="239.3" y="801.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">ap</text>
+<rect x="265.8" y="774.8" width="42.9" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="287.2" y="801.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">it</text>
+<rect x="313.7" y="774.8" width="42.9" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="335.1" y="801.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">al</text>
+<text x="50.0" y="847.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">rule 950</text>
+<rect x="170.0" y="820.8" width="42.9" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="191.4" y="847.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·c</text>
+<rect x="217.9" y="820.8" width="42.9" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="239.3" y="847.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">ap</text>
+<rect x="265.8" y="820.8" width="63.8" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="297.7" y="847.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">ital</text>
+<text x="50.0" y="893.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">rule 1,157</text>
+<rect x="170.0" y="866.8" width="63.8" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="201.9" y="893.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·cap</text>
+<rect x="238.8" y="866.8" width="63.8" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="270.7" y="893.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">ital</text>
+<text x="50.0" y="939.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">rule 3,324</text>
+<rect x="170.0" y="912.8" width="105.6" height="40.0" rx="8" fill="#bbf7d0" stroke="#047857" stroke-width="2" />
+<text x="222.8" y="939.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·capital</text>
+<rect x="670.0" y="590.8" width="680.0" height="243.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="688.0" y="628.8" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">How are the pieces chosen?</text>
+<text x="688.0" y="656.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The tokenizer has a list of 48,900 joining rules. A lower number means the rule</text>
+<text x="688.0" y="682.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">was learned earlier, from a more common pair.</text>
+<text x="688.0" y="708.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="688.0" y="733.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">It always uses the lowest rule that fits, joins that pair, and looks again. When no</text>
+<text x="688.0" y="759.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">rule fits, it is finished.</text>
+<text x="688.0" y="784.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="688.0" y="810.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Here the result is one token, because &quot;capital&quot; is a common word.</text>
+<text x="670.0" y="918.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A rarer word stops earlier:</text>
+<rect x="930.0" y="891.8" width="42.9" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="951.5" y="918.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">st</text>
+<rect x="977.9" y="891.8" width="53.4" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1004.6" y="918.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">raw</text>
+<rect x="1036.2" y="891.8" width="74.2" height="40.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="1073.4" y="918.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">berry</text>
+<text x="50.0" y="1006.8" font-size="23" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Step 3: look up the numbers</text>
+<rect x="50.0" y="1028.8" width="63.8" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="81.9" y="1055.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">What</text>
+<text x="81.9" y="1090.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">1780</text>
+<rect x="118.8" y="1028.8" width="53.4" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="145.5" y="1055.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·is</text>
+<text x="145.5" y="1090.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">314</text>
+<rect x="177.2" y="1028.8" width="36.4" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="195.3" y="1055.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">·</text>
+<text x="195.3" y="1090.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">216</text>
+<rect x="218.6" y="1028.8" width="32.5" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="234.8" y="1055.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">2</text>
+<text x="234.8" y="1090.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">34</text>
+<rect x="256.0" y="1028.8" width="32.5" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="272.2" y="1055.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">5</text>
+<text x="272.2" y="1090.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">37</text>
+<rect x="293.4" y="1028.8" width="32.5" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="309.7" y="1055.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">+</text>
+<text x="309.7" y="1090.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">27</text>
+<rect x="330.9" y="1028.8" width="32.5" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="347.1" y="1055.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">7</text>
+<text x="347.1" y="1090.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">39</text>
+<rect x="368.3" y="1028.8" width="32.5" height="40.0" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+<text x="384.6" y="1055.8" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">?</text>
+<text x="384.6" y="1090.8" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">47</text>
+<text x="550.0" y="1055.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">This tokenizer splits numbers into single digits.</text>
+<text x="50.0" y="1142.8" font-size="23" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Not all text costs the same</text>
+<text x="353.3" y="1142.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">tokens for this tokenizer; others give different numbers</text>
+<rect x="50.0" y="1164.8" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="1190.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Text</text>
+<text x="428.9" y="1190.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Characters</text>
+<text x="611.4" y="1190.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Tokens</text>
+<text x="771.0" y="1190.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Why</text>
+<rect x="50.0" y="1202.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1228.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">An English greeting</text>
+<text x="428.9" y="1228.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">26</text>
+<text x="611.4" y="1228.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">7</text>
+<text x="771.0" y="1228.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Common words are one token</text>
+<path d="M50,1242.84 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1242.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1268.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">The same in Spanish</text>
+<text x="428.9" y="1268.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">25</text>
+<text x="611.4" y="1268.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">14</text>
+<text x="771.0" y="1268.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Words that are rarer in its training text are split</text>
+<path d="M50,1282.84 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1282.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1308.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">The same in Hindi</text>
+<text x="428.9" y="1308.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">20</text>
+<text x="611.4" y="1308.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">22</text>
+<text x="771.0" y="1308.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Each letter is 3 bytes, and the words are rarer</text>
+<path d="M50,1322.84 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1322.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1348.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">One emoji (thumbs up)</text>
+<text x="428.9" y="1348.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">1</text>
+<text x="611.4" y="1348.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">3</text>
+<text x="771.0" y="1348.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">4 bytes, joined into 3 pieces</text>
+<path d="M50,1362.84 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1362.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1388.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Two lines of Python</text>
+<text x="428.9" y="1388.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">32</text>
+<text x="611.4" y="1388.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">13</text>
+<text x="771.0" y="1388.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Symbols and digits are separate</text>
+<path d="M50,1402.84 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="1456.8" font-size="23" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Back to text</text>
+<text x="50.0" y="1490.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">At the end, the same list is used in the other direction: 7042 becomes &quot;·Paris&quot;. No model is needed for this.</text>
+<rect x="50.0" y="1527.8" width="1300.0" height="80.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1560.8" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1560.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">The tokenizer is ordinary code, not a neural network. The model never sees letters. That is why it finds it hard to count the letters in</text>
+<text x="215.0" y="1587.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">&quot;strawberry&quot;.</text>
+<text x="50.0" y="1647.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  02_input_messages_to_text.svg</text>
+<text x="1350.0" y="1647.8" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  04_tokenizer_training.svg</text></svg>

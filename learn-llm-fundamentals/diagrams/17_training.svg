@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1647" viewBox="0 0 1400 1647" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Training: how the model learned</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1647" fill="#fff"/><rect width="1400" height="10" fill="#7e22ce"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#7e22ce" stroke="#7e22ce" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#7e22ce" stroke="#7e22ce" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#7e22ce" stroke="#7e22ce" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#7e22ce" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">17</text>
+<text x="138.0" y="135.0" font-size="39" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Training: how the model learned</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">A new model has random numbers and writes nonsense. Training shows it a huge amount of text and corrects its numbers a tiny bit each</text>
+<text x="50.0" y="223.8" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">time.</text>
+<rect x="50.0" y="273.6" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="259.6" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Text, with the next token</text>
+<text x="70.0" y="348.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">hidden</text>
+<path d="M386.00000000000006,325.03999999999996 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="273.6" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="259.6" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Guess, measure the mistake, correct the</text>
+<text x="456.0" y="348.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">weights</text>
+<path d="M904.0,325.03999999999996 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="273.6" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="259.6" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Slightly better weights</text>
+<text x="50.0" y="426.4" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">One training step</text>
+<rect x="50.0" y="448.4" width="228.0" height="140.8" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="486.4" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">1. Guess</text>
+<text x="68.0" y="514.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The capital of France is</text>
+<text x="68.0" y="540.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">...</text>
+<text x="68.0" y="565.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Paris: 1%</text>
+<path d="M283.0,518.84 H311.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="318.0" y="448.4" width="228.0" height="140.8" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="336.0" y="486.4" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">2. Compare</text>
+<text x="336.0" y="514.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The real text says: Paris</text>
+<path d="M551.0,518.84 H579.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="586.0" y="448.4" width="228.0" height="140.8" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="604.0" y="486.4" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">3. Measure</text>
+<text x="604.0" y="514.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Loss = 4.61</text>
+<text x="604.0" y="540.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">(high = bad guess)</text>
+<path d="M819.0,518.84 H847.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="854.0" y="448.4" width="228.0" height="140.8" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="872.0" y="486.4" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">4. Find the cause</text>
+<text x="872.0" y="514.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">How did each weight</text>
+<text x="872.0" y="540.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">add to the mistake?</text>
+<text x="872.0" y="565.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">(backpropagation)</text>
+<path d="M1087.0,518.84 H1115.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="1122.0" y="448.4" width="228.0" height="140.8" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1140.0" y="486.4" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">5. Correct</text>
+<text x="1140.0" y="514.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Move each weight a</text>
+<text x="1140.0" y="540.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">tiny step</text>
+<path d="M1236.0,593.24 V619.24 H164.0 V599.24" fill="none" stroke="#047857" stroke-width="4" marker-end="url(#a)" />
+<text x="700.0" y="645.2" font-size="18" fill="#047857" text-anchor="middle" xml:space="preserve" font-weight="700">repeat with new text, a huge number of times</text>
+<text x="50.0" y="697.2" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">The loss: how surprised was the model?</text>
+<text x="492.2" y="697.2" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">loss = -ln(probability of the correct token)</text>
+<rect x="50.0" y="719.2" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="745.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Correct token got</text>
+<text x="454.0" y="745.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Loss</text>
+<text x="714.0" y="745.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Meaning</text>
+<rect x="50.0" y="757.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="783.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">100%</text>
+<text x="454.0" y="783.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">0</text>
+<text x="714.0" y="783.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Perfect</text>
+<path d="M50,797.24 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="797.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="823.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">47%</text>
+<text x="454.0" y="823.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">0.76</text>
+<text x="714.0" y="823.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Good. This is the real value for &quot;Paris&quot; after training</text>
+<path d="M50,837.24 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="837.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="863.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">10%</text>
+<text x="454.0" y="863.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">2.30</text>
+<text x="714.0" y="863.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Weak</text>
+<path d="M50,877.24 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="877.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="903.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1%</text>
+<text x="454.0" y="903.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">4.61</text>
+<text x="714.0" y="903.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Bad</text>
+<path d="M50,917.24 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="917.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="943.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">almost 0%</text>
+<text x="454.0" y="943.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">16.72</text>
+<text x="714.0" y="943.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Very surprised. The real value if the text said &quot;banana&quot;</text>
+<path d="M50,957.24 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="1011.2" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Walking down a hill in the fog</text>
+<rect x="50.0" y="1033.2" width="700.0" height="236.0" rx="10" fill="#fff" stroke="#d5dbe3" stroke-width="2" />
+<path d="M80,1063.24 C170,1093.24 230,1248.24 400,1218.24 S590,1243.24 720,1123.24" fill="none" stroke="#94a3b8" stroke-width="4"  />
+<circle cx="111.3" cy="1078.9" r="10" fill="#7e22ce" stroke="none" stroke-width="0"/>
+<circle cx="156.7" cy="1115.6" r="10" fill="#7e22ce" stroke="none" stroke-width="0"/>
+<circle cx="204.3" cy="1158.6" r="10" fill="#7e22ce" stroke="none" stroke-width="0"/>
+<circle cx="259.2" cy="1196.9" r="10" fill="#7e22ce" stroke="none" stroke-width="0"/>
+<text x="140.0" y="1073.2" font-size="18" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">start: high loss</text>
+<text x="300.0" y="1193.2" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">lower loss</text>
+<text x="550.0" y="1103.2" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">height = loss</text>
+<rect x="780.0" y="1033.2" width="570.0" height="236.0" rx="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="2.5" />
+<text x="798.0" y="1071.2" font-size="21" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Gradient descent</text>
+<text x="798.0" y="1099.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">You cannot see the valley, but you can feel which way is down. So</text>
+<text x="798.0" y="1124.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">you take a small step down, and check again.</text>
+<text x="798.0" y="1150.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="798.0" y="1175.9" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The model does this with all its weights at the same time. The size</text>
+<text x="798.0" y="1201.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">of each step is set by the learning rate.</text>
+<text x="50.0" y="1323.2" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">What it learns on the way</text>
+<rect x="50.0" y="1345.2" width="292.0" height="89.6" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="68.0" y="1383.2" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">First</text>
+<text x="68.0" y="1411.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">common words and spelling</text>
+<path d="M347.0,1390.04 H379.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="386.0" y="1345.2" width="292.0" height="89.6" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="404.0" y="1383.2" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Then</text>
+<text x="404.0" y="1411.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">grammar and sentences</text>
+<path d="M683.0,1390.04 H715.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="722.0" y="1345.2" width="292.0" height="89.6" rx="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="2.5" />
+<text x="740.0" y="1383.2" font-size="21" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Then</text>
+<text x="740.0" y="1411.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">facts, styles, code</text>
+<path d="M1019.0,1390.04 H1051.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="1058.0" y="1345.2" width="292.0" height="89.6" rx="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="2.5" />
+<text x="1076.0" y="1383.2" font-size="21" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">With more size and data</text>
+<text x="1076.0" y="1411.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">some reasoning and translation</text>
+<text x="50.0" y="1468.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Roughly in this order. All of it comes from one task: predict the next token.</text>
+<rect x="50.0" y="1503.0" width="1300.0" height="80.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1536.0" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1536.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Training is finished before you use the model. When you chat, no weights change. That is why a model does not know news from</text>
+<text x="215.0" y="1563.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">after its training data ends.</text>
+<text x="50.0" y="1623.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  16_context_window.svg</text>
+<text x="1350.0" y="1623.0" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  18_fine_tuning.svg</text></svg>

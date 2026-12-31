@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1524" viewBox="0 0 1400 1524" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>How the model gets your input</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1524" fill="#fff"/><rect width="1400" height="10" fill="#4338ca"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#4338ca" stroke="#4338ca" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#4338ca" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">2</text>
+<text x="138.0" y="135.0" font-size="39" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">How the model gets your input</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">You see a chat with messages. The model never sees that. It gets one long piece of text, with special markers that show who is speaking.</text>
+<rect x="50.0" y="243.8" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="229.8" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A list of messages, each with a</text>
+<text x="70.0" y="318.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">role</text>
+<path d="M386.00000000000006,295.21999999999997 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="243.8" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="229.8" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A chat template joins them and adds</text>
+<text x="456.0" y="318.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">markers</text>
+<path d="M904.0,295.21999999999997 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="243.8" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="229.8" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">One long text, ending where the</text>
+<text x="974.0" y="318.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">model must continue</text>
+<text x="50.0" y="396.6" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">The same chat, before and after</text>
+<text x="410.1" y="396.6" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real template of the example model</text>
+<rect x="50.0" y="418.6" width="560.0" height="316.0" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="70.0" y="452.6" font-size="20" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">What your app sends</text>
+<rect x="70.0" y="472.6" width="520.0" height="50.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="86.0" y="503.6" font-size="18" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">system</text>
+<text x="200.0" y="503.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Answer briefly.</text>
+<rect x="70.0" y="534.6" width="520.0" height="50.0" rx="8" fill="#fff" stroke="#4338ca" stroke-width="2" />
+<text x="86.0" y="565.6" font-size="18" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">user</text>
+<text x="200.0" y="565.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">My name is Sam.</text>
+<rect x="70.0" y="596.6" width="520.0" height="50.0" rx="8" fill="#fff" stroke="#047857" stroke-width="2" />
+<text x="86.0" y="627.6" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">assistant</text>
+<text x="200.0" y="627.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Nice to meet you, Sam.</text>
+<rect x="70.0" y="658.6" width="520.0" height="50.0" rx="8" fill="#fff" stroke="#4338ca" stroke-width="2" />
+<text x="86.0" y="689.6" font-size="18" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">user</text>
+<text x="200.0" y="689.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">What is my name?</text>
+<path d="M618,576.62 H682" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="692.0" y="418.6" width="658.0" height="316.0" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="712.0" y="452.6" font-size="20" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">What the model receives (46 tokens)</text>
+<text x="712.0" y="484.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">&lt;|im_start|&gt;system</text>
+<text x="712.0" y="511.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Answer briefly.&lt;|im_end|&gt;</text>
+<text x="712.0" y="538.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">&lt;|im_start|&gt;user</text>
+<text x="712.0" y="565.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">My name is Sam.&lt;|im_end|&gt;</text>
+<text x="712.0" y="592.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">&lt;|im_start|&gt;assistant</text>
+<text x="712.0" y="619.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">Nice to meet you, Sam.&lt;|im_end|&gt;</text>
+<text x="712.0" y="646.6" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">&lt;|im_start|&gt;user</text>
+<text x="712.0" y="673.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-family="Consolas,Menlo,monospace">What is my name?&lt;|im_end|&gt;</text>
+<text x="712.0" y="700.6" font-size="18" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">&lt;|im_start|&gt;assistant</text>
+<text x="970.0" y="700.6" font-size="17" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">the model writes from here</text>
+<text x="50.0" y="788.6" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">The markers</text>
+<rect x="50.0" y="810.6" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="836.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Marker</text>
+<text x="446.4" y="836.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Meaning</text>
+<rect x="50.0" y="848.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="874.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">&lt;|im_start|&gt;</text>
+<text x="446.4" y="874.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">A new message begins. The role comes next</text>
+<path d="M50,888.62 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="888.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="914.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">&lt;|im_end|&gt;</text>
+<text x="446.4" y="914.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The message is finished. When the model writes this, it stops</text>
+<path d="M50,928.62 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="982.6" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">The roles</text>
+<rect x="50.0" y="1004.6" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="1030.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Role</text>
+<text x="324.0" y="1030.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Who writes it</text>
+<text x="740.0" y="1030.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Used for</text>
+<rect x="50.0" y="1042.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1068.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">system</text>
+<text x="324.0" y="1068.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The developer</text>
+<text x="740.0" y="1068.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Rules: style, language, what is allowed</text>
+<path d="M50,1082.62 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1082.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1108.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">user</text>
+<text x="324.0" y="1108.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The person</text>
+<text x="740.0" y="1108.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Questions and tasks. Documents are often added here too</text>
+<path d="M50,1122.62 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1122.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1148.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">assistant</text>
+<text x="324.0" y="1148.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The model</text>
+<text x="740.0" y="1148.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Its earlier answers, sent back so it knows what it said</text>
+<path d="M50,1162.62 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="1216.6" font-size="23" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">What happens if you do not send the history?</text>
+<text x="559.1" y="1216.6" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real answers of the example model</text>
+<rect x="50.0" y="1238.6" width="635.0" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="68.0" y="1276.6" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">With the history</text>
+<text x="68.0" y="1304.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">&quot;My name is Sam.&quot;</text>
+<text x="68.0" y="1330.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The name is right. (This tiny model mixes up who is speaking.)</text>
+<rect x="715.0" y="1238.6" width="635.0" height="115.2" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="733.0" y="1276.6" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Only the last question</text>
+<text x="733.0" y="1304.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">&quot;My name is Emily Wilson.&quot;</text>
+<text x="733.0" y="1330.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">It cannot know the name, so it invents one.</text>
+<rect x="50.0" y="1379.8" width="1300.0" height="80.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1412.8" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1412.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Every model family has its own markers. Libraries add the right ones for you. Because everything becomes one text, a document can</text>
+<text x="215.0" y="1439.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">also contain hidden instructions.</text>
+<text x="50.0" y="1499.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  01_what_is_an_llm.svg</text>
+<text x="1350.0" y="1499.8" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  03_tokenizer.svg</text></svg>

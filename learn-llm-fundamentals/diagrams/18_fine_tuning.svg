@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1691" viewBox="0 0 1400 1691" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Fine-tuning: from text to assistant</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1691" fill="#fff"/><rect width="1400" height="10" fill="#7e22ce"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#7e22ce" stroke="#7e22ce" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#7e22ce" stroke="#7e22ce" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#7e22ce" stroke="#7e22ce" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#7e22ce" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">18</text>
+<text x="138.0" y="135.0" font-size="39" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Fine-tuning: from text to assistant</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">After pre-training, a model can only continue text. Two more training phases turn it into a helpful assistant.</text>
+<rect x="50.0" y="243.8" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="229.8" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A base model that continues</text>
+<text x="70.0" y="318.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">text</text>
+<path d="M386.00000000000006,295.21999999999997 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="243.8" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="229.8" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Train with good examples, then with</text>
+<text x="456.0" y="318.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">preferences</text>
+<path d="M904.0,295.21999999999997 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="243.8" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="229.8" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">An assistant that answers</text>
+<text x="50.0" y="396.6" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Three phases</text>
+<rect x="50.0" y="418.6" width="396.0" height="140.8" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="456.6" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">1. Pre-training</text>
+<text x="68.0" y="484.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Data: huge amounts of text</text>
+<text x="68.0" y="510.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Learns: language and facts</text>
+<text x="68.0" y="535.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Usually by far the most work</text>
+<path d="M451.0,489.02 H495.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="502.0" y="418.6" width="396.0" height="140.8" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="520.0" y="456.6" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">2. Fine-tuning (SFT)</text>
+<text x="520.0" y="484.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Data: questions with good answers</text>
+<text x="520.0" y="510.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Learns: to answer, and when to stop</text>
+<path d="M903.0,489.02 H947.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="954.0" y="418.6" width="396.0" height="140.8" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="972.0" y="456.6" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">3. Preference tuning</text>
+<text x="972.0" y="484.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Data: which of two answers is better?</text>
+<text x="972.0" y="510.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Learns: to be helpful, clear and safe</text>
+<text x="50.0" y="615.4" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">The same question after each phase</text>
+<text x="452.9" y="615.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">illustration, not real output</text>
+<rect x="50.0" y="637.4" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="663.4" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">After</text>
+<text x="389.0" y="663.4" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">What is the capital of France?</text>
+<rect x="50.0" y="675.4" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="701.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Pre-training</text>
+<text x="389.0" y="701.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">What is the capital of Spain? What is the capital of Italy?  (it continues a list of questions)</text>
+<path d="M50,715.4200000000001 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="715.4" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="741.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Fine-tuning</text>
+<text x="389.0" y="741.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Paris.</text>
+<path d="M50,755.4200000000001 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="755.4" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="781.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Preference tuning</text>
+<text x="389.0" y="781.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The capital of France is Paris.</text>
+<path d="M50,795.4200000000001 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="849.4" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">What the training data looks like</text>
+<rect x="50.0" y="871.4" width="635.0" height="166.4" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="68.0" y="909.4" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Fine-tuning: one good example</text>
+<text x="68.0" y="937.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Question: What is the capital of France?</text>
+<text x="68.0" y="963.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Answer: The capital of France is Paris.</text>
+<text x="68.0" y="988.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="68.0" y="1014.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The model learns to write this answer, token by token.</text>
+<rect x="715.0" y="871.4" width="635.0" height="166.4" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="733.0" y="909.4" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Preference tuning: a comparison</text>
+<text x="733.0" y="937.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Better: The capital of France is Paris.</text>
+<text x="733.0" y="963.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Worse: Everyone knows that. Look it up.</text>
+<text x="733.0" y="988.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="733.0" y="1014.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The model learns to make the better one more likely.</text>
+<text x="50.0" y="1069.8" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Common methods for phase 3 are RLHF (with a second model that gives points) and DPO (directly from the comparisons).</text>
+<text x="50.0" y="1133.4" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">Should you fine-tune a model yourself?</text>
+<rect x="50.0" y="1155.4" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="1181.4" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">You want</text>
+<text x="471.8" y="1181.4" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Try first</text>
+<text x="981.6" y="1181.4" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Fine-tune?</text>
+<rect x="50.0" y="1193.4" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1219.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">It should know my documents</text>
+<text x="471.8" y="1219.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Put them in the context (RAG)</text>
+<text x="981.6" y="1219.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Usually no</text>
+<path d="M50,1233.38 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1233.4" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">It should follow my format</text>
+<text x="471.8" y="1259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Clear rules and a few examples</text>
+<text x="981.6" y="1259.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Only if that is not enough</text>
+<path d="M50,1273.38 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1273.4" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1299.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A special style, thousands of times a day</text>
+<text x="471.8" y="1299.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Examples in the prompt</text>
+<text x="981.6" y="1299.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Often yes</text>
+<path d="M50,1313.38 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1313.4" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1339.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A small, cheap model for one task</text>
+<text x="471.8" y="1339.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">A larger model with a good prompt</text>
+<text x="981.6" y="1339.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Often yes</text>
+<path d="M50,1353.38 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="1407.4" font-size="23" fill="#7e22ce" text-anchor="start" xml:space="preserve" font-weight="700">LoRA: a cheaper way to fine-tune</text>
+<rect x="50.0" y="1429.4" width="560.0" height="92.0" rx="10" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="330.0" y="1469.4" font-size="21" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Original weights</text>
+<text x="330.0" y="1497.4" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve">stay as they are</text>
+<text x="642.0" y="1485.4" font-size="34" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">+</text>
+<rect x="674.0" y="1429.4" width="150.0" height="92.0" rx="10" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="749.0" y="1469.4" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Small</text>
+<text x="749.0" y="1495.4" font-size="20" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">addition</text>
+<text x="854.0" y="1455.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Only the small addition is trained, often around 1% of</text>
+<text x="854.0" y="1482.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">the size or less. It needs much less memory and can be</text>
+<text x="854.0" y="1509.3" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">removed again.</text>
+<rect x="50.0" y="1547.4" width="1300.0" height="80.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1580.4" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1580.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Fine-tuning is good for changing HOW a model answers. To change WHAT it knows, giving it the facts in the context is usually easier</text>
+<text x="215.0" y="1607.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">and safer.</text>
+<text x="50.0" y="1667.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  17_training.svg</text>
+<text x="1350.0" y="1667.4" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  19_model_size.svg</text></svg>

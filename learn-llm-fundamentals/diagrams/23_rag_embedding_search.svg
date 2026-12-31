@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1927" viewBox="0 0 1400 1927" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>RAG: answers from your own documents</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1927" fill="#fff"/><rect width="1400" height="10" fill="#047857"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#047857" stroke="#047857" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#047857" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">23</text>
+<text x="138.0" y="135.0" font-size="39" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">RAG: answers from your own documents</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">RAG means Retrieval-Augmented Generation: first find the right pieces of text, then let the model answer with them. The model itself is not</text>
+<text x="50.0" y="223.8" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">changed.</text>
+<rect x="50.0" y="273.6" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="259.6" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A question + your documents</text>
+<path d="M386.00000000000006,325.03999999999996 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="273.6" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="259.6" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Find the best pieces by meaning and put</text>
+<text x="456.0" y="348.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">them in the prompt</text>
+<path d="M904.0,325.03999999999996 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="273.6" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="259.6" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">An answer from your documents,</text>
+<text x="974.0" y="348.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">with the source</text>
+<text x="50.0" y="426.4" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Before: prepare the documents</text>
+<text x="402.5" y="426.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">once, and again when they change</text>
+<rect x="50.0" y="448.4" width="287.5" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="68.0" y="486.4" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Documents</text>
+<text x="68.0" y="514.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">files, pages, tickets</text>
+<path d="M342.5,506.04 H380.5" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="387.5" y="448.4" width="287.5" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="405.5" y="486.4" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Chunks</text>
+<text x="405.5" y="514.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">cut into small pieces</text>
+<path d="M680.0,506.04 H718.0" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="725.0" y="448.4" width="287.5" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="743.0" y="486.4" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Embedding model</text>
+<text x="743.0" y="514.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">makes one vector for each</text>
+<text x="743.0" y="540.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">piece</text>
+<path d="M1017.5,506.04 H1055.5" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="1062.5" y="448.4" width="287.5" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="1080.5" y="486.4" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Vector database</text>
+<text x="1080.5" y="514.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">saves vector + text + source</text>
+<text x="50.0" y="619.6" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Then: answer a question</text>
+<text x="328.7" y="619.6" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">every time</text>
+<rect x="50.0" y="641.6" width="224.8" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="679.6" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Question</text>
+<text x="68.0" y="707.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">becomes a vector too</text>
+<path d="M279.8,699.24 H311.8" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="318.8" y="641.6" width="224.8" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="336.8" y="679.6" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Search</text>
+<text x="336.8" y="707.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">find the nearest vectors</text>
+<path d="M548.6,699.24 H580.6" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="587.6" y="641.6" width="224.8" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="605.6" y="679.6" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Prompt</text>
+<text x="605.6" y="707.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">question + best pieces</text>
+<path d="M817.4000000000001,699.24 H849.4000000000001" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="856.4" y="641.6" width="224.8" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="874.4" y="679.6" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">LLM</text>
+<text x="874.4" y="707.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">reads them and</text>
+<text x="874.4" y="733.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">answers</text>
+<path d="M1086.2,699.24 H1118.2" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="1125.2" y="641.6" width="224.8" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="1143.2" y="679.6" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Answer</text>
+<text x="1143.2" y="707.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">with sources</text>
+<text x="50.0" y="812.8" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Find by meaning: a real search</text>
+<text x="394.4" y="812.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">all-MiniLM-L6-v2 from Hugging Face; 1 = same meaning</text>
+<rect x="50.0" y="834.8" width="1300.0" height="50.0" rx="10" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="867.8" font-size="20" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Question:  Can I get my money back?</text>
+<text x="640.0" y="923.8" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">Customers can ask for a refund within 30 days of delivery.</text>
+<rect x="656.0" y="898.8" width="550.0" height="34.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1218.0" y="923.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.44</text>
+<text x="640.0" y="965.8" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">The refund is paid to the original card and takes 5 working days.</text>
+<rect x="656.0" y="940.8" width="487.5" height="34.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1155.5" y="965.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.39</text>
+<text x="640.0" y="1007.8" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">To delete your account, email help@shop.test.</text>
+<rect x="656.0" y="982.8" width="237.5" height="34.0" rx="5" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="905.5" y="1007.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.19</text>
+<text x="640.0" y="1049.8" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">An account is locked for 15 minutes after 5 wrong passwords.</text>
+<rect x="656.0" y="1024.8" width="237.5" height="34.0" rx="5" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="905.5" y="1049.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.19</text>
+<text x="640.0" y="1091.8" font-size="18" fill="#1f2937" text-anchor="end" xml:space="preserve">Express shipping takes 1 day and costs 12 euros.</text>
+<rect x="656.0" y="1066.8" width="3.0" height="34.0" rx="5" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="671.0" y="1091.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">-0.01</text>
+<text x="50.0" y="1126.8" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">The question does not contain the word &quot;refund&quot;, but the right pieces still win. A simple word search would miss them.</text>
+<text x="50.0" y="1191.8" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">More questions</text>
+<text x="234.6" y="1191.8" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">same five pieces, best result</text>
+<rect x="50.0" y="1213.8" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="1239.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Question</text>
+<text x="466.4" y="1239.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Best piece</text>
+<text x="1209.2" y="1239.8" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Score</text>
+<rect x="50.0" y="1251.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1277.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">How much is fast delivery?</text>
+<text x="466.4" y="1277.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Express shipping takes 1 day and costs 12 euros.</text>
+<text x="1209.2" y="1277.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">0.49</text>
+<path d="M50,1291.82 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1291.8" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1317.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Why can&#x27;t I log in?</text>
+<text x="466.4" y="1317.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">An account is locked for 15 minutes after 5 wrong passwords.</text>
+<text x="1209.2" y="1317.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">0.35</text>
+<path d="M50,1331.82 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="1385.8" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Two different kinds of vectors</text>
+<rect x="50.0" y="1407.8" width="635.0" height="115.2" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5" />
+<text x="68.0" y="1445.8" font-size="21" fill="#4338ca" text-anchor="start" xml:space="preserve" font-weight="700">Inside the LLM (picture 5)</text>
+<text x="68.0" y="1473.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">One vector for each TOKEN. Used to predict the next token.</text>
+<text x="68.0" y="1499.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">In SmolLM2-135M: 576 numbers.</text>
+<rect x="715.0" y="1407.8" width="635.0" height="115.2" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" />
+<text x="733.0" y="1445.8" font-size="21" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Embedding model (this page)</text>
+<text x="733.0" y="1473.8" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">One vector for a whole TEXT. Used to compare meanings.</text>
+<text x="733.0" y="1499.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">In all-MiniLM-L6-v2: 384 numbers.</text>
+<text x="50.0" y="1577.0" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">If the answer is wrong</text>
+<rect x="50.0" y="1599.0" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="1625.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Check</text>
+<text x="539.6" y="1625.0" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">If not, try this</text>
+<rect x="50.0" y="1637.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1663.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Was the right piece found?</text>
+<text x="539.6" y="1663.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Other chunk sizes, more results, or word search and vectors together</text>
+<path d="M50,1677.02 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1677.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1703.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Was it in the prompt?</text>
+<text x="539.6" y="1703.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Look at the exact text that was sent</text>
+<path d="M50,1717.02 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1717.0" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1743.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Did the model use it?</text>
+<text x="539.6" y="1743.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Clearer rules: &quot;answer only from this text, or say you do not know&quot;</text>
+<path d="M50,1757.02 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1783.0" width="1300.0" height="80.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1816.0" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1816.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">RAG gives the model facts for one question. It learns nothing permanently. A low score can still be the best one found, so allow the</text>
+<text x="215.0" y="1843.0" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">answer &quot;I do not know&quot;.</text>
+<text x="50.0" y="1903.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  22_tool_calling.svg</text>
+<text x="1350.0" y="1903.0" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  24_images_and_audio.svg</text></svg>

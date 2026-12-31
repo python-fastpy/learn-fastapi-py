@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1658" viewBox="0 0 1400 1658" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Picking a token: temperature, top_k, top_p</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1658" fill="#fff"/><rect width="1400" height="10" fill="#047857"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#047857" stroke="#047857" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#047857" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">13</text>
+<text x="138.0" y="135.0" font-size="39" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Picking a token: temperature, top_k, top_p</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">The model gives scores. Ordinary code then chooses one token. With a few settings, you decide how careful or how free this choice is.</text>
+<rect x="50.0" y="243.8" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="229.8" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">49,152 scores</text>
+<path d="M386.00000000000006,295.21999999999997 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="243.8" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="229.8" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Temperature, then softmax, then remove</text>
+<text x="456.0" y="318.2" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">unlikely tokens, then pick</text>
+<path d="M904.0,295.21999999999997 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="243.8" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="229.8" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="249.8" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="289.8" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">One token</text>
+<text x="50.0" y="396.6" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Temperature: how brave is the choice?</text>
+<text x="482.0" y="396.6" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">the scores are divided by this number before softmax; 0 means: take the best</text>
+<text x="94.0" y="443.6" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700">0</text>
+<rect x="114.0" y="418.6" width="900.0" height="36.0" rx="0" fill="#6ee7b7" stroke="#fff" stroke-width="2" />
+<text x="564.0" y="442.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Paris 100%</text>
+<text x="1034.0" y="443.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">always the best token</text>
+<text x="94.0" y="487.6" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700">0.2</text>
+<rect x="114.0" y="462.6" width="850.5" height="36.0" rx="0" fill="#6ee7b7" stroke="#fff" stroke-width="2" />
+<text x="539.2" y="486.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Paris 94.5%</text>
+<rect x="964.5" y="462.6" width="49.5" height="36.0" rx="0" fill="#a5b4fc" stroke="#fff" stroke-width="2" />
+<text x="1034.0" y="487.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">nearly always the same</text>
+<text x="94.0" y="531.6" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700">0.7</text>
+<rect x="114.0" y="506.6" width="572.4" height="36.0" rx="0" fill="#6ee7b7" stroke="#fff" stroke-width="2" />
+<text x="400.2" y="530.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Paris 63.6%</text>
+<rect x="686.4" y="506.6" width="253.8" height="36.0" rx="0" fill="#a5b4fc" stroke="#fff" stroke-width="2" />
+<text x="813.3" y="530.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">the 28.2%</text>
+<rect x="940.2" y="506.6" width="73.8" height="36.0" rx="0" fill="#cbd5e1" stroke="#fff" stroke-width="2" />
+<text x="1034.0" y="531.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">some variety</text>
+<text x="94.0" y="575.6" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700">1.0</text>
+<rect x="114.0" y="550.6" width="422.1" height="36.0" rx="0" fill="#6ee7b7" stroke="#fff" stroke-width="2" />
+<text x="325.0" y="574.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">Paris 46.9%</text>
+<rect x="536.1" y="550.6" width="239.4" height="36.0" rx="0" fill="#a5b4fc" stroke="#fff" stroke-width="2" />
+<text x="655.8" y="574.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">the 26.6%</text>
+<rect x="775.5" y="550.6" width="238.5" height="36.0" rx="0" fill="#cbd5e1" stroke="#fff" stroke-width="2" />
+<text x="894.7" y="574.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">others 26.5%</text>
+<text x="1034.0" y="575.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">the model&#x27;s own chances</text>
+<text x="94.0" y="619.6" font-size="20" fill="#1f2937" text-anchor="end" xml:space="preserve" font-weight="700">2.0</text>
+<rect x="114.0" y="594.6" width="37.8" height="36.0" rx="0" fill="#6ee7b7" stroke="#fff" stroke-width="2" />
+<rect x="151.8" y="594.6" width="27.9" height="36.0" rx="0" fill="#a5b4fc" stroke="#fff" stroke-width="2" />
+<rect x="179.7" y="594.6" width="834.3" height="36.0" rx="0" fill="#cbd5e1" stroke="#fff" stroke-width="2" />
+<text x="596.9" y="618.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">others 92.7%</text>
+<text x="1034.0" y="619.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">close to random</text>
+<text x="50.0" y="682.6" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">See the difference</text>
+<text x="261.5" y="682.6" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real answers for:  The best thing about summer is ...</text>
+<rect x="50.0" y="704.6" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="730.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Temperature</text>
+<text x="280.7" y="730.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Three tries</text>
+<rect x="50.0" y="742.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="768.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0</text>
+<text x="280.7" y="768.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">... the time to relax and unwind. It&#x27;s   (the same text all three times)</text>
+<path d="M50,782.62 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="782.6" width="1300.0" height="90.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="808.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">0.7</text>
+<text x="280.7" y="808.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">... the weather! It&#x27;s like a summer vacation,</text>
+<text x="280.7" y="833.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">... the many opportunities for outdoor adventures. You can go</text>
+<text x="280.7" y="858.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">... the flexibility it offers. You can spend more time</text>
+<path d="M50,872.62 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="872.6" width="1300.0" height="90.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="898.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">1.5</text>
+<text x="280.7" y="898.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">... the wonderful nutrition information, men need xAsk Olive</text>
+<text x="280.7" y="923.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">... the laid-back vibes that creep people</text>
+<text x="280.7" y="948.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">... probably flexibility**. ruins structure!</text>
+<path d="M50,962.62 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="1016.6" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">top_k and top_p: remove the unlikely tokens first</text>
+<text x="596.8" y="1016.6" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">for:  The capital of France is</text>
+<rect x="60.0" y="1066.1" width="86.0" height="98.5" rx="4" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="103.0" y="1058.1" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">46.9%</text>
+<text x="103.0" y="1186.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">Paris</text>
+<text x="103.0" y="1210.6" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">sum 47%</text>
+<rect x="172.0" y="1108.8" width="86.0" height="55.9" rx="4" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="215.0" y="1100.8" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">26.6%</text>
+<text x="215.0" y="1186.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">the</text>
+<text x="215.0" y="1210.6" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">sum 74%</text>
+<rect x="284.0" y="1147.2" width="86.0" height="17.4" rx="4" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="327.0" y="1139.2" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">8.3%</text>
+<text x="327.0" y="1186.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">located</text>
+<text x="327.0" y="1210.6" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">sum 82%</text>
+<rect x="396.0" y="1160.8" width="86.0" height="3.8" rx="4" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="439.0" y="1152.8" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">1.8%</text>
+<text x="439.0" y="1186.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">called</text>
+<text x="439.0" y="1210.6" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">sum 84%</text>
+<rect x="508.0" y="1161.5" width="86.0" height="3.2" rx="4" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="551.0" y="1153.5" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">1.5%</text>
+<text x="551.0" y="1186.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">Le</text>
+<text x="551.0" y="1210.6" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">sum 85%</text>
+<rect x="620.0" y="1162.9" width="86.0" height="1.7" rx="4" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="663.0" y="1154.9" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">0.8%</text>
+<text x="663.0" y="1186.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">a</text>
+<text x="663.0" y="1210.6" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">sum 86%</text>
+<rect x="732.0" y="1163.4" width="86.0" height="1.3" rx="4" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="775.0" y="1155.4" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">0.6%</text>
+<text x="775.0" y="1186.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">known</text>
+<text x="775.0" y="1210.6" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">sum 86%</text>
+<rect x="844.0" y="1163.4" width="86.0" height="1.3" rx="4" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="887.0" y="1155.4" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">0.6%</text>
+<text x="887.0" y="1186.6" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-family="Consolas,Menlo,monospace">La</text>
+<text x="887.0" y="1210.6" font-size="15" fill="#566071" text-anchor="middle" xml:space="preserve">sum 87%</text>
+<rect x="980.0" y="1046.6" width="370.0" height="140.8" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="998.0" y="1084.6" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">What is kept here?</text>
+<text x="998.0" y="1112.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">top_k = 3: the best 3</text>
+<text x="998.0" y="1138.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">top_p = 0.5: 2 (sum over 50%)</text>
+<text x="998.0" y="1163.7" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">top_p = 0.9: 16 tokens</text>
+<text x="50.0" y="1242.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">top_k always keeps the same number. top_p adapts: few tokens when the model is sure, many when it is not.</text>
+<text x="50.0" y="1307.6" font-size="23" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">What to choose</text>
+<rect x="50.0" y="1329.6" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="1355.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Task</text>
+<text x="480.0" y="1355.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Temperature</text>
+<text x="740.0" y="1355.6" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Why</text>
+<rect x="50.0" y="1367.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1393.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Data extraction, code, facts</text>
+<text x="480.0" y="1393.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">0 to 0.3</text>
+<text x="740.0" y="1393.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">You want the most likely answer</text>
+<path d="M50,1407.6 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1407.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1433.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Normal chat</text>
+<text x="480.0" y="1433.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">about 0.7</text>
+<text x="740.0" y="1433.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Natural, but still sensible</text>
+<path d="M50,1447.6 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1447.6" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1473.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Ideas and stories</text>
+<text x="480.0" y="1473.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">about 1.0</text>
+<text x="740.0" y="1473.6" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">More variety</text>
+<path d="M50,1487.6 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="1513.6" width="1300.0" height="80.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1546.6" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1546.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">These settings change variety, not knowledge. Change only one of them at a time. Some newer models do not let you set them at</text>
+<text x="215.0" y="1573.6" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">all.</text>
+<text x="50.0" y="1633.6" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  12_softmax.svg</text>
+<text x="1350.0" y="1633.6" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  14_generation_loop.svg</text></svg>

@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1816" viewBox="0 0 1400 1816" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Mixture of experts: use only a part</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1816" fill="#fff"/><rect width="1400" height="10" fill="#c2410c"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#c2410c" stroke="#c2410c" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#c2410c" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">25</text>
+<text x="138.0" y="135.0" font-size="39" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Mixture of experts: use only a part</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">A bigger model knows more, but it is slower. Mixture of experts (MoE) is a trick: build a very large model, but use only a small part of it for</text>
+<text x="50.0" y="223.8" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">each token.</text>
+<rect x="50.0" y="273.6" width="330.0" height="74.4" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="259.6" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">The vector of one token</text>
+<path d="M386.00000000000006,310.84 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="273.6" width="462.0" height="74.4" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="259.6" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">A router chooses the 2 best of 8 experts</text>
+<path d="M904.0,310.84 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="273.6" width="396.0" height="74.4" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="259.6" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">New information, for much less work</text>
+<text x="50.0" y="398.0" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Only the feed-forward part changes</text>
+<text x="453.6" y="398.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">attention stays the same (see pictures 7 to 10)</text>
+<rect x="50.0" y="420.0" width="400.0" height="330.0" rx="12" fill="#fff" stroke="#d5dbe3" stroke-width="2" />
+<text x="250.0" y="456.0" font-size="21" fill="#475569" text-anchor="middle" xml:space="preserve" font-weight="700">Normal layer</text>
+<rect x="170.0" y="478.0" width="160.0" height="44.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="250.0" y="507.0" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">token</text>
+<path d="M250,526.04 V556.04" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="100.0" y="566.0" width="300.0" height="84.0" rx="10" fill="#fdba74" stroke="#c2410c" stroke-width="2" />
+<text x="250.0" y="602.0" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">one feed-forward part</text>
+<text x="250.0" y="628.0" font-size="17" fill="#1f2937" text-anchor="middle" xml:space="preserve">always used completely</text>
+<path d="M250,654.04 V684.04" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<text x="250.0" y="716.0" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">result</text>
+<rect x="480.0" y="420.0" width="870.0" height="330.0" rx="12" fill="#fff" stroke="#d5dbe3" stroke-width="2" />
+<text x="915.0" y="456.0" font-size="21" fill="#c2410c" text-anchor="middle" xml:space="preserve" font-weight="700">MoE layer</text>
+<rect x="540.0" y="478.0" width="160.0" height="44.0" rx="8" fill="#fff" stroke="#475569" stroke-width="2" />
+<text x="620.0" y="507.0" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">token</text>
+<path d="M706,500.03999999999996 H814" fill="none" stroke="#1f2937" stroke-width="3.5" marker-end="url(#a)" />
+<rect x="825.0" y="474.0" width="180.0" height="52.0" rx="10" fill="#faf5ff" stroke="#7e22ce" stroke-width="2.5" />
+<text x="915.0" y="507.0" font-size="20" fill="#7e22ce" text-anchor="middle" xml:space="preserve" font-weight="700">Router</text>
+<text x="1025.0" y="496.0" font-size="16" fill="#566071" text-anchor="start" xml:space="preserve">a small learned part</text>
+<text x="1025.0" y="517.0" font-size="16" fill="#566071" text-anchor="start" xml:space="preserve">that gives each expert a score</text>
+<path d="M915,528.04 L551,568.04" fill="none" stroke="#d5dbe3" stroke-width="1.5"  />
+<rect x="504.0" y="578.0" width="94.0" height="64.0" rx="10" fill="#eef1f5" stroke="#cbd5e1" stroke-width="1.5" />
+<text x="551.0" y="606.0" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">expert</text>
+<text x="551.0" y="628.0" font-size="18" fill="#566071" text-anchor="middle" xml:space="preserve">1</text>
+<path d="M915,528.04 L655,568.04" fill="none" stroke="#d5dbe3" stroke-width="1.5"  />
+<rect x="608.0" y="578.0" width="94.0" height="64.0" rx="10" fill="#eef1f5" stroke="#cbd5e1" stroke-width="1.5" />
+<text x="655.0" y="606.0" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">expert</text>
+<text x="655.0" y="628.0" font-size="18" fill="#566071" text-anchor="middle" xml:space="preserve">2</text>
+<path d="M915,528.04 L759,568.04" fill="none" stroke="#c2410c" stroke-width="4" marker-end="url(#a)" />
+<rect x="712.0" y="578.0" width="94.0" height="64.0" rx="10" fill="#fdba74" stroke="#c2410c" stroke-width="3" />
+<text x="759.0" y="606.0" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">expert</text>
+<text x="759.0" y="628.0" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">3</text>
+<path d="M759,646.04 L879.0,686.04" fill="none" stroke="#c2410c" stroke-width="4" marker-end="url(#a)" />
+<path d="M915,528.04 L863,568.04" fill="none" stroke="#d5dbe3" stroke-width="1.5"  />
+<rect x="816.0" y="578.0" width="94.0" height="64.0" rx="10" fill="#eef1f5" stroke="#cbd5e1" stroke-width="1.5" />
+<text x="863.0" y="606.0" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">expert</text>
+<text x="863.0" y="628.0" font-size="18" fill="#566071" text-anchor="middle" xml:space="preserve">4</text>
+<path d="M915,528.04 L967,568.04" fill="none" stroke="#d5dbe3" stroke-width="1.5"  />
+<rect x="920.0" y="578.0" width="94.0" height="64.0" rx="10" fill="#eef1f5" stroke="#cbd5e1" stroke-width="1.5" />
+<text x="967.0" y="606.0" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">expert</text>
+<text x="967.0" y="628.0" font-size="18" fill="#566071" text-anchor="middle" xml:space="preserve">5</text>
+<path d="M915,528.04 L1071,568.04" fill="none" stroke="#c2410c" stroke-width="4" marker-end="url(#a)" />
+<rect x="1024.0" y="578.0" width="94.0" height="64.0" rx="10" fill="#fdba74" stroke="#c2410c" stroke-width="3" />
+<text x="1071.0" y="606.0" font-size="16" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">expert</text>
+<text x="1071.0" y="628.0" font-size="18" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">6</text>
+<path d="M1071,646.04 L951.0,686.04" fill="none" stroke="#c2410c" stroke-width="4" marker-end="url(#a)" />
+<path d="M915,528.04 L1175,568.04" fill="none" stroke="#d5dbe3" stroke-width="1.5"  />
+<rect x="1128.0" y="578.0" width="94.0" height="64.0" rx="10" fill="#eef1f5" stroke="#cbd5e1" stroke-width="1.5" />
+<text x="1175.0" y="606.0" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">expert</text>
+<text x="1175.0" y="628.0" font-size="18" fill="#566071" text-anchor="middle" xml:space="preserve">7</text>
+<path d="M915,528.04 L1279,568.04" fill="none" stroke="#d5dbe3" stroke-width="1.5"  />
+<rect x="1232.0" y="578.0" width="94.0" height="64.0" rx="10" fill="#eef1f5" stroke="#cbd5e1" stroke-width="1.5" />
+<text x="1279.0" y="606.0" font-size="16" fill="#566071" text-anchor="middle" xml:space="preserve">expert</text>
+<text x="1279.0" y="628.0" font-size="18" fill="#566071" text-anchor="middle" xml:space="preserve">8</text>
+<text x="915.0" y="716.0" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700">result = 70% of expert 3 + 30% of expert 6</text>
+<text x="50.0" y="782.0" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">The two percentages are examples. The router decides again for every token and in every layer.</text>
+<text x="50.0" y="844.2" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">How the router chooses</text>
+<text x="324.1" y="844.2" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">TOY numbers for one token</text>
+<rect x="50.0" y="866.2" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="892.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Expert</text>
+<text x="239.7" y="892.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">1</text>
+<text x="380.2" y="892.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">2</text>
+<text x="520.8" y="892.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">3</text>
+<text x="661.3" y="892.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">4</text>
+<text x="801.8" y="892.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">5</text>
+<text x="942.4" y="892.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">6</text>
+<text x="1082.9" y="892.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">7</text>
+<text x="1223.5" y="892.2" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">8</text>
+<rect x="50.0" y="904.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="930.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Score</text>
+<text x="239.7" y="930.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">0.2</text>
+<text x="380.2" y="930.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">-1.0</text>
+<text x="520.8" y="930.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">2.1</text>
+<text x="661.3" y="930.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">0.4</text>
+<text x="801.8" y="930.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">-0.3</text>
+<text x="942.4" y="930.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">1.25</text>
+<text x="1082.9" y="930.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">0.0</text>
+<text x="1223.5" y="930.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">-0.8</text>
+<path d="M50,944.18 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="944.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="970.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Chosen?</text>
+<text x="239.7" y="970.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="380.2" y="970.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="520.8" y="970.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">yes</text>
+<text x="661.3" y="970.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="801.8" y="970.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="942.4" y="970.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">yes</text>
+<text x="1082.9" y="970.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="1223.5" y="970.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<path d="M50,984.18 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="984.2" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="1010.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Weight</text>
+<text x="239.7" y="1010.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="380.2" y="1010.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="520.8" y="1010.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">70%</text>
+<text x="661.3" y="1010.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="801.8" y="1010.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="942.4" y="1010.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">30%</text>
+<text x="1082.9" y="1010.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<text x="1223.5" y="1010.2" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve"></text>
+<path d="M50,1024.1799999999998 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="1056.2" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">Softmax over the two chosen scores (2.1 and 1.25) gives 70% and 30%.</text>
+<text x="50.0" y="1119.7" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">A real model: Mixtral 8x7B</text>
+<text x="355.1" y="1119.7" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">calculated from its published settings: 32 layers, 8 experts, 2 used</text>
+<text x="266.0" y="1166.7" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">stored in memory</text>
+<rect x="280.0" y="1141.7" width="760.0" height="34.0" rx="5" fill="#cbd5e1" stroke="none" stroke-width="0" />
+<text x="1054.0" y="1166.7" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">46.7 billion parameters</text>
+<text x="266.0" y="1212.7" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">used for one token</text>
+<rect x="280.0" y="1187.7" width="209.9" height="34.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="503.9" y="1212.7" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">12.9 billion parameters</text>
+<text x="50.0" y="1253.7" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">The name is a little confusing: 8 × 7 = 56, but the total is less, because the experts share the attention part and the embedding table.</text>
+<text x="50.0" y="1317.3" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Good and bad sides</text>
+<rect x="50.0" y="1339.3" width="635.0" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="68.0" y="1377.3" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">Good</text>
+<text x="68.0" y="1405.3" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Knowledge of a large model with the calculation work of a smaller one.</text>
+<text x="68.0" y="1430.9" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Faster answers and cheaper to run for many users.</text>
+<rect x="715.0" y="1339.3" width="635.0" height="115.2" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="733.0" y="1377.3" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">Not so good</text>
+<text x="733.0" y="1405.3" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">All experts must be in memory, also the unused ones.</text>
+<text x="733.0" y="1430.9" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">More difficult to train: the work must be shared between experts.</text>
+<text x="50.0" y="1508.5" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">A common misunderstanding</text>
+<rect x="50.0" y="1530.5" width="635.0" height="115.2" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" />
+<text x="68.0" y="1568.5" font-size="21" fill="#b91c1c" text-anchor="start" xml:space="preserve" font-weight="700">People think</text>
+<text x="68.0" y="1596.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">There is a math expert, a history expert and a language expert.</text>
+<rect x="715.0" y="1530.5" width="635.0" height="115.2" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2.5" />
+<text x="733.0" y="1568.5" font-size="21" fill="#047857" text-anchor="start" xml:space="preserve" font-weight="700">What is usually true</text>
+<text x="733.0" y="1596.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">The parts specialize by themselves, often in patterns such as symbols, word</text>
+<text x="733.0" y="1622.1" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">types or languages. Most are hard to describe.</text>
+<rect x="50.0" y="1671.7" width="1300.0" height="80.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1704.7" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1704.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">When you read &quot;400B, 17B active&quot;, the first number tells you how much memory you need. The second tells you roughly how much</text>
+<text x="215.0" y="1731.7" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">work each token takes.</text>
+<text x="50.0" y="1791.7" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  24_images_and_audio.svg</text></svg>

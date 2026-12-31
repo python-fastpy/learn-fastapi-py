@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1512" viewBox="0 0 1400 1512" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Scores: how well does each token fit?</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs><rect width="1400" height="1512" fill="#fff"/><rect width="1400" height="10" fill="#c2410c"/><rect x="50.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="119.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Text</text>
+<path d="M191,45 H211" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="216.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="285.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Tokens</text>
+<path d="M357,45 H377" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="382.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="451.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Vectors</text>
+<path d="M523,45 H543" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="548.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="617.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Layers</text>
+<path d="M689,45 H709" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="714.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#c2410c" stroke="#c2410c" stroke-width="2" />
+<text x="783.0" y="51.0" font-size="17" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">Scores</text>
+<path d="M855,45 H875" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="880.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="949.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Chances</text>
+<path d="M1021,45 H1041" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1046.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1115.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Pick</text>
+<path d="M1187,45 H1207" fill="none" stroke="#9aa4b2" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1212.0" y="28.0" width="138.0" height="34.0" rx="17" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="1281.0" y="51.0" font-size="17" fill="#566071" text-anchor="middle" xml:space="preserve">Repeat</text>
+<circle cx="84.0" cy="122.0" r="34" fill="#c2410c" stroke="none" stroke-width="0"/>
+<text x="84.0" y="132.0" font-size="29" fill="#fff" text-anchor="middle" xml:space="preserve" font-weight="700">11</text>
+<text x="138.0" y="135.0" font-size="39" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Scores: how well does each token fit?</text>
+<text x="50.0" y="194.0" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">After the last layer, the model must choose what comes next. It compares its final vector with every token it knows and gives each one a</text>
+<text x="50.0" y="223.8" font-size="21" fill="#1f2937" text-anchor="start" xml:space="preserve">score.</text>
+<rect x="50.0" y="273.6" width="330.0" height="102.8" rx="12" fill="#fff" stroke="#4338ca" stroke-width="3" />
+<rect x="66.0" y="259.6" width="72.5" height="28.0" rx="14" fill="#4338ca" stroke="#4338ca" stroke-width="0" />
+<text x="78.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">INPUT</text>
+<text x="70.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">The vector of the LAST token</text>
+<text x="70.0" y="348.0" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">(576 numbers)</text>
+<path d="M386.00000000000006,325.03999999999996 H428.00000000000006" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="436.0" y="273.6" width="462.0" height="102.8" rx="12" fill="#fff" stroke="#475569" stroke-width="3" />
+<rect x="452.0" y="259.6" width="150.5" height="28.0" rx="14" fill="#475569" stroke="#475569" stroke-width="0" />
+<text x="464.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">WHAT HAPPENS</text>
+<text x="456.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Compare it with all 49,152 token vectors</text>
+<path d="M904.0,325.03999999999996 H946.0" fill="none" stroke="#1f2937" stroke-width="4" marker-end="url(#a)" />
+<rect x="954.0" y="273.6" width="396.0" height="102.8" rx="12" fill="#fff" stroke="#047857" stroke-width="3" />
+<rect x="970.0" y="259.6" width="87.8" height="28.0" rx="14" fill="#047857" stroke="#047857" stroke-width="0" />
+<text x="982.0" y="279.6" font-size="16" fill="#fff" text-anchor="start" xml:space="preserve" font-weight="700">OUTPUT</text>
+<text x="974.0" y="319.6" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">49,152 scores, called logits</text>
+<text x="50.0" y="426.4" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">Why only the last token?</text>
+<rect x="50.0" y="448.4" width="130.0" height="44.0" rx="8" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="115.0" y="477.4" font-size="19" fill="#566071" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">The</text>
+<rect x="192.0" y="448.4" width="130.0" height="44.0" rx="8" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="257.0" y="477.4" font-size="19" fill="#566071" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">capital</text>
+<rect x="334.0" y="448.4" width="130.0" height="44.0" rx="8" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="399.0" y="477.4" font-size="19" fill="#566071" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">of</text>
+<rect x="476.0" y="448.4" width="130.0" height="44.0" rx="8" fill="#fff" stroke="#c3cad4" stroke-width="2" />
+<text x="541.0" y="477.4" font-size="19" fill="#566071" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">France</text>
+<rect x="618.0" y="448.4" width="130.0" height="44.0" rx="8" fill="#fdba74" stroke="#c2410c" stroke-width="3" />
+<text x="683.0" y="477.4" font-size="19" fill="#1f2937" text-anchor="middle" xml:space="preserve" font-weight="700" font-family="Consolas,Menlo,monospace">is</text>
+<path d="M762,470.44 H830" fill="none" stroke="#c2410c" stroke-width="4" marker-end="url(#a)" />
+<rect x="840.0" y="448.4" width="130.0" height="44.0" rx="8" fill="#fff" stroke="#047857" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="905.0" y="477.4" font-size="22" fill="#047857" text-anchor="middle" xml:space="preserve" font-weight="700">?</text>
+<text x="50.0" y="522.4" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">Through attention, the vector of &quot;is&quot; has collected information from the whole text. It is the only one needed to predict what comes after it.</text>
+<text x="50.0" y="587.4" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">How a score is calculated</text>
+<text x="337.2" y="587.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">TOY numbers: the last vector is [2, 1]</text>
+<rect x="50.0" y="609.4" width="1300.0" height="38.0" rx="6" fill="#e7ebf0" stroke="none" stroke-width="0" />
+<text x="64.0" y="635.4" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Token</text>
+<text x="267.1" y="635.4" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Its vector</text>
+<text x="470.2" y="635.4" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Multiply and add</text>
+<text x="876.5" y="635.4" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Score</text>
+<text x="1039.0" y="635.4" font-size="17" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Meaning</text>
+<rect x="50.0" y="647.4" width="1300.0" height="40.0" rx="0" fill="#fde7cf" stroke="none" stroke-width="0" />
+<text x="64.0" y="673.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Paris</text>
+<text x="267.1" y="673.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">[2, 1]</text>
+<text x="470.2" y="673.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">2×2 + 1×1</text>
+<text x="876.5" y="673.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">5</text>
+<text x="1039.0" y="673.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">Points the same way: good fit</text>
+<path d="M50,687.4200000000001 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="687.4" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="713.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">the</text>
+<text x="267.1" y="713.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">[1, 2]</text>
+<text x="470.2" y="713.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">2×1 + 1×2</text>
+<text x="876.5" y="713.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">4</text>
+<text x="1039.0" y="713.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Also a good fit</text>
+<path d="M50,727.4200000000001 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<rect x="50.0" y="727.4" width="1300.0" height="40.0" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="64.0" y="753.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">banana</text>
+<text x="267.1" y="753.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">[-1, 0]</text>
+<text x="470.2" y="753.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">2×(-1) + 1×0</text>
+<text x="876.5" y="753.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">-2</text>
+<text x="1039.0" y="753.4" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Points away: bad fit</text>
+<path d="M50,767.4200000000001 H1350" fill="none" stroke="#d5dbe3" stroke-width="1"  />
+<text x="50.0" y="821.4" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">The real scores</text>
+<text x="226.1" y="821.4" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">real values from SmolLM2-135M-Instruct, for:  The capital of France is</text>
+<text x="196.0" y="868.4" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">Paris</text>
+<rect x="210.0" y="843.4" width="1000.0" height="34.0" rx="5" fill="#6ee7b7" stroke="none" stroke-width="0" />
+<text x="1224.0" y="868.4" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">15.97</text>
+<text x="196.0" y="914.4" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">the</text>
+<rect x="210.0" y="889.4" width="964.3" height="34.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="1188.3" y="914.4" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">15.40</text>
+<text x="196.0" y="960.4" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">located</text>
+<rect x="210.0" y="935.4" width="891.0" height="34.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="1115.0" y="960.4" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">14.23</text>
+<text x="196.0" y="1006.4" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">called</text>
+<rect x="210.0" y="981.4" width="794.0" height="34.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="1018.0" y="1006.4" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">12.68</text>
+<text x="196.0" y="1052.4" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">Le</text>
+<rect x="210.0" y="1027.4" width="784.0" height="34.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="1008.0" y="1052.4" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">12.52</text>
+<text x="196.0" y="1098.4" font-size="19" fill="#1f2937" text-anchor="end" xml:space="preserve">a</text>
+<rect x="210.0" y="1073.4" width="748.3" height="34.0" rx="5" fill="#a5b4fc" stroke="none" stroke-width="0" />
+<text x="972.3" y="1098.4" font-size="20" fill="#1f2937" text-anchor="start" xml:space="preserve" font-weight="700">11.95</text>
+<text x="50.0" y="1139.4" font-size="18" fill="#566071" text-anchor="start" xml:space="preserve">... and 49,146 more tokens, each with its own score.</text>
+<text x="50.0" y="1203.0" font-size="23" fill="#c2410c" text-anchor="start" xml:space="preserve" font-weight="700">How to read scores</text>
+<rect x="50.0" y="1225.0" width="417.3" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="68.0" y="1263.0" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Any number is possible</text>
+<text x="68.0" y="1291.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Negative, zero or positive. They are not</text>
+<text x="68.0" y="1316.5" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">percentages.</text>
+<rect x="491.3" y="1225.0" width="417.3" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="509.3" y="1263.0" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Only differences matter</text>
+<text x="509.3" y="1291.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Adding 10 to every score changes nothing.</text>
+<rect x="932.7" y="1225.0" width="417.3" height="115.2" rx="12" fill="#f4f6f9" stroke="#475569" stroke-width="2.5" />
+<text x="950.7" y="1263.0" font-size="21" fill="#475569" text-anchor="start" xml:space="preserve" font-weight="700">Every token gets one</text>
+<text x="950.7" y="1291.0" font-size="18" fill="#1f2937" text-anchor="start" xml:space="preserve">Even &quot;banana&quot; has a score. It is just much lower.</text>
+<rect x="50.0" y="1368.2" width="1300.0" height="80.0" rx="10" fill="#fffbea" stroke="#d9a400" stroke-width="2" />
+<text x="70.0" y="1401.2" font-size="17" fill="#8a5a00" text-anchor="start" xml:space="preserve" font-weight="700">REMEMBER</text>
+<text x="215.0" y="1401.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">In this model, the token vectors used here are the same table as in picture 5. It is used twice: once to read tokens, and once to write</text>
+<text x="215.0" y="1428.2" font-size="19" fill="#1f2937" text-anchor="start" xml:space="preserve">them. Some other models use two tables.</text>
+<text x="50.0" y="1488.2" font-size="17" fill="#566071" text-anchor="start" xml:space="preserve">Before:  10_layers.svg</text>
+<text x="1350.0" y="1488.2" font-size="17" fill="#566071" text-anchor="end" xml:space="preserve">Next:  12_softmax.svg</text></svg>
